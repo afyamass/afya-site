@@ -578,6 +578,21 @@ html[data-theme="dark"] .pillar-card {
   line-height: 1.3;
 }
 
+.ye-credit-logo {
+  display: block;
+  height: 44px;
+  width: auto;
+  border-radius: 8px;
+  flex: none;
+  filter: drop-shadow(0 4px 14px rgba(255, 110, 10, 0.28));
+  transition: transform 0.4s var(--ease-out), filter 0.4s var(--ease-out);
+}
+
+.ye-credit:hover .ye-credit-logo {
+  transform: scale(1.04);
+  filter: drop-shadow(0 6px 20px rgba(255, 110, 10, 0.45));
+}
+
 .ye-credit-brand {
   display: inline-flex;
   align-items: center;
