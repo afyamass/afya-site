@@ -1254,3 +1254,27 @@ html[data-theme="dark"] .region-pill.is-active {
   opacity: 0.85;
   user-select: none;
 }
+
+/* 16. Footer BETA 1 badge */
+.footer-copy {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.footer-beta {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.16rem 0.55rem;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  background: rgba(255, 205, 17, 0.12);
+  color: var(--accent-light);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  line-height: 1.5;
+  text-transform: uppercase;
+  box-shadow: 0 0 12px rgba(255, 205, 17, 0.22);
+}
