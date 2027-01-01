@@ -374,9 +374,7 @@ html[data-theme="dark"] .pillar-card {
 .spotlight-card:hover,
 .pillar-card:hover,
 .territory-card:hover {
-  box-shadow:
-    0 34px 80px -26px rgba(6, 19, 38, 0.32),
-    0 0 0 1px rgba(26, 120, 230, 0.18);
+  box-shadow: 0 34px 80px -26px rgba(6, 19, 38, 0.32);
 }
 
 .gallery-card {

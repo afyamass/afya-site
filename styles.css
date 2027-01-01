@@ -2239,19 +2239,6 @@ dialog::backdrop {
 
 .spotlight-card {
   position: relative;
-  border-top: 3px solid var(--blue);
-}
-
-.spotlight-card::after {
-  content: "";
-  position: absolute;
-  bottom: 10px;
-  inset-inline-start: 10px;
-  width: 14px;
-  height: 14px;
-  border-inline-start: 2px solid rgba(0, 87, 184, 0.32);
-  border-bottom: 2px solid rgba(0, 87, 184, 0.32);
-  pointer-events: none;
 }
 
 .curtain-box {
