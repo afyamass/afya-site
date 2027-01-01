@@ -2195,22 +2195,6 @@ dialog::backdrop {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='32' viewBox='0 0 64 32'%3E%3Cpath d='M0 0h64M0 16h64M0 0v16M32 0v16M16 16v16M48 16v16' fill='none' stroke='%23FFFFFF' stroke-opacity='0.045' stroke-width='1'/%3E%3C/svg%3E");
 }
 
-.figures-band::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  inset-inline: 0;
-  height: 3px;
-  background: repeating-linear-gradient(
-    90deg,
-    var(--blue-bright) 0 42px,
-    transparent 42px 46px,
-    rgba(255, 255, 255, 0.22) 46px 78px,
-    transparent 78px 82px
-  );
-  pointer-events: none;
-}
-
 .site-footer {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='32' viewBox='0 0 64 32'%3E%3Cpath d='M0 0h64M0 16h64M0 0v16M32 0v16M16 16v16M48 16v16' fill='none' stroke='%23FFFFFF' stroke-opacity='0.035' stroke-width='1'/%3E%3C/svg%3E");
 }
