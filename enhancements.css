@@ -85,6 +85,99 @@ html[data-theme="dark"] .section-platinum::before {
     linear-gradient(rgba(111, 195, 255, 0.09) 1px, transparent 1px);
 }
 
+/* 0c. Warm safety-amber accent (construction signature) */
+:root {
+  --accent: #FF9A2E;
+  --accent-light: #FFC15E;
+  --accent-deep: #F07A00;
+  --accent-soft: rgba(255, 154, 46, 0.16);
+}
+
+/* Hero active tab number & progress line */
+.hero-tab-num {
+  color: var(--accent-light);
+}
+
+.hero-tab.is-active {
+  background: linear-gradient(180deg, rgba(255, 154, 46, 0.14), rgba(0, 87, 184, 0.16));
+}
+
+.hero-tab.is-active .hero-tab-num {
+  color: var(--accent-light);
+  text-shadow: 0 0 14px rgba(255, 154, 46, 0.55);
+}
+
+.hero-tab-progress {
+  background: linear-gradient(90deg, var(--accent-light), var(--accent)) !important;
+  box-shadow: 0 0 10px rgba(255, 154, 46, 0.6);
+}
+
+/* Primary CTA keeps blue; secondary hero CTA becomes warm amber */
+.corp-hero-actions .btn-ghost {
+  background: linear-gradient(135deg, var(--accent-light) 0%, var(--accent) 55%, var(--accent-deep) 100%);
+  color: #1b1205;
+  border-color: transparent;
+  box-shadow: 0 12px 30px -12px rgba(255, 138, 31, 0.75);
+  font-weight: 700;
+}
+
+.corp-hero-actions .btn-ghost:hover {
+  background: linear-gradient(135deg, #ffd28a 0%, var(--accent-light) 55%, var(--accent) 100%);
+  color: #1b1205;
+  border-color: transparent;
+  box-shadow: 0 16px 38px -12px rgba(255, 138, 31, 0.85);
+}
+
+/* Nav underline picks up gradient into amber */
+.nav-link::after {
+  background: linear-gradient(90deg, var(--blue-bright), var(--accent));
+}
+
+/* Figures get a subtle amber highlight in the sheen */
+.figure-num {
+  background: linear-gradient(120deg, var(--navy) 20%, var(--blue-bright) 52%, var(--accent-deep) 68%, var(--navy) 92%);
+  background-size: 240% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+html[data-theme="dark"] .figure-num {
+  background: linear-gradient(120deg, #f2f7ff 15%, #6fc3ff 45%, #ffb75e 68%, #f2f7ff 92%);
+  background-size: 240% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Pillar icons and masonry stamp in warm amber */
+.pillar-icon {
+  background: var(--accent-soft);
+  color: var(--accent-deep);
+}
+
+html[data-theme="dark"] .pillar-icon {
+  background: rgba(255, 154, 46, 0.18);
+  color: var(--accent-light);
+}
+
+.masonry-stamp {
+  color: var(--accent-deep);
+  border-color: rgba(255, 154, 46, 0.4);
+  background: rgba(255, 154, 46, 0.09);
+}
+
+html[data-theme="dark"] .masonry-stamp {
+  color: var(--accent-light);
+  border-color: rgba(255, 154, 46, 0.35);
+  background: rgba(255, 154, 46, 0.1);
+}
+
+/* Subtle amber focus ring */
+:focus-visible {
+  outline-color: var(--accent);
+}
+
 /* 1. Theme toggle button */
 .theme-toggle {
   display: inline-flex;
