@@ -645,7 +645,7 @@ html[data-theme="dark"] .pillar-card {
   align-items: center;
   justify-content: center;
   margin-inline-start: auto;
-  padding: 0.32rem 0.85rem;
+  padding: 0.24rem 0.7rem;
   border-radius: 999px;
   border: 1px solid rgba(255, 255, 255, 0.26);
   background: linear-gradient(
@@ -685,7 +685,7 @@ html[data-theme="light"] .ye-footer-badge {
 
 .ye-footer-logo {
   display: block;
-  height: 25px;
+  height: 20px;
   width: auto;
   border: 0;
   filter: drop-shadow(0 10px 24px rgba(255, 100, 0, 0.16));
@@ -698,10 +698,10 @@ html[data-theme="light"] .ye-footer-logo-light { display: block; }
 @media (max-width: 680px) {
   .ye-footer-badge {
     margin-inline-start: 0;
-    padding: 0.22rem 0.6rem;
+    padding: 0.18rem 0.5rem;
   }
   .ye-footer-logo {
-    height: 20px;
+    height: 16px;
   }
 }
 
