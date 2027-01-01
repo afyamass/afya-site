@@ -252,6 +252,37 @@ html[data-theme="dark"] .view-btn.is-active {
   color: #16130a;
 }
 
+/* Gallery filter (Cahier de réalisations): outline-only active button, no yellow fill, smaller frame */
+.filter-bar .filter-btn {
+  padding: 0.34rem 0.72rem;
+  font-size: 0.8rem;
+  border-radius: 8px;
+}
+
+.filter-bar .filter-btn.is-active,
+html[data-theme="dark"] .filter-bar .filter-btn.is-active {
+  background: transparent;
+  color: var(--accent-deep);
+  border: 1px solid var(--accent);
+  box-shadow: none;
+}
+
+html[data-theme="dark"] .filter-bar .filter-btn.is-active {
+  color: var(--accent-light);
+  border-color: var(--accent);
+}
+
+.filter-bar .filter-btn.is-active:hover,
+html[data-theme="dark"] .filter-bar .filter-btn.is-active:hover {
+  background: rgba(255, 205, 17, 0.08);
+  color: var(--accent-deep);
+  border-color: var(--accent);
+}
+
+html[data-theme="dark"] .filter-bar .filter-btn.is-active:hover {
+  color: var(--accent-light);
+}
+
 /* Quote assistant: yellow send button, blue selected choices */
 #quote-form button[type="submit"].btn-primary {
   background: linear-gradient(135deg, var(--accent-light) 0%, var(--accent) 55%, var(--accent-deep) 100%);
