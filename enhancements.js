@@ -62,6 +62,15 @@
 
   applyTheme(initialTheme, false);
 
+  /* 1b. Masonry brick ribbon below the hero */
+  const heroSection = document.querySelector(".corp-hero");
+  if (heroSection && !document.querySelector(".afya-brick-ribbon")) {
+    const ribbon = document.createElement("div");
+    ribbon.className = "afya-brick-ribbon";
+    ribbon.setAttribute("aria-hidden", "true");
+    heroSection.insertAdjacentElement("afterend", ribbon);
+  }
+
   /* 2. Cursor-following spotlight on hero ----------------- */
   const hero = document.querySelector(".corp-hero");
   if (hero && !reduceMotion) {
