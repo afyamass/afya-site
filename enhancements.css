@@ -1244,3 +1244,14 @@ html[data-theme="dark"] .page-scroll::-webkit-scrollbar-thumb:hover {
     scroll-behavior: auto;
   }
 }
+
+/* 14. Yellow indicator line under the active menu item */
+.main-nav .nav-link.is-current::after {
+  background: linear-gradient(90deg, var(--accent-light), var(--accent)) !important;
+  box-shadow: 0 0 14px rgba(255, 205, 17, 0.75);
+  height: 3.5px;
+}
+
+.main-nav .nav-link.is-current {
+  text-shadow: 0 0 18px rgba(255, 205, 17, 0.28);
+}

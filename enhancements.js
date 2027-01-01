@@ -380,3 +380,67 @@
     });
   }
 })();
+
+/* 8. Active page/section indicator in the header menu ------ */
+(function () {
+  const scroller = document.getElementById("page-scroll");
+  const navLinks = Array.from(document.querySelectorAll(".main-nav .nav-link"));
+  if (!navLinks.length) return;
+
+  const currentFile = (() => {
+    const parts = window.location.pathname.split("/");
+    const last = parts[parts.length - 1];
+    return last && last.endsWith(".html") ? last : "index.html";
+  })();
+
+  const sectionLinks = [];
+  navLinks.forEach((link) => {
+    const href = link.getAttribute("href") || "";
+    if (href.startsWith("#")) {
+      const target = document.getElementById(href.slice(1));
+      if (target) sectionLinks.push({ link, target });
+      return;
+    }
+    const file = href.split("#")[0];
+    if (file === currentFile) {
+      link.classList.add("is-current");
+      link.setAttribute("aria-current", "page");
+    } else {
+      link.classList.remove("is-current");
+      link.removeAttribute("aria-current");
+    }
+  });
+
+  if (!scroller || !sectionLinks.length) return;
+
+  let raf = null;
+  function updateActiveSection() {
+    raf = null;
+    const header = document.getElementById("site-header");
+    const headerH = header ? header.offsetHeight : 0;
+    const scrollerTop = scroller.getBoundingClientRect().top;
+    let active = null;
+
+    sectionLinks.forEach((entry) => {
+      const rect = entry.target.getBoundingClientRect();
+      const top = rect.top - scrollerTop;
+      if (top <= headerH + 90 && rect.bottom > headerH + 40) active = entry;
+    });
+
+    sectionLinks.forEach((entry) => {
+      const on = entry === active;
+      entry.link.classList.toggle("is-current", on);
+      if (on) entry.link.setAttribute("aria-current", "location");
+      else entry.link.removeAttribute("aria-current");
+    });
+  }
+
+  function onScroll() {
+    if (raf) return;
+    raf = window.requestAnimationFrame(updateActiveSection);
+  }
+
+  scroller.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", onScroll);
+  updateActiveSection();
+})();
