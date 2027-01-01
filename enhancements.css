@@ -252,6 +252,45 @@ html[data-theme="dark"] .view-btn.is-active {
   color: #16130a;
 }
 
+/* Quote assistant: yellow send button, blue selected choices */
+#quote-form button[type="submit"].btn-primary {
+  background: linear-gradient(135deg, var(--accent-light) 0%, var(--accent) 55%, var(--accent-deep) 100%);
+  color: #16130a;
+  font-weight: 700;
+  box-shadow: 0 12px 28px -14px rgba(255, 205, 17, 0.85);
+}
+
+#quote-form button[type="submit"].btn-primary:hover {
+  background: linear-gradient(135deg, #fff0a8 0%, var(--accent-light) 55%, var(--accent) 100%);
+  box-shadow: 0 16px 34px -14px rgba(255, 205, 17, 0.95);
+}
+
+.quote-wizard .seg-btn.is-active,
+.quote-wizard .tile-btn.is-active {
+  background: linear-gradient(135deg, var(--blue), var(--blue-bright));
+  color: #ffffff;
+  border-color: transparent;
+}
+
+html[data-theme="dark"] .quote-wizard .seg-btn.is-active,
+html[data-theme="dark"] .quote-wizard .tile-btn.is-active {
+  background: linear-gradient(135deg, var(--blue), var(--blue-bright));
+  color: #ffffff;
+}
+
+/* FAQ +/- toggle in CAT yellow */
+.faq-card summary::after,
+.faq-card[open] summary::after {
+  color: var(--accent-deep);
+  font-weight: 700;
+  text-shadow: 0 0 12px rgba(255, 205, 17, 0.4);
+}
+
+html[data-theme="dark"] .faq-card summary::after,
+html[data-theme="dark"] .faq-card[open] summary::after {
+  color: var(--accent-light);
+}
+
 /* 1. Theme toggle button */
 .theme-toggle {
   display: inline-flex;
