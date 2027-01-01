@@ -685,7 +685,7 @@ html[data-theme="light"] .ye-footer-badge {
 
 .ye-footer-logo {
   display: block;
-  height: 32px;
+  height: 25px;
   width: auto;
   border: 0;
   filter: drop-shadow(0 10px 24px rgba(255, 100, 0, 0.16));
@@ -698,10 +698,10 @@ html[data-theme="light"] .ye-footer-logo-light { display: block; }
 @media (max-width: 680px) {
   .ye-footer-badge {
     margin-inline-start: 0;
-    padding: 0.26rem 0.68rem;
+    padding: 0.22rem 0.6rem;
   }
   .ye-footer-logo {
-    height: 25px;
+    height: 20px;
   }
 }
 
