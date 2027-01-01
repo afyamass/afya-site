@@ -1239,3 +1239,18 @@ html[data-theme="dark"] .region-pill.is-active {
   border-color: var(--accent);
   box-shadow: 0 0 0 1px rgba(255, 205, 17, 0.22), 0 0 14px rgba(255, 205, 17, 0.28);
 }
+
+/* 16. Footer beta version tag */
+.footer-beta {
+  margin-top: 1rem;
+  padding-bottom: 0.25rem;
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: rgba(255, 205, 17, 0.72);
+  opacity: 0.85;
+  user-select: none;
+}
