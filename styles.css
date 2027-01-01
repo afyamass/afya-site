@@ -511,7 +511,12 @@ textarea {
 /* 1. Rönesans-Style Full-Bleed 100vw Hero Slider */
 .corp-hero {
   position: relative;
-  min-height: min(90svh, 820px);
+  height: 760px;
+  height: min(90vh, 820px);
+  height: min(90svh, 820px);
+  min-height: 640px;
+  max-height: 820px;
+  flex-shrink: 0;
   background: var(--navy-deep);
   color: var(--surface);
   overflow: hidden;
@@ -567,18 +572,18 @@ textarea {
 .corp-hero-content {
   position: relative;
   z-index: 2;
-  padding-top: calc(var(--header-h) + 4rem);
-  padding-bottom: 2.75rem;
+  padding-top: calc(var(--header-h) + 3rem);
+  padding-bottom: 2.5rem;
 }
 
 .corp-hero-title {
-  margin: 0 0 1.25rem;
+  margin: 0 0 1.2rem;
   font-family: var(--font-display);
-  font-size: clamp(3rem, 6vw, 5.25rem);
+  font-size: clamp(2.8rem, 5.2vw, 4.75rem);
   font-weight: 800;
-  line-height: 0.98;
+  line-height: 0.99;
   letter-spacing: -0.015em;
-  max-width: 15ch;
+  max-width: 18ch;
   text-wrap: balance;
 }
 
@@ -2256,9 +2261,9 @@ dialog::backdrop {
 }
 
 .curtain-box::before {
-  top: 10px;
+  bottom: 10px;
   inset-inline-start: 10px;
-  border-top: 2px solid rgba(255, 255, 255, 0.65);
+  border-bottom: 2px solid rgba(255, 255, 255, 0.65);
   border-inline-start: 2px solid rgba(255, 255, 255, 0.65);
 }
 
@@ -2336,6 +2341,12 @@ dialog::backdrop {
 @media (max-width: 680px) {
   .container {
     width: min(100% - 1.5rem, var(--container));
+  }
+
+  .corp-hero {
+    height: auto;
+    min-height: 620px;
+    max-height: none;
   }
 
   .corp-hero-bar-inner {

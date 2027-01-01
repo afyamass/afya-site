@@ -10,8 +10,8 @@ const heroSlides = [
     lead: "Élévation de murs en parpaings certifiés NF/CE, réalisation des linteaux, chaînages béton armé et arases étanches avec une précision irréprochable."
   },
   {
-    title: "Cloisons maçonnées pour bâtiments industriels et tertiaires.",
-    lead: "Intervention sécurisée sur échafaudage et cadence maîtrisée pour les halls d'activité, entrepôts, commerces et chantiers professionnels."
+    title: "Cloisons & bâtiments professionnels.",
+    lead: "Intervention sécurisée et cadence maîtrisée pour les halls d'activité, entrepôts, commerces et chantiers professionnels."
   },
   {
     title: "Fondations armées, soubassements et murs de clôture.",
