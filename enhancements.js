@@ -11,28 +11,56 @@
 
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  /* 1. Scroll progress bar -------------------------------- */
-  const progressBar = document.createElement("div");
-  progressBar.className = "afya-progress";
-  progressBar.setAttribute("aria-hidden", "true");
-  document.body.appendChild(progressBar);
+  /* 1. Theme toggle (light / dark) ----------------------- */
+  const THEME_KEY = "afya-theme";
+  const root = document.documentElement;
+  const storedTheme = (() => {
+    try { return localStorage.getItem(THEME_KEY); } catch { return null; }
+  })();
+  const systemDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+  const initialTheme = storedTheme || (systemDark ? "dark" : "light");
+  root.setAttribute("data-theme", initialTheme);
 
-  let progressTicking = false;
-  function updateProgress() {
-    const doc = document.documentElement;
-    const max = doc.scrollHeight - window.innerHeight;
-    const ratio = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
-    progressBar.style.transform = `scaleX(${ratio})`;
-    progressTicking = false;
-  }
-  window.addEventListener("scroll", () => {
-    if (!progressTicking) {
-      progressTicking = true;
-      window.requestAnimationFrame(updateProgress);
+  function applyTheme(theme, persist) {
+    root.setAttribute("data-theme", theme);
+    if (persist) {
+      try { localStorage.setItem(THEME_KEY, theme); } catch { /* ignore */ }
     }
-  }, { passive: true });
-  window.addEventListener("resize", updateProgress);
-  updateProgress();
+    document.querySelectorAll(".theme-toggle").forEach((btn) => {
+      btn.setAttribute("aria-pressed", String(theme === "dark"));
+      btn.setAttribute("aria-label", theme === "dark" ? "Activer le mode clair" : "Activer le mode sombre");
+      btn.setAttribute("title", theme === "dark" ? "Mode clair" : "Mode sombre");
+    });
+  }
+
+  function buildToggleButton() {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "theme-toggle";
+    btn.innerHTML = `
+      <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="4.2"/>
+        <path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/>
+      </svg>
+      <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a6.8 6.8 0 0 0 10.7 10.7z"/>
+      </svg>
+    `;
+    btn.addEventListener("click", () => {
+      const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      applyTheme(next, true);
+    });
+    return btn;
+  }
+
+  document.querySelectorAll(".header-actions").forEach((actions) => {
+    if (actions.querySelector(".theme-toggle")) return;
+    const btn = buildToggleButton();
+    const drawerBtn = actions.querySelector(".drawer-toggle");
+    actions.insertBefore(btn, drawerBtn || null);
+  });
+
+  applyTheme(initialTheme, false);
 
   /* 2. Cursor-following spotlight on hero ----------------- */
   const hero = document.querySelector(".corp-hero");

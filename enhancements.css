@@ -3,21 +3,224 @@
    Glassmorphism, Spotlight Glow, 3D Tilt, Progress & Toasts
    ============================================================ */
 
-/* 1. Scroll progress bar */
-.afya-progress {
-  position: fixed;
-  inset-block-start: 0;
-  inset-inline-start: 0;
-  width: 100%;
-  height: 3px;
-  z-index: 9999;
-  pointer-events: none;
-  background: linear-gradient(90deg, var(--blue-bright), #6fc3ff, var(--blue));
-  transform: scaleX(0);
-  transform-origin: 0 50%;
-  box-shadow: 0 0 18px rgba(26, 120, 230, 0.85);
-  transition: transform 0.12s linear;
+/* 1. Theme toggle button */
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(128, 145, 165, 0.35);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 180ms ease, background-color 180ms ease, transform 180ms ease;
 }
+
+.theme-toggle:hover {
+  border-color: var(--blue-bright);
+  background: rgba(26, 120, 230, 0.14);
+  transform: translateY(-1px);
+}
+
+.theme-toggle .theme-icon {
+  position: absolute;
+  transition: transform 0.45s var(--ease-out), opacity 0.35s ease;
+}
+
+.theme-toggle .theme-icon-sun {
+  opacity: 0;
+  transform: rotate(-90deg) scale(0.4);
+}
+
+.theme-toggle .theme-icon-moon {
+  opacity: 1;
+  transform: rotate(0deg) scale(1);
+}
+
+html[data-theme="dark"] .theme-toggle .theme-icon-sun {
+  opacity: 1;
+  transform: rotate(0deg) scale(1);
+}
+
+html[data-theme="dark"] .theme-toggle .theme-icon-moon {
+  opacity: 0;
+  transform: rotate(90deg) scale(0.4);
+}
+
+.header-actions {
+  gap: 0.55rem;
+}
+
+/* 2. Dark theme palette */
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --dm-bg: #081120;
+  --dm-surface: #0e1c31;
+  --dm-surface-2: #13243d;
+  --dm-heading: #f2f7ff;
+  --blue-soft: rgba(26, 120, 230, 0.22);
+  --ink: #e6eef9;
+  --ink-muted: #9fb2c9;
+  --platinum: #0f1c30;
+  --platinum-deep: #14233a;
+  --line: rgba(244, 247, 251, 0.12);
+  --shadow-corp: 0 22px 52px -18px rgba(0, 0, 0, 0.55);
+  scrollbar-color: #3b5578 var(--dm-bg);
+}
+
+html[data-theme="dark"] body {
+  background: var(--dm-bg);
+  color: var(--ink);
+}
+
+/* Surfaces that were light white in light mode */
+html[data-theme="dark"] body,
+html[data-theme="dark"] .site-header.is-solid,
+html[data-theme="dark"] .site-header.is-scrolled,
+html[data-theme="dark"] .site-header:hover,
+html[data-theme="dark"] .site-header.mega-open,
+html[data-theme="dark"] .mega-panel,
+html[data-theme="dark"] .mega-link-card:hover,
+html[data-theme="dark"] .figures-band,
+html[data-theme="dark"] .sector-row,
+html[data-theme="dark"] .filter-btn,
+html[data-theme="dark"] .view-switch,
+html[data-theme="dark"] .pillar-card,
+html[data-theme="dark"] .live-status,
+html[data-theme="dark"] .region-pill,
+html[data-theme="dark"] .map-readout,
+html[data-theme="dark"] .faq-card,
+html[data-theme="dark"] .segmented-group,
+html[data-theme="dark"] .tile-btn,
+html[data-theme="dark"] .form-feedback,
+html[data-theme="dark"] .field input,
+html[data-theme="dark"] .field textarea {
+  background: var(--dm-surface);
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .legal-dialog {
+  background: var(--dm-surface) !important;
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .curtain-divider {
+  background: var(--dm-bg);
+}
+
+html[data-theme="dark"] .field input,
+html[data-theme="dark"] .field textarea {
+  border-color: rgba(244, 247, 251, 0.2);
+}
+
+html[data-theme="dark"] .field input::placeholder,
+html[data-theme="dark"] .field textarea::placeholder {
+  color: #7f93ad;
+}
+
+html[data-theme="dark"] .form-feedback.is-error {
+  background: rgba(180, 35, 24, 0.18);
+  border-color: #f97066;
+  color: #ffd5d2;
+}
+
+html[data-theme="dark"] .section-platinum,
+html[data-theme="dark"] .quote-wizard,
+html[data-theme="dark"] .gov-card,
+html[data-theme="dark"] .territory-card,
+html[data-theme="dark"] .mega-link-card,
+html[data-theme="dark"] .icon-btn-light,
+html[data-theme="dark"] .legal-head .icon-btn {
+  background: var(--platinum);
+  color: var(--ink);
+}
+
+/* Headings & text using navy on light surfaces */
+html[data-theme="dark"] .site-header.mega-open,
+html[data-theme="dark"] .mega-intro h3,
+html[data-theme="dark"] .mega-link-card strong,
+html[data-theme="dark"] .btn-ghost:hover,
+html[data-theme="dark"] .btn-outline,
+html[data-theme="dark"] .figure-title,
+html[data-theme="dark"] .section-title,
+html[data-theme="dark"] .sector-copy h3,
+html[data-theme="dark"] .filter-btn:hover,
+html[data-theme="dark"] .filter-btn.is-active,
+html[data-theme="dark"] .view-btn.is-active,
+html[data-theme="dark"] .pillar-card h3,
+html[data-theme="dark"] .gov-card strong,
+html[data-theme="dark"] .territory-head h3,
+html[data-theme="dark"] .live-status,
+html[data-theme="dark"] .map-readout strong,
+html[data-theme="dark"] .faq-card summary,
+html[data-theme="dark"] .contact-block h3,
+html[data-theme="dark"] .wizard-head h3,
+html[data-theme="dark"] .field-label,
+html[data-theme="dark"] .field label,
+html[data-theme="dark"] .tile-btn:hover,
+html[data-theme="dark"] .icon-btn-light,
+html[data-theme="dark"] .legal-head h2,
+html[data-theme="dark"] .legal-head .icon-btn,
+html[data-theme="dark"] .legal-body strong {
+  color: var(--dm-heading);
+}
+
+html[data-theme="dark"] .btn-outline {
+  border-color: rgba(244, 247, 251, 0.28);
+}
+
+html[data-theme="dark"] .btn-ghost:hover {
+  background: rgba(244, 247, 251, 0.92);
+  border-color: rgba(244, 247, 251, 0.92);
+  color: #0a1e3c;
+}
+
+html[data-theme="dark"] .btn-outline:hover {
+  background: #f2f7ff;
+  color: #0a1e3c;
+}
+
+html[data-theme="dark"] .figure-num {
+  background: linear-gradient(120deg, #f2f7ff 15%, #6fc3ff 55%, #f2f7ff 95%);
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+html[data-theme="dark"] .filter-btn.is-active,
+html[data-theme="dark"] .seg-btn.is-active,
+html[data-theme="dark"] .tile-btn.is-active,
+html[data-theme="dark"] .view-btn.is-active {
+  background: linear-gradient(135deg, var(--blue), var(--blue-bright));
+  color: #ffffff;
+  border-color: transparent;
+}
+
+html[data-theme="dark"] .site-header.is-scrolled,
+html[data-theme="dark"] .site-header.is-solid {
+  border-bottom-color: rgba(244, 247, 251, 0.1);
+  box-shadow: 0 10px 30px -18px rgba(0, 0, 0, 0.7);
+}
+
+html[data-theme="dark"] .figure-cell:hover {
+  background-color: rgba(26, 120, 230, 0.1);
+}
+
+html[data-theme="dark"] .gallery-card:hover {
+  box-shadow: 0 34px 70px -24px rgba(0, 0, 0, 0.75);
+}
+
+html[data-theme="dark"] .sector-row,
+html[data-theme="dark"] .faq-card,
+html[data-theme="dark"] .pillar-card {
+  border-color: var(--line);
+}
+
 
 /* 2. Cursor-tracking ambient glow on hero */
 .corp-hero::after {
