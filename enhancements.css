@@ -1232,3 +1232,10 @@ html[data-theme="dark"] .page-scroll::-webkit-scrollbar-thumb:hover {
 .main-nav .nav-link.is-current {
   text-shadow: 0 0 18px rgba(255, 205, 17, 0.28);
 }
+
+/* 15. Active region pill: keep current look, yellow frame only */
+.region-pill.is-active,
+html[data-theme="dark"] .region-pill.is-active {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px rgba(255, 205, 17, 0.22), 0 0 14px rgba(255, 205, 17, 0.28);
+}
