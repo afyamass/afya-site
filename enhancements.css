@@ -1254,3 +1254,30 @@ html[data-theme="dark"] .region-pill.is-active {
   opacity: 0.85;
   user-select: none;
 }
+
+/* 17. Quote section stacked: "Configurez votre demande de devis" above "Assistant de devis" */
+.contact-grid {
+  grid-template-columns: 1fr;
+  gap: clamp(1.75rem, 4vw, 2.75rem);
+  align-items: start;
+}
+
+.contact-info .section-desc {
+  max-width: 68ch;
+}
+
+.contact-blocks {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem 1.5rem;
+  margin-top: 1.35rem;
+}
+
+.quote-wizard {
+  width: 100%;
+}
+
+@media (max-width: 680px) {
+  .contact-blocks {
+    grid-template-columns: 1fr;
+  }
+}
