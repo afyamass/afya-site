@@ -12,7 +12,10 @@
 .tile-btn,
 .region-pill,
 .map-node,
-.icon-btn {
+.icon-btn,
+.theme-toggle,
+.drawer-toggle,
+.hero-arrows .icon-btn {
   border-radius: 999px;
 }
 
