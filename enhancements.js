@@ -62,6 +62,15 @@
 
   applyTheme(initialTheme, false);
 
+  /* 1c. YE CREATION floating corner badge (logo only) */
+  if (!document.querySelector(".ye-corner-badge")) {
+    const badge = document.createElement("div");
+    badge.className = "ye-corner-badge";
+    badge.setAttribute("aria-label", "Site conçu et développé par YE CREATION — Digital & AI Solutions");
+    badge.innerHTML = '<img class="ye-corner-logo" src="assets/images/ye-creation-logo.png" alt="YE CREATION — Digital &amp; AI Solutions" width="515" height="167" loading="lazy">';
+    document.body.appendChild(badge);
+  }
+
 
   /* 2. Cursor-following spotlight on hero ----------------- */
   const hero = document.querySelector(".corp-hero");
