@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="enhancements.css?v=28">
+  <link rel="stylesheet" href="enhancements.css?v=29">
   <script>(function(){try{var t=localStorage.getItem("afya-theme")||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
 </head>
 <body>
@@ -19,6 +19,12 @@
   <!-- Shared Corporate Header -->
   <header class="site-header is-solid" id="site-header">
     <div class="container header-inner">
+      <nav class="main-nav nav-left" aria-label="Navigation principale">
+        <div class="nav-item"><a href="entreprise.html" class="nav-link is-current" data-i18n="navAbout">À propos</a></div>
+        <div class="nav-item"><a href="secteurs.html" class="nav-link" data-i18n="navServices">Domaines d'activité</a></div>
+        <div class="nav-item"><a href="projets.html" class="nav-link" data-i18n="navProjects">Projets</a></div>
+      </nav>
+
       <a href="index.html" class="brand" aria-label="AFYA Maçonnerie — Accueil">
         <svg class="brand-mark" viewBox="0 0 68 58" fill="none" aria-hidden="true">
           <path d="M35 11L59 3V51H46L39 34L35 11Z" stroke="var(--blue-bright)" stroke-width="2.6" stroke-linejoin="miter"/>
@@ -34,19 +40,17 @@
         </span>
       </a>
 
-      <nav class="main-nav" aria-label="Navigation principale">
-        <div class="nav-item"><a href="entreprise.html" class="nav-link is-current" data-i18n="navAbout">À propos</a></div>
-        <div class="nav-item"><a href="secteurs.html" class="nav-link" data-i18n="navServices">Domaines d'activité</a></div>
-        <div class="nav-item"><a href="projets.html" class="nav-link" data-i18n="navProjects">Projets</a></div>
-        <div class="nav-item"><a href="index.html#engagements" class="nav-link" data-i18n="navQuality">Qualité &amp; Sécurité</a></div>
-        <div class="nav-item"><a href="index.html#faq" class="nav-link" data-i18n="navFaq">FAQ</a></div>
-        <div class="nav-item"><a href="index.html#contact" class="nav-link" data-i18n="navContact">Contact</a></div>
-      </nav>
-
-      <div class="header-actions">
+      <div class="header-right">
+        <nav class="main-nav nav-right" aria-label="Navigation secondaire">
+          <div class="nav-item"><a href="index.html#engagements" class="nav-link" data-i18n="navQuality">Qualité &amp; Sécurité</a></div>
+          <div class="nav-item"><a href="index.html#faq" class="nav-link" data-i18n="navFaq">FAQ</a></div>
+          <div class="nav-item"><a href="index.html#contact" class="nav-link" data-i18n="navContact">Contact</a></div>
+        </nav>
+        <div class="header-actions">
         <button type="button" class="drawer-toggle" id="open-drawer" aria-label="Ouvrir le plan du site">
           <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M3 6h18M3 12h18M3 18h12"/></svg>
         </button>
+      </div>
       </div>
     </div>
   </header>
