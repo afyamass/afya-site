@@ -291,6 +291,63 @@ html[data-theme="dark"] .faq-card[open] summary::after {
   color: var(--accent-light);
 }
 
+/* Small CAT-yellow signature lines under every heading */
+.section-title::before {
+  background: linear-gradient(
+    90deg,
+    var(--accent) 0 22px,
+    transparent 22px 26px,
+    var(--accent-light) 26px 40px,
+    transparent 40px
+  ) !important;
+}
+
+.page-hero h1::after,
+.spotlight-copy h2::after,
+.section-title::after,
+.blade-content h3::after,
+.sector-copy h3::after,
+.pillar-card h3::after,
+.territory-head h3::after,
+.contact-block h3::after,
+.wizard-head h3::after,
+.gov-card strong::after,
+.cinema-now strong::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 3px;
+  margin-top: 0.55rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent), rgba(255, 205, 17, 0.15));
+  box-shadow: 0 0 10px rgba(255, 205, 17, 0.35);
+}
+
+.section-title::after {
+  width: 46px;
+  height: 3.5px;
+  margin-top: 0.65rem;
+}
+
+.gov-card strong::after {
+  margin-top: 0.4rem;
+}
+
+html[data-theme="dark"] .page-hero h1::after,
+html[data-theme="dark"] .spotlight-copy h2::after,
+html[data-theme="dark"] .section-title::after,
+html[data-theme="dark"] .blade-content h3::after,
+html[data-theme="dark"] .sector-copy h3::after,
+html[data-theme="dark"] .pillar-card h3::after,
+html[data-theme="dark"] .territory-head h3::after,
+html[data-theme="dark"] .contact-block h3::after,
+html[data-theme="dark"] .wizard-head h3::after,
+html[data-theme="dark"] .gov-card strong::after,
+html[data-theme="dark"] .cinema-now strong::after {
+  background: linear-gradient(90deg, var(--accent-light), rgba(255, 205, 17, 0.1));
+  box-shadow: 0 0 12px rgba(255, 205, 17, 0.45);
+}
+
 /* 1. Theme toggle button */
 .theme-toggle {
   display: inline-flex;
