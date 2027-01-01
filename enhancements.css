@@ -1173,3 +1173,9 @@ html[data-theme="light"] .ye-footer-logo-light { display: block; }
     height: 38px;
   }
 }
+
+@media (max-width: 480px) {
+  .header-inner .brand-sub {
+    display: none;
+  }
+}
