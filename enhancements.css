@@ -322,15 +322,13 @@ html[data-theme="dark"] .faq-card[open] summary::after {
   color: var(--accent-light);
 }
 
-/* Small CAT-yellow signature lines under every heading */
+/* Removed the top dash marker above section titles */
+.section-title {
+  padding-top: 0 !important;
+}
+
 .section-title::before {
-  background: linear-gradient(
-    90deg,
-    var(--accent) 0 22px,
-    transparent 22px 26px,
-    var(--accent-light) 26px 40px,
-    transparent 40px
-  ) !important;
+  display: none !important;
 }
 
 .page-hero h1::after,
