@@ -3,6 +3,39 @@
    Glassmorphism, Spotlight Glow, 3D Tilt, Progress & Toasts
    ============================================================ */
 
+/* 0. Rounded image frames only */
+.spotlight-media,
+.spotlight-media img,
+.blade-bg,
+.blade-bg img,
+.curtain-box,
+.curtain-stage,
+.curtain-img,
+.gallery-card,
+.gallery-trigger,
+.gallery-card img,
+.sector-media,
+.sector-media img,
+.cinema-player,
+.cinema-player video,
+.playlist-item img,
+.lightbox-figure img,
+#lightbox-img {
+  border-radius: 18px;
+}
+
+.spotlight-media,
+.blade-bg,
+.curtain-box,
+.curtain-stage,
+.gallery-card,
+.gallery-trigger,
+.sector-media,
+.cinema-player,
+.playlist-item {
+  overflow: hidden;
+}
+
 /* 1. Theme toggle button */
 .theme-toggle {
   display: inline-flex;
