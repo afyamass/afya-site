@@ -1,0 +1,273 @@
+/* ============================================================
+   AFYA — Immersive Visual Enhancements (v1)
+   Glassmorphism, Spotlight Glow, 3D Tilt, Progress & Toasts
+   ============================================================ */
+
+/* 1. Scroll progress bar */
+.afya-progress {
+  position: fixed;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  width: 100%;
+  height: 3px;
+  z-index: 9999;
+  pointer-events: none;
+  background: linear-gradient(90deg, var(--blue-bright), #6fc3ff, var(--blue));
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  box-shadow: 0 0 18px rgba(26, 120, 230, 0.85);
+  transition: transform 0.12s linear;
+}
+
+/* 2. Cursor-tracking ambient glow on hero */
+.corp-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+  background: radial-gradient(
+    460px circle at var(--mx, 70%) var(--my, 35%),
+    rgba(111, 195, 255, 0.24),
+    rgba(26, 120, 230, 0.08) 40%,
+    transparent 68%
+  );
+  mix-blend-mode: screen;
+  opacity: 0;
+  transition: opacity 0.6s var(--ease-out);
+}
+
+.corp-hero.is-pointer-active::after {
+  opacity: 1;
+}
+
+.corp-hero {
+  position: relative;
+}
+
+/* Animated gradient shimmer sweeping across hero bottom bar */
+.corp-hero-bar {
+  position: relative;
+  overflow: hidden;
+}
+
+.corp-hero-bar::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    115deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.08) 46%,
+    rgba(111, 195, 255, 0.22) 50%,
+    rgba(255, 255, 255, 0.08) 54%,
+    transparent 70%
+  );
+  transform: translateX(-100%);
+  animation: afyaSweep 7s ease-in-out infinite;
+}
+
+@keyframes afyaSweep {
+  0%, 55% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+/* 3. Glassmorphism & hover elevation for key cards */
+.spotlight-card,
+.pillar-card,
+.territory-card,
+.gallery-card,
+.faq-item {
+  transition:
+    transform 0.55s var(--ease-out),
+    box-shadow 0.55s var(--ease-out),
+    border-color 0.4s ease;
+  will-change: transform;
+}
+
+.spotlight-card:hover,
+.pillar-card:hover,
+.territory-card:hover {
+  box-shadow:
+    0 34px 80px -26px rgba(6, 19, 38, 0.32),
+    0 0 0 1px rgba(26, 120, 230, 0.18);
+}
+
+.gallery-card {
+  transform-style: preserve-3d;
+  perspective: 900px;
+  position: relative;
+}
+
+.gallery-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  opacity: 0;
+  background: radial-gradient(
+    340px circle at var(--gx, 50%) var(--gy, 50%),
+    rgba(111, 195, 255, 0.28),
+    transparent 62%
+  );
+  transition: opacity 0.35s ease;
+  mix-blend-mode: screen;
+  z-index: 3;
+}
+
+.gallery-card:hover::after {
+  opacity: 1;
+}
+
+.gallery-card:hover {
+  box-shadow: 0 34px 70px -24px rgba(6, 19, 38, 0.45);
+}
+
+/* 4. Animated counter figures */
+.figure-num {
+  display: inline-block;
+  font-variant-numeric: tabular-nums;
+  background: linear-gradient(120deg, var(--navy) 20%, var(--blue-bright) 65%, var(--navy) 100%);
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: afyaSheen 6s linear infinite;
+}
+
+@keyframes afyaSheen {
+  0% { background-position: 0% center; }
+  100% { background-position: 220% center; }
+}
+
+.figure-cell {
+  transition: transform 0.5s var(--ease-out), background-color 0.4s ease;
+}
+
+.figure-cell:hover {
+  transform: translateY(-4px);
+  background-color: rgba(26, 120, 230, 0.05);
+}
+
+/* 5. Floating Toast Notification */
+.afya-toast {
+  position: fixed;
+  inset-block-end: 28px;
+  inset-inline-end: 28px;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  max-width: min(420px, calc(100vw - 32px));
+  padding: 16px 20px;
+  border-radius: 14px;
+  color: #f4f7fb;
+  background: linear-gradient(135deg, rgba(10, 30, 60, 0.96), rgba(0, 66, 140, 0.96));
+  border: 1px solid rgba(111, 195, 255, 0.35);
+  box-shadow:
+    0 24px 60px -18px rgba(6, 19, 38, 0.55),
+    0 0 0 1px rgba(255, 255, 255, 0.05) inset;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  line-height: 1.45;
+  opacity: 0;
+  transform: translateY(22px) scale(0.96);
+  pointer-events: none;
+  transition: opacity 0.45s var(--ease-out), transform 0.45s var(--ease-out);
+}
+
+.afya-toast.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+.afya-toast-icon {
+  flex: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #1a78e6, #6fc3ff);
+  color: #061326;
+  box-shadow: 0 0 20px rgba(111, 195, 255, 0.65);
+}
+
+.afya-toast-title {
+  font-weight: 700;
+  display: block;
+  margin-bottom: 2px;
+  letter-spacing: 0.02em;
+}
+
+.afya-toast-msg {
+  color: rgba(244, 247, 251, 0.82);
+  font-size: 0.85rem;
+}
+
+/* 6. Button shimmer hover */
+.btn-primary {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-primary::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    transparent 25%,
+    rgba(255, 255, 255, 0.35) 48%,
+    transparent 70%
+  );
+  transform: translateX(-120%);
+  transition: transform 0.75s var(--ease-out);
+  pointer-events: none;
+}
+
+.btn-primary:hover::after {
+  transform: translateX(120%);
+}
+
+/* 7. Nav link animated underline */
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  inset-block-end: -6px;
+  height: 2px;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  background: linear-gradient(90deg, var(--blue-bright), #6fc3ff);
+  transition: transform 0.4s var(--ease-out);
+}
+
+.nav-link:hover::after,
+.nav-link:focus-visible::after {
+  transform: scaleX(1);
+}
+
+/* 8. Reveal animation upgrade */
+[data-reveal] {
+  transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .corp-hero-bar::before,
+  .figure-num {
+    animation: none;
+  }
+  .corp-hero::after {
+    display: none;
+  }
+}
