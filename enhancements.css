@@ -3,36 +3,6 @@
    Glassmorphism, Spotlight Glow, 3D Tilt, Progress & Toasts
    ============================================================ */
 
-/* 0. Rounded modern corners */
-.btn,
-.filter-btn,
-.view-btn,
-.hero-tab,
-.seg-btn,
-.tile-btn,
-.region-pill,
-.map-node,
-.icon-btn {
-  border-radius: 999px;
-}
-
-.field input,
-.field textarea {
-  border-radius: var(--radius-sm);
-}
-
-.corp-hero-slide img,
-.gallery-card,
-.blade,
-.cinema-player,
-.curtain-box,
-.territory-card,
-.pillar-card,
-.sector-row,
-.quote-wizard {
-  border-radius: var(--radius-md);
-}
-
 /* 1. Theme toggle button */
 .theme-toggle {
   display: inline-flex;

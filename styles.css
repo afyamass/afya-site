@@ -18,8 +18,8 @@
   --font-display: "Barlow Condensed", system-ui, -apple-system, sans-serif;
   --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
 
-  --radius-sm: 12px;
-  --radius-md: 22px;
+  --radius-sm: 3px;
+  --radius-md: 6px;
   --shadow-corp: 0 22px 52px -18px rgba(6, 19, 38, 0.18);
   --container: 1280px;
   --header-h: 82px;
