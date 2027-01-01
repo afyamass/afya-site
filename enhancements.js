@@ -160,6 +160,57 @@
     });
   }
 
+  /* 6. Smooth lightbox animation (Cahier de réalisations) ---- */
+  const lightboxDialog = document.getElementById("lightbox-dialog");
+  const lightboxImage = document.getElementById("lightbox-img");
+  const closeLightboxSmoothly = () => {
+    if (!lightboxDialog || !lightboxDialog.open || lightboxDialog.classList.contains("is-closing")) return;
+    lightboxDialog.classList.add("is-closing");
+    window.setTimeout(() => {
+      lightboxDialog.classList.remove("is-closing");
+      lightboxDialog.close();
+    }, 320);
+  };
+
+  if (lightboxDialog) {
+    // Silent open animation trigger
+    const openObserver = new MutationObserver(() => {
+      if (lightboxDialog.open) {
+        lightboxDialog.classList.remove("is-closing");
+        lightboxDialog.classList.remove("is-opening");
+        void lightboxDialog.offsetWidth;
+        lightboxDialog.classList.add("is-opening");
+      }
+    });
+    openObserver.observe(lightboxDialog, { attributes: true, attributeFilter: ["open"] });
+
+    // Smooth close on X button or backdrop click (intercept before base script)
+    lightboxDialog.addEventListener("click", (event) => {
+      const clickedClose = event.target.closest && event.target.closest("#lightbox-close");
+      const clickedBackdrop = event.target === lightboxDialog;
+      if (clickedClose || clickedBackdrop) {
+        event.preventDefault();
+        event.stopPropagation();
+        closeLightboxSmoothly();
+      }
+    }, true);
+
+    // Smooth close on Escape key
+    lightboxDialog.addEventListener("cancel", (event) => {
+      event.preventDefault();
+      closeLightboxSmoothly();
+    }, true);
+  }
+
+  if (lightboxImage) {
+    const imgObserver = new MutationObserver(() => {
+      lightboxImage.classList.remove("is-switching");
+      void lightboxImage.offsetWidth;
+      lightboxImage.classList.add("is-switching");
+    });
+    imgObserver.observe(lightboxImage, { attributes: true, attributeFilter: ["src"] });
+  }
+
   /* 5. Floating glass toast ------------------------------- */
   let toastEl = null;
   let toastTimer = null;

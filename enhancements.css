@@ -545,6 +545,67 @@ html[data-theme="dark"] .pillar-card {
   transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out);
 }
 
+/* 9. Smooth lightbox (Cahier de réalisations) animations */
+#lightbox-dialog {
+  opacity: 0;
+  transform: translateY(26px) scale(0.94);
+  transition: opacity 0.32s var(--ease-out), transform 0.32s var(--ease-out);
+}
+
+#lightbox-dialog[open] {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  animation: afyaLightboxIn 0.48s var(--ease-out);
+}
+
+#lightbox-dialog.is-closing {
+  opacity: 0;
+  transform: translateY(18px) scale(0.95);
+}
+
+#lightbox-dialog::backdrop {
+  opacity: 0;
+  transition: opacity 0.32s ease;
+  animation: afyaBackdropIn 0.4s ease forwards;
+}
+
+#lightbox-dialog.is-closing::backdrop {
+  opacity: 0;
+}
+
+@keyframes afyaLightboxIn {
+  0% { opacity: 0; transform: translateY(30px) scale(0.93); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes afyaBackdropIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+#lightbox-img {
+  transition: opacity 0.35s ease, transform 0.5s var(--ease-out), filter 0.4s ease;
+}
+
+#lightbox-img.is-switching {
+  animation: afyaLightboxImgIn 0.55s var(--ease-out);
+}
+
+@keyframes afyaLightboxImgIn {
+  0% { opacity: 0.25; transform: scale(0.94); filter: blur(6px); }
+  60% { opacity: 1; filter: blur(0); }
+  100% { opacity: 1; transform: scale(1); filter: blur(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #lightbox-dialog,
+  #lightbox-img,
+  #lightbox-dialog::backdrop {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .corp-hero-bar::before,
   .figure-num {
