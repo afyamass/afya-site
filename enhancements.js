@@ -207,8 +207,120 @@
       lightboxImage.classList.remove("is-switching");
       void lightboxImage.offsetWidth;
       lightboxImage.classList.add("is-switching");
+      resetZoom();
     });
     imgObserver.observe(lightboxImage, { attributes: true, attributeFilter: ["src"] });
+
+    /* 6b. Zoom & pan inside the lightbox */
+    const MIN_ZOOM = 1;
+    const MAX_ZOOM = 3.5;
+    const STEP = 0.35;
+    let zoom = 1;
+    let panX = 0;
+    let panY = 0;
+    let dragging = false;
+    let dragStartX = 0;
+    let dragStartY = 0;
+    let badge = null;
+
+    function applyZoom() {
+      if (!lightboxImage) return;
+      lightboxImage.style.transform = `scale(${zoom}) translate(${panX / zoom}px, ${panY / zoom}px)`;
+      lightboxImage.classList.toggle("is-zoomed", zoom > 1.01);
+      if (badge) badge.textContent = `${Math.round(zoom * 100)}%`;
+    }
+
+    function setZoom(next) {
+      zoom = Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, next));
+      if (zoom <= 1.01) { panX = 0; panY = 0; }
+      applyZoom();
+    }
+
+    function resetZoom() {
+      zoom = 1;
+      panX = 0;
+      panY = 0;
+      applyZoom();
+    }
+
+    const controls = lightboxDialog ? lightboxDialog.querySelector(".lightbox-controls") : null;
+    if (controls && !controls.querySelector(".lightbox-zoom-btn")) {
+      const zoomOutBtn = document.createElement("button");
+      zoomOutBtn.type = "button";
+      zoomOutBtn.className = "icon-btn lightbox-zoom-btn";
+      zoomOutBtn.setAttribute("aria-label", "Réduire le zoom");
+      zoomOutBtn.title = "Zoom arrière (−)";
+      zoomOutBtn.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/></svg>';
+
+      badge = document.createElement("span");
+      badge.className = "lightbox-zoom-badge";
+      badge.textContent = "100%";
+
+      const zoomInBtn = document.createElement("button");
+      zoomInBtn.type = "button";
+      zoomInBtn.className = "icon-btn lightbox-zoom-btn";
+      zoomInBtn.setAttribute("aria-label", "Agrandir l'image");
+      zoomInBtn.title = "Zoom avant (+)";
+      zoomInBtn.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>';
+
+      zoomOutBtn.addEventListener("click", () => setZoom(zoom - STEP));
+      zoomInBtn.addEventListener("click", () => setZoom(zoom + STEP));
+
+      const prevBtn = controls.querySelector("#lightbox-prev");
+      controls.insertBefore(zoomOutBtn, prevBtn || controls.firstChild);
+      controls.insertBefore(badge, prevBtn || controls.firstChild);
+      controls.insertBefore(zoomInBtn, prevBtn || controls.firstChild);
+    }
+
+    // Double-click to zoom in/out
+    lightboxImage.addEventListener("dblclick", (event) => {
+      event.preventDefault();
+      setZoom(zoom > 1.01 ? 1 : 2);
+    });
+
+    // Mouse wheel zoom
+    if (lightboxDialog) {
+      lightboxDialog.addEventListener("wheel", (event) => {
+        if (!lightboxDialog.open) return;
+        event.preventDefault();
+        setZoom(zoom + (event.deltaY < 0 ? STEP * 0.6 : -STEP * 0.6));
+      }, { passive: false });
+
+      // Keyboard shortcuts: +, -, 0 and Escape handled elsewhere
+      lightboxDialog.addEventListener("keydown", (event) => {
+        if (event.key === "+" || event.key === "=") { event.preventDefault(); setZoom(zoom + STEP); }
+        if (event.key === "-" || event.key === "_") { event.preventDefault(); setZoom(zoom - STEP); }
+        if (event.key === "0") { event.preventDefault(); resetZoom(); }
+      });
+
+      // Drag to pan when zoomed
+      lightboxImage.addEventListener("pointerdown", (event) => {
+        if (zoom <= 1.01) return;
+        dragging = true;
+        dragStartX = event.clientX - panX;
+        dragStartY = event.clientY - panY;
+        lightboxImage.setPointerCapture(event.pointerId);
+        lightboxImage.classList.add("is-dragging");
+      });
+      lightboxImage.addEventListener("pointermove", (event) => {
+        if (!dragging) return;
+        panX = event.clientX - dragStartX;
+        panY = event.clientY - dragStartY;
+        applyZoom();
+      });
+      const stopDrag = () => {
+        dragging = false;
+        lightboxImage.classList.remove("is-dragging");
+      };
+      lightboxImage.addEventListener("pointerup", stopDrag);
+      lightboxImage.addEventListener("pointercancel", stopDrag);
+
+      // Reset zoom each time the lightbox opens
+      const resetOnOpen = new MutationObserver(() => {
+        if (lightboxDialog.open) resetZoom();
+      });
+      resetOnOpen.observe(lightboxDialog, { attributes: true, attributeFilter: ["open"] });
+    }
   }
 
   /* 5. Floating glass toast ------------------------------- */
