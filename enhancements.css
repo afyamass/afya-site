@@ -1141,42 +1141,19 @@ html[data-theme="light"] .ye-footer-logo-light { display: block; }
   margin-inline-start: auto;
 }
 
+/* Mobile: restore original layout (logo left, controls right) */
 @media (max-width: 1060px) {
   .header-inner {
-    column-gap: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
   }
-}
-
-@media (max-width: 680px) {
-  .header-inner {
-    column-gap: 0.5rem;
+  .header-inner > .brand {
+    justify-self: auto;
   }
-  .brand {
-    gap: 0.55rem;
-  }
-  .brand-mark {
-    width: 36px;
-    height: 31px;
-  }
-  .brand-name {
-    font-size: 1.38rem;
-  }
-  .brand-sub {
-    font-size: 0.62rem;
-  }
-  .header-actions {
-    gap: 0.45rem;
-  }
-  .drawer-toggle,
-  .theme-toggle {
-    width: 38px;
-    height: 38px;
-  }
-}
-
-@media (max-width: 480px) {
-  .header-inner .brand-sub {
-    display: none;
+  .header-right {
+    margin-inline-start: auto;
   }
 }
 
