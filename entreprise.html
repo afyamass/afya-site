@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="enhancements.css?v=30">
+  <link rel="stylesheet" href="enhancements.css?v=31">
   <script>(function(){try{var t=localStorage.getItem("afya-theme")||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
 </head>
 <body>
@@ -104,138 +104,141 @@
     </div>
   </dialog>
 
-  <main id="main-content">
-    <!-- ENR-Style Editorial Page Hero -->
-    <section class="page-hero" id="profil">
-      <div class="page-hero-bg" aria-hidden="true">
-        <img src="assets/images/pignon-briques-grue.jpg" alt="" width="1200" height="1600">
-      </div>
-      <div class="container page-hero-inner">
-        <nav class="breadcrumb" aria-label="Fil d'Ariane">
-          <a href="index.html" data-i18n="breadHome">Accueil</a>
-          <span aria-hidden="true">/</span>
-          <span data-i18n="navAbout">À propos</span>
-        </nav>
-        <h1 data-i18n="entHeroTitle">AFYA en bref — Rigueur structurelle et mobilité nationale.</h1>
-        <p data-i18n="entHeroLead">
-          Implantée au 20 rue Mirabeau à Blois (41000), AFYA Maçonnerie SARL accompagne les maîtres d'ouvrage publics, privés, constructeurs et particuliers sur l'ensemble du territoire français.
-        </p>
-      </div>
-    </section>
+  <!-- App-style viewport scroll container -->
+  <div class="page-scroll" id="page-scroll">
+    <main id="main-content">
+      <!-- ENR-Style Editorial Page Hero -->
+      <section class="page-hero" id="profil">
+        <div class="page-hero-bg" aria-hidden="true">
+          <img src="assets/images/pignon-briques-grue.jpg" alt="" width="1200" height="1600">
+        </div>
+        <div class="container page-hero-inner">
+          <nav class="breadcrumb" aria-label="Fil d'Ariane">
+            <a href="index.html" data-i18n="breadHome">Accueil</a>
+            <span aria-hidden="true">/</span>
+            <span data-i18n="navAbout">À propos</span>
+          </nav>
+          <h1 data-i18n="entHeroTitle">AFYA en bref — Rigueur structurelle et mobilité nationale.</h1>
+          <p data-i18n="entHeroLead">
+            Implantée au 20 rue Mirabeau à Blois (41000), AFYA Maçonnerie SARL accompagne les maîtres d'ouvrage publics, privés, constructeurs et particuliers sur l'ensemble du territoire français.
+          </p>
+        </div>
+      </section>
 
-    <!-- Headline Metric Cards -->
-    <section class="figures-band">
-      <div class="container figures-grid">
-        <div class="figure-cell">
-          <span class="figure-num">13</span>
-          <span class="figure-title" data-i18n="entFig1Title">Régions françaises</span>
-          <span class="figure-sub" data-i18n="entFig1Sub">Déploiement d'équipes sur tout l'Hexagone</span>
-        </div>
-        <div class="figure-cell">
-          <span class="figure-num">SARL</span>
-          <span class="figure-title" data-i18n="entFig2Title">Société française</span>
-          <span class="figure-sub" data-i18n="entFig2Sub">Capital social de 1 000 € · Blois (41)</span>
-        </div>
-        <div class="figure-cell">
-          <span class="figure-num">NF / CE</span>
-          <span class="figure-title" data-i18n="entFig3Title">Exigence matériaux</span>
-          <span class="figure-sub" data-i18n="entFig3Sub">Blocs béton, briques terre cuite &amp; pierre</span>
-        </div>
-        <div class="figure-cell">
-          <span class="figure-num">99 ans</span>
-          <span class="figure-title" data-i18n="entFig4Title">Ancrage durable</span>
-          <span class="figure-sub" data-i18n="entFig4Sub">Engagement pérenne inscrit aux statuts</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Editorial Report Block (modeled on ronesans.com/en/enr-top-250) -->
-    <section class="section" id="deploiement">
-      <div class="container sector-detail-list">
-        <article class="sector-row" data-reveal>
-          <div class="sector-copy">
-            <h3 data-i18n="entSec1Title">Une position centrale au cœur de la France</h3>
-            <p data-i18n="entSec1P1">
-              Le choix de Blois (Loir-et-Cher) comme siège social confère à AFYA Maçonnerie un axe logistique privilégié pour mobiliser rapidement ses équipes vers l'Île-de-France, le Grand Ouest, le Nord, le Grand Est, la vallée du Rhône ou la façade Atlantique.
-            </p>
-            <ul class="sector-bullets">
-              <li data-i18n="entSec1B1">Interventions en marchés privés, sous-traitance gros œuvre et chantiers particuliers</li>
-              <li data-i18n="entSec1B2">Respect strict des plans d'exécution, aplombs, arases étanches et chaînages</li>
-              <li data-i18n="entSec1B3">Interlocuteur technique unique du chiffrage jusqu'à la réception</li>
-            </ul>
-            <a href="index.html#france-map-section" class="btn btn-primary btn-sm" data-i18n="entMapBtn">Consulter la carte interactive</a>
+      <!-- Headline Metric Cards -->
+      <section class="figures-band">
+        <div class="container figures-grid">
+          <div class="figure-cell">
+            <span class="figure-num">13</span>
+            <span class="figure-title" data-i18n="entFig1Title">Régions françaises</span>
+            <span class="figure-sub" data-i18n="entFig1Sub">Déploiement d'équipes sur tout l'Hexagone</span>
           </div>
-          <div class="sector-media">
-            <img src="assets/images/maison-parpaings-facade.jpg" alt="Façade en parpaings et toiture réalisée avec précision" width="1200" height="1600" loading="lazy">
+          <div class="figure-cell">
+            <span class="figure-num">SARL</span>
+            <span class="figure-title" data-i18n="entFig2Title">Société française</span>
+            <span class="figure-sub" data-i18n="entFig2Sub">Capital social de 1 000 € · Blois (41)</span>
           </div>
-        </article>
+          <div class="figure-cell">
+            <span class="figure-num">NF / CE</span>
+            <span class="figure-title" data-i18n="entFig3Title">Exigence matériaux</span>
+            <span class="figure-sub" data-i18n="entFig3Sub">Blocs béton, briques terre cuite &amp; pierre</span>
+          </div>
+          <div class="figure-cell">
+            <span class="figure-num">99 ans</span>
+            <span class="figure-title" data-i18n="entFig4Title">Ancrage durable</span>
+            <span class="figure-sub" data-i18n="entFig4Sub">Engagement pérenne inscrit aux statuts</span>
+          </div>
+        </div>
+      </section>
 
-        <article class="sector-row" data-reveal>
-          <div class="sector-copy">
-            <h3 data-i18n="entSec2Title">Objet social &amp; périmètre technique</h3>
-            <p data-i18n="entSec2P1">
-              Conformément à nos statuts officiels, AFYA Maçonnerie réalise en France tous travaux de maçonnerie de murs et cloisons : construction, montage et élévation de murs porteurs ou non porteurs en parpaings, briques, pierres et blocs béton, ainsi que la réalisation de murs de clôture.
-            </p>
-            <div class="blade-actions">
-              <a href="secteurs.html" class="btn btn-primary btn-sm" data-i18n="megaSecBtn">Tous nos métiers</a>
-              <a href="projets.html" class="btn btn-outline btn-sm" data-i18n="seeAllProjects">Tous les projets &amp; vidéos</a>
+      <!-- Editorial Report Block (modeled on ronesans.com/en/enr-top-250) -->
+      <section class="section" id="deploiement">
+        <div class="container sector-detail-list">
+          <article class="sector-row" data-reveal>
+            <div class="sector-copy">
+              <h3 data-i18n="entSec1Title">Une position centrale au cœur de la France</h3>
+              <p data-i18n="entSec1P1">
+                Le choix de Blois (Loir-et-Cher) comme siège social confère à AFYA Maçonnerie un axe logistique privilégié pour mobiliser rapidement ses équipes vers l'Île-de-France, le Grand Ouest, le Nord, le Grand Est, la vallée du Rhône ou la façade Atlantique.
+              </p>
+              <ul class="sector-bullets">
+                <li data-i18n="entSec1B1">Interventions en marchés privés, sous-traitance gros œuvre et chantiers particuliers</li>
+                <li data-i18n="entSec1B2">Respect strict des plans d'exécution, aplombs, arases étanches et chaînages</li>
+                <li data-i18n="entSec1B3">Interlocuteur technique unique du chiffrage jusqu'à la réception</li>
+              </ul>
+              <a href="index.html#france-map-section" class="btn btn-primary btn-sm" data-i18n="entMapBtn">Consulter la carte interactive</a>
             </div>
-          </div>
-          <div class="sector-media">
-            <img src="assets/images/elevation-mur-nf.jpg" alt="Blocs béton certifiés NF montés au cordeau" width="1200" height="1600" loading="lazy">
-          </div>
-        </article>
-      </div>
-    </section>
-  </main>
+            <div class="sector-media">
+              <img src="assets/images/maison-parpaings-facade.jpg" alt="Façade en parpaings et toiture réalisée avec précision" width="1200" height="1600" loading="lazy">
+            </div>
+          </article>
 
-  <!-- Shared 4-Column Footer -->
-  <footer class="site-footer">
-    <div class="container footer-sitemap">
-      <div class="footer-about">
-        <a href="index.html" class="brand brand-light">
-          <span class="brand-text">
-            <span class="brand-name">AFYA MAÇONNERIE</span>
-            <span class="brand-sub" data-i18n="brandSub">Maçonnerie &amp; Gros Œuvre</span>
-          </span>
-        </a>
-        <p data-i18n="footerSub">SARL au capital de 1 000 € — Siège : 20 rue Mirabeau, 41000 Blois · Intervention dans toute la France.</p>
+          <article class="sector-row" data-reveal>
+            <div class="sector-copy">
+              <h3 data-i18n="entSec2Title">Objet social &amp; périmètre technique</h3>
+              <p data-i18n="entSec2P1">
+                Conformément à nos statuts officiels, AFYA Maçonnerie réalise en France tous travaux de maçonnerie de murs et cloisons : construction, montage et élévation de murs porteurs ou non porteurs en parpaings, briques, pierres et blocs béton, ainsi que la réalisation de murs de clôture.
+              </p>
+              <div class="blade-actions">
+                <a href="secteurs.html" class="btn btn-primary btn-sm" data-i18n="megaSecBtn">Tous nos métiers</a>
+                <a href="projets.html" class="btn btn-outline btn-sm" data-i18n="seeAllProjects">Tous les projets &amp; vidéos</a>
+              </div>
+            </div>
+            <div class="sector-media">
+              <img src="assets/images/elevation-mur-nf.jpg" alt="Blocs béton certifiés NF montés au cordeau" width="1200" height="1600" loading="lazy">
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared 4-Column Footer -->
+    <footer class="site-footer">
+      <div class="container footer-sitemap">
+        <div class="footer-about">
+          <a href="index.html" class="brand brand-light">
+            <span class="brand-text">
+              <span class="brand-name">AFYA MAÇONNERIE</span>
+              <span class="brand-sub" data-i18n="brandSub">Maçonnerie &amp; Gros Œuvre</span>
+            </span>
+          </a>
+          <p data-i18n="footerSub">SARL au capital de 1 000 € — Siège : 20 rue Mirabeau, 41000 Blois · Intervention dans toute la France.</p>
+        </div>
+        <div class="footer-col">
+          <h3 data-i18n="navAbout">À propos</h3>
+          <ul>
+            <li><a href="entreprise.html" data-i18n="megaAboutL1">Profil &amp; Vision</a></li>
+            <li><a href="entreprise.html#deploiement" data-i18n="megaAboutL2">Déploiement National</a></li>
+            <li><a href="index.html#france-map-section" data-i18n="megaAboutL3">Carte d'intervention</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 data-i18n="navServices">Domaines d'activité</h3>
+          <ul>
+            <li><a href="secteurs.html#porteurs" data-i18n="tabParpaingTitle">Murs porteurs en parpaings</a></li>
+            <li><a href="secteurs.html#briques" data-i18n="tabBriqueTitle">Briques terre cuite &amp; pignons</a></li>
+            <li><a href="secteurs.html#cloisons" data-i18n="tabCloisonTitle">Cloisons &amp; bâtiments pro</a></li>
+            <li><a href="secteurs.html#clotures" data-i18n="tabClotureTitle">Murs de clôture &amp; pierre</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 data-i18n="navProjects">Projets &amp; Contact</h3>
+          <ul>
+            <li><a href="projets.html" data-i18n="megaProjL1">Cahier photo — Pellicule</a></li>
+            <li><a href="projets.html#videos" data-i18n="megaProjL2">Chantiers en direct (Vidéo)</a></li>
+            <li><a href="index.html#contact" data-i18n="formHeading">Assistant de devis</a></li>
+          </ul>
+        </div>
       </div>
-      <div class="footer-col">
-        <h3 data-i18n="navAbout">À propos</h3>
-        <ul>
-          <li><a href="entreprise.html" data-i18n="megaAboutL1">Profil &amp; Vision</a></li>
-          <li><a href="entreprise.html#deploiement" data-i18n="megaAboutL2">Déploiement National</a></li>
-          <li><a href="index.html#france-map-section" data-i18n="megaAboutL3">Carte d'intervention</a></li>
-        </ul>
+      <div class="container footer-bottom">
+        <p data-i18n="copyright">© 2026 AFYA Maçonnerie SARL. Intervention dans toute la France.</p>
+        <button type="button" class="link-btn" id="open-legal" data-i18n="legalBtn">Mentions légales</button>
+        <div class="ye-footer-badge" aria-label="Site conçu et développé par YE CREATION — Digital & AI Solutions">
+          <img class="ye-footer-logo ye-footer-logo-dark" src="assets/images/ye-logo-dark.png" alt="YE CREATION — Digital &amp; AI Solutions" width="507" height="106" loading="lazy">
+          <img class="ye-footer-logo ye-footer-logo-light" src="assets/images/ye-logo-light.png" alt="YE CREATION — Digital &amp; AI Solutions" width="507" height="106" loading="lazy">
+        </div>
       </div>
-      <div class="footer-col">
-        <h3 data-i18n="navServices">Domaines d'activité</h3>
-        <ul>
-          <li><a href="secteurs.html#porteurs" data-i18n="tabParpaingTitle">Murs porteurs en parpaings</a></li>
-          <li><a href="secteurs.html#briques" data-i18n="tabBriqueTitle">Briques terre cuite &amp; pignons</a></li>
-          <li><a href="secteurs.html#cloisons" data-i18n="tabCloisonTitle">Cloisons &amp; bâtiments pro</a></li>
-          <li><a href="secteurs.html#clotures" data-i18n="tabClotureTitle">Murs de clôture &amp; pierre</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h3 data-i18n="navProjects">Projets &amp; Contact</h3>
-        <ul>
-          <li><a href="projets.html" data-i18n="megaProjL1">Cahier photo — Pellicule</a></li>
-          <li><a href="projets.html#videos" data-i18n="megaProjL2">Chantiers en direct (Vidéo)</a></li>
-          <li><a href="index.html#contact" data-i18n="formHeading">Assistant de devis</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="container footer-bottom">
-      <p data-i18n="copyright">© 2026 AFYA Maçonnerie SARL. Intervention dans toute la France.</p>
-      <button type="button" class="link-btn" id="open-legal" data-i18n="legalBtn">Mentions légales</button>
-      <div class="ye-footer-badge" aria-label="Site conçu et développé par YE CREATION — Digital & AI Solutions">
-        <img class="ye-footer-logo ye-footer-logo-dark" src="assets/images/ye-logo-dark.png" alt="YE CREATION — Digital &amp; AI Solutions" width="507" height="106" loading="lazy">
-        <img class="ye-footer-logo ye-footer-logo-light" src="assets/images/ye-logo-light.png" alt="YE CREATION — Digital &amp; AI Solutions" width="507" height="106" loading="lazy">
-      </div>
-    </div>
-  </footer>
+    </footer>
+  </div>
 
   <dialog class="legal-dialog" id="legal-dialog" aria-labelledby="legal-dialog-title">
     <div class="legal-shell">
@@ -254,7 +257,7 @@
     </div>
   </dialog>
 
-  <script src="script.js"></script>
-  <script src="enhancements.js?v=11"></script>
+  <script src="script.js?v=5"></script>
+  <script src="enhancements.js?v=12"></script>
 </body>
 </html>

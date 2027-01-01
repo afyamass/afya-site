@@ -100,10 +100,12 @@ let lastSubmittedSummary = "";
 // Header scroll & Mega-menu hover state
 const siteHeader = document.getElementById("site-header");
 if (siteHeader) {
+  const pageScroller = document.getElementById("page-scroll");
   function handleScroll() {
-    siteHeader.classList.toggle("is-scrolled", window.scrollY > 40);
+    const y = pageScroller ? pageScroller.scrollTop : window.scrollY;
+    siteHeader.classList.toggle("is-scrolled", y > 40);
   }
-  window.addEventListener("scroll", handleScroll, { passive: true });
+  (pageScroller || window).addEventListener("scroll", handleScroll, { passive: true });
   handleScroll();
 
   document.querySelectorAll(".nav-item").forEach((item) => {

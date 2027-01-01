@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=7">
-  <link rel="stylesheet" href="enhancements.css?v=30">
+  <link rel="stylesheet" href="enhancements.css?v=31">
   <script>(function(){try{var t=localStorage.getItem("afya-theme")||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
 </head>
 <body>
@@ -106,742 +106,745 @@
     </div>
   </dialog>
 
-  <main id="main-content">
-    <!-- 1. Rönesans-Style Full-Bleed Edge-to-Edge Hero Slider -->
-    <section class="corp-hero" id="top">
-      <div class="corp-hero-viewport" id="hero-carousel" style="--slide-idx: 0;">
-        <div class="corp-hero-track" id="hero-carousel-track">
-          <div class="corp-hero-slide">
-            <img src="assets/images/pignon-briques-grue.jpg" alt="Pignon en briques terre cuite et grue sur chantier" width="1200" height="1600" fetchpriority="high">
-          </div>
-          <div class="corp-hero-slide">
-            <img src="assets/images/maison-parpaings-porche.jpg" alt="Élévation gros œuvre d'une maison individuelle en parpaings" width="1200" height="1600">
-          </div>
-          <div class="corp-hero-slide">
-            <img src="assets/images/cloison-industrielle.jpg" alt="Cloisons maçonnées dans un bâtiment professionnel" width="1200" height="1600">
-          </div>
-          <div class="corp-hero-slide">
-            <img src="assets/images/fondations-parpaings.jpg" alt="Fondations et soubassements armés en parpaings" width="1200" height="1600">
-          </div>
-        </div>
-        <div class="corp-hero-scrim" aria-hidden="true"></div>
-      </div>
-
-      <div class="container corp-hero-content">
-        <div class="live-badge">
-          <span class="live-dot" aria-hidden="true"></span>
-          <span>AFYA Maçonnerie • Intervention Nationale 24/7</span>
-        </div>
-        <h1 class="corp-hero-title" id="hero-dynamic-title" data-i18n="heroTitle">Construire des structures durables partout en France.</h1>
-        <p class="corp-hero-lead" id="hero-dynamic-lead" data-i18n="heroLead">
-          AFYA Maçonnerie déploie ses équipes sur l'ensemble du territoire national pour l'élévation de murs porteurs, cloisons industrielles, façades en briques et murs de clôture.
-        </p>
-        <div class="corp-hero-actions">
-          <a href="#apropos" class="btn btn-primary">Découvrir notre déploiement</a>
-          <a href="#contact" class="btn btn-ghost">Demander un devis gratuit</a>
-        </div>
-      </div>
-
-      <div class="corp-hero-bar">
-        <div class="container corp-hero-bar-inner">
-          <div class="hero-tabs" id="hero-switcher" role="tablist" aria-label="Chantiers à la une">
-            <button type="button" class="hero-tab is-active" role="tab" aria-selected="true" data-slide="0">
-              <span class="hero-tab-progress" aria-hidden="true"></span>
-              <span class="hero-tab-num">01</span>
-              <span class="hero-tab-label" data-i18n="heroSlide1">Pignons &amp; Briques</span>
-            </button>
-            <button type="button" class="hero-tab" role="tab" aria-selected="false" data-slide="1">
-              <span class="hero-tab-progress" aria-hidden="true"></span>
-              <span class="hero-tab-num">02</span>
-              <span class="hero-tab-label" data-i18n="heroSlide2">Gros Œuvre Résidentiel</span>
-            </button>
-            <button type="button" class="hero-tab" role="tab" aria-selected="false" data-slide="2">
-              <span class="hero-tab-progress" aria-hidden="true"></span>
-              <span class="hero-tab-num">03</span>
-              <span class="hero-tab-label" data-i18n="heroSlide3">Bâtiments Industriels</span>
-            </button>
-            <button type="button" class="hero-tab" role="tab" aria-selected="false" data-slide="3">
-              <span class="hero-tab-progress" aria-hidden="true"></span>
-              <span class="hero-tab-num">04</span>
-              <span class="hero-tab-label" data-i18n="heroSlide4">Fondations &amp; Clôtures</span>
-            </button>
-          </div>
-          <div class="hero-arrows">
-            <button type="button" class="icon-btn" id="hero-prev" aria-label="Diapositive précédente">
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M15 18l-6-6 6-6"/></svg>
-            </button>
-            <button type="button" class="icon-btn" id="hero-next" aria-label="Diapositive suivante">
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M9 18l6-6-6-6"/></svg>
-            </button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 2. Rönesans "In Brief" Monumental Figures Strip -->
-    <section class="figures-band" aria-label="Repères clés">
-      <div class="container figures-grid">
-        <div class="figure-cell">
-          <span class="figure-num">100%</span>
-          <span class="figure-title" data-i18n="fig1Title">Couverture France entière</span>
-          <span class="figure-sub" data-i18n="fig1Sub">Mobilité nationale dans les 13 régions</span>
-        </div>
-        <div class="figure-cell">
-          <span class="figure-num">4</span>
-          <span class="figure-title" data-i18n="fig2Title">Domaines d'activité BTP</span>
-          <span class="figure-sub" data-i18n="fig2Sub">Porteurs, briques, cloisons pro &amp; clôtures</span>
-        </div>
-        <div class="figure-cell">
-          <span class="figure-num">NF / CE</span>
-          <span class="figure-title" data-i18n="fig3Title">Matériaux certifiés</span>
-          <span class="figure-sub" data-i18n="fig3Sub">Parpaings, blocs béton, briques &amp; pierre</span>
-        </div>
-        <div class="figure-cell">
-          <span class="figure-num">41000</span>
-          <span class="figure-title" data-i18n="fig4Title">Siège central à Blois</span>
-          <span class="figure-sub" data-i18n="fig4Sub">SARL établie au 20 rue Mirabeau</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. À propos & Déploiement National -->
-    <section class="section" id="apropos">
-      <div class="container">
-        <article class="spotlight-card" data-reveal>
-          <div class="spotlight-copy">
-            <span class="masonry-stamp">
-              <svg viewBox="0 0 24 14" width="22" height="13" fill="none" aria-hidden="true">
-                <rect x="0.75" y="0.75" width="9.5" height="4.5" stroke="currentColor" stroke-width="1.3"/>
-                <rect x="12.75" y="0.75" width="10.5" height="4.5" stroke="currentColor" stroke-width="1.3"/>
-                <rect x="0.75" y="7.75" width="4.5" height="5.5" stroke="currentColor" stroke-width="1.3"/>
-                <rect x="7.75" y="7.75" width="10" height="5.5" stroke="currentColor" stroke-width="1.3"/>
-                <rect x="20" y="7.75" width="3.25" height="5.5" stroke="currentColor" stroke-width="1.3"/>
-              </svg>
-              DTU 20.1 · NF / CE · Gros Œuvre
-            </span>
-            <h2>Capacité d'intervention nationale pour les maîtres d'ouvrage exigeants.</h2>
-            <p>
-              Implantée au cœur de la France à Blois (20 rue Mirabeau, 41000), AFYA Maçonnerie SARL structure ses interventions autour de standards rigoureux de gros œuvre, répondant aux besoins des constructeurs, entreprises générales et particuliers sur tout le territoire.
-            </p>
-            <div class="spotlight-metrics">
-              <div>
-                <strong>13</strong>
-                <span>Régions couvertes</span>
-              </div>
-              <div>
-                <strong>B2B &amp; B2C</strong>
-                <span>Pros &amp; Particuliers</span>
-              </div>
-              <div>
-                <strong>SARL</strong>
-                <span>Capital 1 000 € · Blois</span>
-              </div>
+  <!-- App-style viewport scroll container -->
+  <div class="page-scroll" id="page-scroll">
+    <main id="main-content">
+      <!-- 1. Rönesans-Style Full-Bleed Edge-to-Edge Hero Slider -->
+      <section class="corp-hero" id="top">
+        <div class="corp-hero-viewport" id="hero-carousel" style="--slide-idx: 0;">
+          <div class="corp-hero-track" id="hero-carousel-track">
+            <div class="corp-hero-slide">
+              <img src="assets/images/pignon-briques-grue.jpg" alt="Pignon en briques terre cuite et grue sur chantier" width="1200" height="1600" fetchpriority="high">
             </div>
-            <a href="#france-map-section" class="btn btn-primary">Explorer notre carte d'intervention</a>
+            <div class="corp-hero-slide">
+              <img src="assets/images/maison-parpaings-porche.jpg" alt="Élévation gros œuvre d'une maison individuelle en parpaings" width="1200" height="1600">
+            </div>
+            <div class="corp-hero-slide">
+              <img src="assets/images/cloison-industrielle.jpg" alt="Cloisons maçonnées dans un bâtiment professionnel" width="1200" height="1600">
+            </div>
+            <div class="corp-hero-slide">
+              <img src="assets/images/fondations-parpaings.jpg" alt="Fondations et soubassements armés en parpaings" width="1200" height="1600">
+            </div>
           </div>
-          <div class="spotlight-media">
-            <img src="assets/images/chantier-equipe-mur.jpg" alt="Équipe de maçonnerie en intervention sur échafaudage" width="900" height="1600" loading="lazy">
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- 4. Fields of Activity (Domaines d'activité) -->
-    <section class="section section-platinum" id="expertises">
-      <div class="container">
-        <div class="section-head section-head-split">
-          <div>
-            <h2 class="section-title">Domaines d'activité</h2>
-            <p class="section-desc">
-              Quatre pôles opérationnels couvrant la maçonnerie structurelle, les façades en briques, les bâtiments professionnels et les murs de clôture.
-            </p>
-          </div>
-          <a href="#comparateur" class="btn btn-outline btn-sm">Comparer fondations ↔ élévation</a>
+          <div class="corp-hero-scrim" aria-hidden="true"></div>
         </div>
 
-        <div class="blades-stage" id="blades-stage" data-reveal>
-          <article class="blade is-active" data-blade="parpaing">
-            <button type="button" class="blade-trigger" aria-expanded="true">
-              <span class="blade-index">01</span>
-              <span class="blade-spine">Murs porteurs en parpaings</span>
-            </button>
-            <div class="blade-bg">
-              <img src="assets/images/elevation-mur-nf.jpg" alt="Mur en parpaings certifiés NF monté au cordeau" width="1200" height="1600" loading="lazy">
-            </div>
-            <div class="blade-content">
-              <h3>Murs porteurs &amp; élévation en blocs béton</h3>
-              <p>Construction d'ouvrages structurels en parpaings creux ou pleins certifiés NF/CE : soubassements, arases étanches, linteaux et chaînages verticaux et horizontaux.</p>
-              <div class="blade-actions">
-                <button type="button" class="btn btn-primary btn-sm blade-cta" data-project-value="Murs porteurs / Gros œuvre">Demander un devis</button>
-                <a href="#realisations" class="btn btn-ghost btn-sm">Voir les chantiers</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="blade" data-blade="brique">
-            <button type="button" class="blade-trigger" aria-expanded="false">
-              <span class="blade-index">02</span>
-              <span class="blade-spine">Briques terre cuite &amp; pignons</span>
-            </button>
-            <div class="blade-bg">
-              <img src="assets/images/pignon-briques-grue.jpg" alt="Pignon en briques terre cuite et arase béton" width="1200" height="1600" loading="lazy">
-            </div>
-            <div class="blade-content">
-              <h3>Briques terre cuite &amp; pointes de pignon</h3>
-              <p>Montage de façades et pignons en briques terre cuite avec alignement précis des rampants, coffrage des arases béton armé et préparation avant charpente.</p>
-              <div class="blade-actions">
-                <button type="button" class="btn btn-primary btn-sm blade-cta" data-project-value="Maçonnerie pierre / brique">Demander un devis</button>
-                <a href="#realisations" class="btn btn-ghost btn-sm">Voir les chantiers</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="blade" data-blade="cloison">
-            <button type="button" class="blade-trigger" aria-expanded="false">
-              <span class="blade-index">03</span>
-              <span class="blade-spine">Cloisons &amp; bâtiments pro</span>
-            </button>
-            <div class="blade-bg">
-              <img src="assets/images/cloison-industrielle.jpg" alt="Cloison maçonnée dans un hall industriel sur échafaudage" width="1200" height="1600" loading="lazy">
-            </div>
-            <div class="blade-content">
-              <h3>Cloisons maçonnées &amp; locaux professionnels</h3>
-              <p>Érection de murs séparatifs durables pour halls industriels, ateliers, locaux commerciaux et habitations. Travail sécurisé sur échafaudage avec cadence maîtrisée.</p>
-              <div class="blade-actions">
-                <button type="button" class="btn btn-primary btn-sm blade-cta" data-project-value="Cloisons intérieures">Demander un devis</button>
-                <a href="#realisations" class="btn btn-ghost btn-sm">Voir les chantiers</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="blade" data-blade="cloture">
-            <button type="button" class="blade-trigger" aria-expanded="false">
-              <span class="blade-index">04</span>
-              <span class="blade-spine">Murs de clôture &amp; pierre</span>
-            </button>
-            <div class="blade-bg">
-              <img src="assets/images/fondations-parpaings.jpg" alt="Fondations en parpaings dans tranchée avec armatures" width="1200" height="1600" loading="lazy">
-            </div>
-            <div class="blade-content">
-              <h3>Murs de clôture, fondations &amp; pierre</h3>
-              <p>Fondations hors gel, semelles filantes, raidisseurs verticaux et montage de murs de clôture en parpaings, blocs béton ou pierre pour sécuriser durablement votre terrain.</p>
-              <div class="blade-actions">
-                <button type="button" class="btn btn-primary btn-sm blade-cta" data-project-value="Mur de clôture">Demander un devis</button>
-                <a href="#realisations" class="btn btn-ghost btn-sm">Voir les chantiers</a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4b. Interactive Before / After Construction Comparator -->
-    <section class="section" id="comparateur">
-      <div class="container compare-layout">
-        <div class="compare-copy" data-reveal>
-          <h2 class="section-title">Des fondations jusqu'à l'élévation finie</h2>
-          <p class="section-desc">
-            Faites glisser le curseur pour comparer l'étape des fondations armées en soubassement et le résultat final d'une élévation de maison individuelle en parpaings avec arase étanche et linteaux.
+        <div class="container corp-hero-content">
+          <div class="live-badge">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span>AFYA Maçonnerie • Intervention Nationale 24/7</span>
+          </div>
+          <h1 class="corp-hero-title" id="hero-dynamic-title" data-i18n="heroTitle">Construire des structures durables partout en France.</h1>
+          <p class="corp-hero-lead" id="hero-dynamic-lead" data-i18n="heroLead">
+            AFYA Maçonnerie déploie ses équipes sur l'ensemble du territoire national pour l'élévation de murs porteurs, cloisons industrielles, façades en briques et murs de clôture.
           </p>
-          <dl class="compare-facts">
-            <div>
-              <dt>Phase soubassement</dt>
-              <dd>Semelles filantes, attentes de chaînage vertical et parpaings pleins en fond de fouille.</dd>
-            </div>
-            <div>
-              <dt>Phase élévation</dt>
-              <dd>Murs porteurs montés au cordeau, linteaux béton armé et enduit hydrofuge de pied de mur.</dd>
-            </div>
-          </dl>
-        </div>
-
-        <div class="curtain-box" id="curtain-box" data-reveal>
-          <div class="curtain-stage" style="--split: 50%;">
-            <img class="curtain-img curtain-after" src="assets/images/maison-parpaings-porche.jpg" alt="Maison individuelle élevée en parpaings" width="1200" height="1600" loading="lazy">
-            <div class="curtain-before-wrap">
-              <img class="curtain-img curtain-before" src="assets/images/fondations-parpaings.jpg" alt="Soubassement et fondations en parpaings" width="1200" height="1600" loading="lazy">
-            </div>
-            <span class="curtain-pill curtain-pill-start">Fondations</span>
-            <span class="curtain-pill curtain-pill-end">Élévation</span>
-            <div class="curtain-divider" aria-hidden="true">
-              <span class="curtain-knob">
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"><path d="M9 18l-6-6 6-6M15 6l6 6-6 6"/></svg>
-              </span>
-            </div>
-            <input type="range" class="curtain-range" id="curtain-range" min="8" max="92" value="50" aria-label="Comparer les fondations et l'élévation terminée">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. Cahier de réalisations (Default Auto-Sliding Pellicule Carousel) -->
-    <section class="section" id="realisations">
-      <div class="container">
-        <div class="section-head section-head-split">
-          <div>
-            <h2 class="section-title" data-i18n="projectsTitle">Cahier de réalisations</h2>
-            <p class="section-desc" data-i18n="projectsDesc">
-              Parcourez nos chantiers en carrousel panoramique (Pellicule) ou accédez à la médiathèque complète photos et vidéos.
-            </p>
-          </div>
-
-          <div class="portfolio-controls">
-            <div class="filter-bar" role="tablist" aria-label="Filtrer les réalisations">
-              <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true" data-i18n="filterAll">Tout voir</button>
-              <button type="button" class="filter-btn" data-filter="elevation" role="tab" aria-selected="false" data-i18n="filterElevation">Murs &amp; Élévation</button>
-              <button type="button" class="filter-btn" data-filter="fondations" role="tab" aria-selected="false" data-i18n="filterFoundations">Fondations</button>
-              <button type="button" class="filter-btn" data-filter="cloisons" role="tab" aria-selected="false" data-i18n="filterPartitions">Cloisons &amp; Bâtiments</button>
-            </div>
-
-            <a href="projets.html" class="btn btn-outline btn-sm" data-i18n="seeAllProjects">Tous les projets &amp; vidéos</a>
+          <div class="corp-hero-actions">
+            <a href="#apropos" class="btn btn-primary">Découvrir notre déploiement</a>
+            <a href="#contact" class="btn btn-ghost">Demander un devis gratuit</a>
           </div>
         </div>
 
-        <div class="gallery-wrap" id="gallery-wrap">
-          <div class="masonry-grid" id="gallery-grid" data-view="strip" data-reveal>
-            <figure class="gallery-card is-featured" data-category="elevation">
-              <button type="button" class="gallery-trigger" data-src="assets/images/maison-parpaings-porche.jpg" data-caption-fr="Maison individuelle en parpaings — ouvertures, linteaux béton et enduit hydrofuge de soubassement.">
-                <img src="assets/images/maison-parpaings-porche.jpg" alt="Façade et porche de maison individuelle en parpaings avec arase étanche" width="1200" height="1600" loading="lazy">
-                <span class="gallery-meta">
-                  <strong data-i18n="gal1Title">Maison individuelle — Gros œuvre</strong>
-                  <span data-i18n="gal1Sub">Parpaings, linteaux &amp; soubassement</span>
-                </span>
+        <div class="corp-hero-bar">
+          <div class="container corp-hero-bar-inner">
+            <div class="hero-tabs" id="hero-switcher" role="tablist" aria-label="Chantiers à la une">
+              <button type="button" class="hero-tab is-active" role="tab" aria-selected="true" data-slide="0">
+                <span class="hero-tab-progress" aria-hidden="true"></span>
+                <span class="hero-tab-num">01</span>
+                <span class="hero-tab-label" data-i18n="heroSlide1">Pignons &amp; Briques</span>
               </button>
-            </figure>
-
-            <figure class="gallery-card" data-category="elevation">
-              <button type="button" class="gallery-trigger" data-src="assets/images/pignon-briques-grue.jpg" data-caption-fr="Pignon en briques terre cuite avec arase béton prêt pour la couverture.">
-                <img src="assets/images/pignon-briques-grue.jpg" alt="Pignon en briques terre cuite avec charpente" width="1200" height="1600" loading="lazy">
-                <span class="gallery-meta">
-                  <strong data-i18n="gal2Title">Pignon en briques</strong>
-                  <span data-i18n="gal2Sub">Briques terre cuite &amp; arase béton</span>
-                </span>
+              <button type="button" class="hero-tab" role="tab" aria-selected="false" data-slide="1">
+                <span class="hero-tab-progress" aria-hidden="true"></span>
+                <span class="hero-tab-num">02</span>
+                <span class="hero-tab-label" data-i18n="heroSlide2">Gros Œuvre Résidentiel</span>
               </button>
-            </figure>
-
-            <figure class="gallery-card" data-category="fondations">
-              <button type="button" class="gallery-trigger" data-src="assets/images/fondations-parpaings.jpg" data-caption-fr="Soubassement en parpaings sur semelles filantes avec attentes de chaînage vertical.">
-                <img src="assets/images/fondations-parpaings.jpg" alt="Mur de fondation en parpaings dans tranchée avec armatures" width="1200" height="1600" loading="lazy">
-                <span class="gallery-meta">
-                  <strong data-i18n="gal3Title">Soubassement &amp; fondations</strong>
-                  <span data-i18n="gal3Sub">Parpaings pleins &amp; armatures</span>
-                </span>
+              <button type="button" class="hero-tab" role="tab" aria-selected="false" data-slide="2">
+                <span class="hero-tab-progress" aria-hidden="true"></span>
+                <span class="hero-tab-num">03</span>
+                <span class="hero-tab-label" data-i18n="heroSlide3">Bâtiments Industriels</span>
               </button>
-            </figure>
-
-            <figure class="gallery-card" data-category="cloisons">
-              <button type="button" class="gallery-trigger" data-src="assets/images/cloison-industrielle.jpg" data-caption-fr="Montage d'une cloison en blocs béton sur échafaudage dans un bâtiment professionnel.">
-                <img src="assets/images/cloison-industrielle.jpg" alt="Cloison maçonnée en blocs béton dans un hall industriel" width="1200" height="1600" loading="lazy">
-                <span class="gallery-meta">
-                  <strong data-i18n="gal4Title">Cloison de hall professionnel</strong>
-                  <span data-i18n="gal4Sub">Élévation sur échafaudage</span>
-                </span>
+              <button type="button" class="hero-tab" role="tab" aria-selected="false" data-slide="3">
+                <span class="hero-tab-progress" aria-hidden="true"></span>
+                <span class="hero-tab-num">04</span>
+                <span class="hero-tab-label" data-i18n="heroSlide4">Fondations &amp; Clôtures</span>
               </button>
-            </figure>
-
-            <figure class="gallery-card" data-category="elevation">
-              <button type="button" class="gallery-trigger" data-src="assets/images/maison-parpaings-facade.jpg" data-caption-fr="Élévation de façade en parpaings avec traitement d'étanchéité en pied de mur.">
-                <img src="assets/images/maison-parpaings-facade.jpg" alt="Façade latérale en parpaings sous toiture tuiles" width="1200" height="1600" loading="lazy">
-                <span class="gallery-meta">
-                  <strong data-i18n="gal5Title">Façade &amp; arase étanche</strong>
-                  <span data-i18n="gal5Sub">Construction résidentielle</span>
-                </span>
-              </button>
-            </figure>
-
-            <figure class="gallery-card" data-category="cloisons">
-              <button type="button" class="gallery-trigger" data-src="assets/images/chantier-equipe-mur.jpg" data-caption-fr="Pose au cordeau en équipe sur échafaudage — précision d'alignement sur grande longueur.">
-                <img src="assets/images/chantier-equipe-mur.jpg" alt="Équipe de maçons montant un mur en parpaings sur échafaudage" width="900" height="1600" loading="lazy">
-                <span class="gallery-meta">
-                  <strong data-i18n="gal6Title">Montage en équipe</strong>
-                  <span data-i18n="gal6Sub">Alignement sur grande longueur</span>
-                </span>
-              </button>
-            </figure>
-
-            <figure class="gallery-card" data-category="fondations">
-              <button type="button" class="gallery-trigger" data-src="assets/images/tranchee-chainage.jpg" data-caption-fr="Implantation au cordeau, béton de propreté et aciers de chaînage en fond de fouille.">
-                <img src="assets/images/tranchee-chainage.jpg" alt="Tranchée de fondation avec béton et aciers de chaînage" width="1200" height="1600" loading="lazy">
-                <span class="gallery-meta">
-                  <strong data-i18n="gal7Title">Implantation &amp; aciers</strong>
-                  <span data-i18n="gal7Sub">Préparation des fondations</span>
-                </span>
-              </button>
-            </figure>
-
-            <figure class="gallery-card" data-category="elevation">
-              <button type="button" class="gallery-trigger" data-src="assets/images/maison-parpaings-angle.jpg" data-caption-fr="Angle de bâtiment maçonné en parpaings avec chaînages verticaux et linteaux.">
-                <img src="assets/images/maison-parpaings-angle.jpg" alt="Angle de construction neuve en parpaings" width="1200" height="1600" loading="lazy">
-                <span class="gallery-meta">
-                  <strong data-i18n="gal8Title">Angle &amp; ouvertures</strong>
-                  <span data-i18n="gal8Sub">Gros œuvre maison neuve</span>
-                </span>
-              </button>
-            </figure>
-
-            <figure class="gallery-card" data-category="cloisons">
-              <button type="button" class="gallery-trigger" data-src="assets/images/detail-joints-parpaings.jpg" data-caption-fr="Détail de finition : régularité des joints mortier sur blocs béton.">
-                <img src="assets/images/detail-joints-parpaings.jpg" alt="Gros plan sur les joints de mortier réguliers d'un mur en parpaings" width="900" height="1600" loading="lazy">
-                <span class="gallery-meta">
-                  <strong data-i18n="gal9Title">Finition des joints</strong>
-                  <span data-i18n="gal9Sub">Soin d'exécution au mortier</span>
-                </span>
-              </button>
-            </figure>
-          </div>
-
-          <div class="strip-nav" id="strip-nav">
-            <div class="strip-dots" id="strip-dots" role="tablist" aria-label="Navigation carrousel réalisations"></div>
-            <div class="strip-arrows">
-              <button type="button" class="icon-btn icon-btn-light" id="strip-prev" aria-label="Image précédente">
+            </div>
+            <div class="hero-arrows">
+              <button type="button" class="icon-btn" id="hero-prev" aria-label="Diapositive précédente">
                 <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M15 18l-6-6 6-6"/></svg>
               </button>
-              <button type="button" class="icon-btn icon-btn-light" id="strip-next" aria-label="Image suivante">
+              <button type="button" class="icon-btn" id="hero-next" aria-label="Diapositive suivante">
                 <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M9 18l6-6-6-6"/></svg>
               </button>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- 6. Rönesans-Style Sustainability, HSE & Quality Pillars -->
-    <section class="section section-platinum" id="engagements">
-      <div class="container">
-        <div class="section-head">
-          <h2 class="section-title" data-i18n="qualTitle">Qualité, Sécurité &amp; Construction Durable</h2>
-          <p class="section-desc" data-i18n="qualDesc">
-            Nos chantiers répondent à des exigences strictes de conformité structurelle, de prévention sur site et de pérennité des ouvrages.
-          </p>
-        </div>
-
-        <div class="pillars-grid" data-reveal>
-          <article class="pillar-card">
-            <span class="pillar-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M12 2l8 4v6c0 5.5-3.4 9.7-8 11-4.6-1.3-8-5.5-8-11V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg>
-            </span>
-            <h3 data-i18n="pil1Title">Conformité &amp; Matériaux NF / CE</h3>
-            <p data-i18n="pil1Desc">Sélection rigoureuse de blocs béton, parpaings, briques terre cuite et aciers certifiés, garantissant résistance mécanique et isolation durable.</p>
-          </article>
-
-          <article class="pillar-card">
-            <span class="pillar-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg>
-            </span>
-            <h3 data-i18n="pil2Title">Sécurité &amp; Tenue de Chantier</h3>
-            <p data-i18n="pil2Desc">Montage sécurisé sur échafaudages normés, organisation méthodique des approvisionnements et nettoyage systématique en fin d'intervention.</p>
-          </article>
-
-          <article class="pillar-card">
-            <span class="pillar-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
-            </span>
-            <h3 data-i18n="pil3Title">Engagement Délais &amp; Précision</h3>
-            <p data-i18n="pil3Desc">Contrôle continu de l'aplomb, des niveaux et des arases étanches afin de livrer un support irréprochable aux corps d'état suivants.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. Nationwide France Presence & Interactive Map -->
-    <section class="section" id="france-map-section">
-      <div class="container company-layout">
-        <div class="company-story" data-reveal>
-          <h2 class="section-title" data-i18n="companyTitle">Siège central à Blois, mobilité sur toute la France.</h2>
-          <p class="company-lead" data-i18n="companyLead">
-            AFYA Maçonnerie est une Société à Responsabilité Limitée (SARL) établie au 20 rue Mirabeau à Blois (41000). Grâce à notre position centrale en France et à nos équipes mobiles, nous déployons notre savoir-faire sur l'ensemble du territoire national.
-          </p>
-
-          <div class="governance-grid">
-            <div class="gov-card">
-              <span class="gov-role" data-i18n="govCard1Role">Pilotage &amp; Qualité</span>
-              <strong data-i18n="govCard1Val">Suivi technique direct et contrôle d'aplomb sur chaque chantier</strong>
-            </div>
-            <div class="gov-card">
-              <span class="gov-role" data-i18n="govCard2Role">Mobilité Nationale</span>
-              <strong data-i18n="govCard2Val">Équipes qualifiées déployées pour particuliers et professionnels</strong>
-            </div>
-            <div class="gov-card gov-card-wide">
-              <span class="gov-role" data-i18n="legalFormLabel">Identité juridique</span>
-              <strong data-i18n="govLegalSummary">AFYA MAÇONNERIE — SARL au capital de 1 000 € · Siège : 20 rue Mirabeau, 41000 BLOIS · Intervention France entière</strong>
-            </div>
+      <!-- 2. Rönesans "In Brief" Monumental Figures Strip -->
+      <section class="figures-band" aria-label="Repères clés">
+        <div class="container figures-grid">
+          <div class="figure-cell">
+            <span class="figure-num">100%</span>
+            <span class="figure-title" data-i18n="fig1Title">Couverture France entière</span>
+            <span class="figure-sub" data-i18n="fig1Sub">Mobilité nationale dans les 13 régions</span>
+          </div>
+          <div class="figure-cell">
+            <span class="figure-num">4</span>
+            <span class="figure-title" data-i18n="fig2Title">Domaines d'activité BTP</span>
+            <span class="figure-sub" data-i18n="fig2Sub">Porteurs, briques, cloisons pro &amp; clôtures</span>
+          </div>
+          <div class="figure-cell">
+            <span class="figure-num">NF / CE</span>
+            <span class="figure-title" data-i18n="fig3Title">Matériaux certifiés</span>
+            <span class="figure-sub" data-i18n="fig3Sub">Parpaings, blocs béton, briques &amp; pierre</span>
+          </div>
+          <div class="figure-cell">
+            <span class="figure-num">41000</span>
+            <span class="figure-title" data-i18n="fig4Title">Siège central à Blois</span>
+            <span class="figure-sub" data-i18n="fig4Sub">SARL établie au 20 rue Mirabeau</span>
           </div>
         </div>
+      </section>
 
-        <aside class="territory-card" id="france-map-card" data-reveal>
-          <div class="territory-head">
-            <div class="territory-title-row">
-              <h3 data-i18n="mapTitle">Zone d'intervention — Toute la France</h3>
-              <span class="live-status">
-                <span class="pulse-dot" aria-hidden="true"></span>
-                <span data-i18n="mapLiveTag">France entière</span>
+      <!-- 3. À propos & Déploiement National -->
+      <section class="section" id="apropos">
+        <div class="container">
+          <article class="spotlight-card" data-reveal>
+            <div class="spotlight-copy">
+              <span class="masonry-stamp">
+                <svg viewBox="0 0 24 14" width="22" height="13" fill="none" aria-hidden="true">
+                  <rect x="0.75" y="0.75" width="9.5" height="4.5" stroke="currentColor" stroke-width="1.3"/>
+                  <rect x="12.75" y="0.75" width="10.5" height="4.5" stroke="currentColor" stroke-width="1.3"/>
+                  <rect x="0.75" y="7.75" width="4.5" height="5.5" stroke="currentColor" stroke-width="1.3"/>
+                  <rect x="7.75" y="7.75" width="10" height="5.5" stroke="currentColor" stroke-width="1.3"/>
+                  <rect x="20" y="7.75" width="3.25" height="5.5" stroke="currentColor" stroke-width="1.3"/>
+                </svg>
+                DTU 20.1 · NF / CE · Gros Œuvre
               </span>
+              <h2>Capacité d'intervention nationale pour les maîtres d'ouvrage exigeants.</h2>
+              <p>
+                Implantée au cœur de la France à Blois (20 rue Mirabeau, 41000), AFYA Maçonnerie SARL structure ses interventions autour de standards rigoureux de gros œuvre, répondant aux besoins des constructeurs, entreprises générales et particuliers sur tout le territoire.
+              </p>
+              <div class="spotlight-metrics">
+                <div>
+                  <strong>13</strong>
+                  <span>Régions couvertes</span>
+                </div>
+                <div>
+                  <strong>B2B &amp; B2C</strong>
+                  <span>Pros &amp; Particuliers</span>
+                </div>
+                <div>
+                  <strong>SARL</strong>
+                  <span>Capital 1 000 € · Blois</span>
+                </div>
+              </div>
+              <a href="#france-map-section" class="btn btn-primary">Explorer notre carte d'intervention</a>
             </div>
-            <p data-i18n="mapDesc">Équipes mobiles déployées depuis Blois sur l'ensemble du territoire français. Cliquez sur un pôle régional.</p>
+            <div class="spotlight-media">
+              <img src="assets/images/chantier-equipe-mur.jpg" alt="Équipe de maçonnerie en intervention sur échafaudage" width="900" height="1600" loading="lazy">
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. Fields of Activity (Domaines d'activité) -->
+      <section class="section section-platinum" id="expertises">
+        <div class="container">
+          <div class="section-head section-head-split">
+            <div>
+              <h2 class="section-title">Domaines d'activité</h2>
+              <p class="section-desc">
+                Quatre pôles opérationnels couvrant la maçonnerie structurelle, les façades en briques, les bâtiments professionnels et les murs de clôture.
+              </p>
+            </div>
+            <a href="#comparateur" class="btn btn-outline btn-sm">Comparer fondations ↔ élévation</a>
           </div>
 
-          <div class="territory-map">
-            <svg viewBox="0 0 500 470" fill="none" role="img" aria-label="Carte interactive des interventions d'AFYA Maçonnerie dans toute la France">
-              <g stroke="rgba(244,247,251,0.06)" stroke-width="1">
-                <path d="M0 78H500M0 156H500M0 234H500M0 312H500M0 390H500"/>
-                <path d="M100 0V470M200 0V470M300 0V470M400 0V470"/>
-              </g>
-              <path
-                d="M256 32 L296 54 L344 70 L424 116 L408 182 L434 256 L448 344 L388 392 L322 398 L292 436 L152 418 L156 324 L132 232 L44 170 L108 136 L142 100 L198 92 L224 54 Z"
-                fill="rgba(26, 120, 230, 0.08)"
-                stroke="rgba(244, 247, 251, 0.28)"
-                stroke-width="1.8"
-                stroke-linejoin="round"
-              />
-              <path
-                d="M456 392 L470 404 L466 444 L450 434 Z"
-                fill="rgba(26, 120, 230, 0.08)"
-                stroke="rgba(244, 247, 251, 0.24)"
-                stroke-width="1.5"
-              />
-              <g class="france-network" stroke="rgba(26, 120, 230, 0.44)" stroke-width="1.5" stroke-dasharray="5 6">
-                <path d="M232 202 Q240 166 258 136"/>
-                <path d="M232 202 Q238 124 266 58"/>
-                <path d="M232 202 Q324 148 412 134"/>
-                <path d="M232 202 Q296 232 346 276"/>
-                <path d="M232 202 Q308 298 368 380"/>
-                <path d="M232 202 Q186 260 166 326"/>
-                <path d="M232 202 Q180 196 134 212"/>
-              </g>
-              <path id="map-active-arc" class="map-active-arc" d="M232 202 Q240 166 258 136" stroke="#1A78E6" stroke-width="3" stroke-linecap="round"/>
+          <div class="blades-stage" id="blades-stage" data-reveal>
+            <article class="blade is-active" data-blade="parpaing">
+              <button type="button" class="blade-trigger" aria-expanded="true">
+                <span class="blade-index">01</span>
+                <span class="blade-spine">Murs porteurs en parpaings</span>
+              </button>
+              <div class="blade-bg">
+                <img src="assets/images/elevation-mur-nf.jpg" alt="Mur en parpaings certifiés NF monté au cordeau" width="1200" height="1600" loading="lazy">
+              </div>
+              <div class="blade-content">
+                <h3>Murs porteurs &amp; élévation en blocs béton</h3>
+                <p>Construction d'ouvrages structurels en parpaings creux ou pleins certifiés NF/CE : soubassements, arases étanches, linteaux et chaînages verticaux et horizontaux.</p>
+                <div class="blade-actions">
+                  <button type="button" class="btn btn-primary btn-sm blade-cta" data-project-value="Murs porteurs / Gros œuvre">Demander un devis</button>
+                  <a href="#realisations" class="btn btn-ghost btn-sm">Voir les chantiers</a>
+                </div>
+              </div>
+            </article>
 
-              <g class="map-nodes">
-                <g class="map-node" data-city="lille" data-arc="M232 202 Q238 124 266 58" tabindex="0" role="button">
-                  <circle cx="266" cy="58" r="6" fill="#F4F7FB"/><text x="278" y="62">Lille · Nord</text>
+            <article class="blade" data-blade="brique">
+              <button type="button" class="blade-trigger" aria-expanded="false">
+                <span class="blade-index">02</span>
+                <span class="blade-spine">Briques terre cuite &amp; pignons</span>
+              </button>
+              <div class="blade-bg">
+                <img src="assets/images/pignon-briques-grue.jpg" alt="Pignon en briques terre cuite et arase béton" width="1200" height="1600" loading="lazy">
+              </div>
+              <div class="blade-content">
+                <h3>Briques terre cuite &amp; pointes de pignon</h3>
+                <p>Montage de façades et pignons en briques terre cuite avec alignement précis des rampants, coffrage des arases béton armé et préparation avant charpente.</p>
+                <div class="blade-actions">
+                  <button type="button" class="btn btn-primary btn-sm blade-cta" data-project-value="Maçonnerie pierre / brique">Demander un devis</button>
+                  <a href="#realisations" class="btn btn-ghost btn-sm">Voir les chantiers</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="blade" data-blade="cloison">
+              <button type="button" class="blade-trigger" aria-expanded="false">
+                <span class="blade-index">03</span>
+                <span class="blade-spine">Cloisons &amp; bâtiments pro</span>
+              </button>
+              <div class="blade-bg">
+                <img src="assets/images/cloison-industrielle.jpg" alt="Cloison maçonnée dans un hall industriel sur échafaudage" width="1200" height="1600" loading="lazy">
+              </div>
+              <div class="blade-content">
+                <h3>Cloisons maçonnées &amp; locaux professionnels</h3>
+                <p>Érection de murs séparatifs durables pour halls industriels, ateliers, locaux commerciaux et habitations. Travail sécurisé sur échafaudage avec cadence maîtrisée.</p>
+                <div class="blade-actions">
+                  <button type="button" class="btn btn-primary btn-sm blade-cta" data-project-value="Cloisons intérieures">Demander un devis</button>
+                  <a href="#realisations" class="btn btn-ghost btn-sm">Voir les chantiers</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="blade" data-blade="cloture">
+              <button type="button" class="blade-trigger" aria-expanded="false">
+                <span class="blade-index">04</span>
+                <span class="blade-spine">Murs de clôture &amp; pierre</span>
+              </button>
+              <div class="blade-bg">
+                <img src="assets/images/fondations-parpaings.jpg" alt="Fondations en parpaings dans tranchée avec armatures" width="1200" height="1600" loading="lazy">
+              </div>
+              <div class="blade-content">
+                <h3>Murs de clôture, fondations &amp; pierre</h3>
+                <p>Fondations hors gel, semelles filantes, raidisseurs verticaux et montage de murs de clôture en parpaings, blocs béton ou pierre pour sécuriser durablement votre terrain.</p>
+                <div class="blade-actions">
+                  <button type="button" class="btn btn-primary btn-sm blade-cta" data-project-value="Mur de clôture">Demander un devis</button>
+                  <a href="#realisations" class="btn btn-ghost btn-sm">Voir les chantiers</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4b. Interactive Before / After Construction Comparator -->
+      <section class="section" id="comparateur">
+        <div class="container compare-layout">
+          <div class="compare-copy" data-reveal>
+            <h2 class="section-title">Des fondations jusqu'à l'élévation finie</h2>
+            <p class="section-desc">
+              Faites glisser le curseur pour comparer l'étape des fondations armées en soubassement et le résultat final d'une élévation de maison individuelle en parpaings avec arase étanche et linteaux.
+            </p>
+            <dl class="compare-facts">
+              <div>
+                <dt>Phase soubassement</dt>
+                <dd>Semelles filantes, attentes de chaînage vertical et parpaings pleins en fond de fouille.</dd>
+              </div>
+              <div>
+                <dt>Phase élévation</dt>
+                <dd>Murs porteurs montés au cordeau, linteaux béton armé et enduit hydrofuge de pied de mur.</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="curtain-box" id="curtain-box" data-reveal>
+            <div class="curtain-stage" style="--split: 50%;">
+              <img class="curtain-img curtain-after" src="assets/images/maison-parpaings-porche.jpg" alt="Maison individuelle élevée en parpaings" width="1200" height="1600" loading="lazy">
+              <div class="curtain-before-wrap">
+                <img class="curtain-img curtain-before" src="assets/images/fondations-parpaings.jpg" alt="Soubassement et fondations en parpaings" width="1200" height="1600" loading="lazy">
+              </div>
+              <span class="curtain-pill curtain-pill-start">Fondations</span>
+              <span class="curtain-pill curtain-pill-end">Élévation</span>
+              <div class="curtain-divider" aria-hidden="true">
+                <span class="curtain-knob">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"><path d="M9 18l-6-6 6-6M15 6l6 6-6 6"/></svg>
+                </span>
+              </div>
+              <input type="range" class="curtain-range" id="curtain-range" min="8" max="92" value="50" aria-label="Comparer les fondations et l'élévation terminée">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Cahier de réalisations (Default Auto-Sliding Pellicule Carousel) -->
+      <section class="section" id="realisations">
+        <div class="container">
+          <div class="section-head section-head-split">
+            <div>
+              <h2 class="section-title" data-i18n="projectsTitle">Cahier de réalisations</h2>
+              <p class="section-desc" data-i18n="projectsDesc">
+                Parcourez nos chantiers en carrousel panoramique (Pellicule) ou accédez à la médiathèque complète photos et vidéos.
+              </p>
+            </div>
+
+            <div class="portfolio-controls">
+              <div class="filter-bar" role="tablist" aria-label="Filtrer les réalisations">
+                <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true" data-i18n="filterAll">Tout voir</button>
+                <button type="button" class="filter-btn" data-filter="elevation" role="tab" aria-selected="false" data-i18n="filterElevation">Murs &amp; Élévation</button>
+                <button type="button" class="filter-btn" data-filter="fondations" role="tab" aria-selected="false" data-i18n="filterFoundations">Fondations</button>
+                <button type="button" class="filter-btn" data-filter="cloisons" role="tab" aria-selected="false" data-i18n="filterPartitions">Cloisons &amp; Bâtiments</button>
+              </div>
+
+              <a href="projets.html" class="btn btn-outline btn-sm" data-i18n="seeAllProjects">Tous les projets &amp; vidéos</a>
+            </div>
+          </div>
+
+          <div class="gallery-wrap" id="gallery-wrap">
+            <div class="masonry-grid" id="gallery-grid" data-view="strip" data-reveal>
+              <figure class="gallery-card is-featured" data-category="elevation">
+                <button type="button" class="gallery-trigger" data-src="assets/images/maison-parpaings-porche.jpg" data-caption-fr="Maison individuelle en parpaings — ouvertures, linteaux béton et enduit hydrofuge de soubassement.">
+                  <img src="assets/images/maison-parpaings-porche.jpg" alt="Façade et porche de maison individuelle en parpaings avec arase étanche" width="1200" height="1600" loading="lazy">
+                  <span class="gallery-meta">
+                    <strong data-i18n="gal1Title">Maison individuelle — Gros œuvre</strong>
+                    <span data-i18n="gal1Sub">Parpaings, linteaux &amp; soubassement</span>
+                  </span>
+                </button>
+              </figure>
+
+              <figure class="gallery-card" data-category="elevation">
+                <button type="button" class="gallery-trigger" data-src="assets/images/pignon-briques-grue.jpg" data-caption-fr="Pignon en briques terre cuite avec arase béton prêt pour la couverture.">
+                  <img src="assets/images/pignon-briques-grue.jpg" alt="Pignon en briques terre cuite avec charpente" width="1200" height="1600" loading="lazy">
+                  <span class="gallery-meta">
+                    <strong data-i18n="gal2Title">Pignon en briques</strong>
+                    <span data-i18n="gal2Sub">Briques terre cuite &amp; arase béton</span>
+                  </span>
+                </button>
+              </figure>
+
+              <figure class="gallery-card" data-category="fondations">
+                <button type="button" class="gallery-trigger" data-src="assets/images/fondations-parpaings.jpg" data-caption-fr="Soubassement en parpaings sur semelles filantes avec attentes de chaînage vertical.">
+                  <img src="assets/images/fondations-parpaings.jpg" alt="Mur de fondation en parpaings dans tranchée avec armatures" width="1200" height="1600" loading="lazy">
+                  <span class="gallery-meta">
+                    <strong data-i18n="gal3Title">Soubassement &amp; fondations</strong>
+                    <span data-i18n="gal3Sub">Parpaings pleins &amp; armatures</span>
+                  </span>
+                </button>
+              </figure>
+
+              <figure class="gallery-card" data-category="cloisons">
+                <button type="button" class="gallery-trigger" data-src="assets/images/cloison-industrielle.jpg" data-caption-fr="Montage d'une cloison en blocs béton sur échafaudage dans un bâtiment professionnel.">
+                  <img src="assets/images/cloison-industrielle.jpg" alt="Cloison maçonnée en blocs béton dans un hall industriel" width="1200" height="1600" loading="lazy">
+                  <span class="gallery-meta">
+                    <strong data-i18n="gal4Title">Cloison de hall professionnel</strong>
+                    <span data-i18n="gal4Sub">Élévation sur échafaudage</span>
+                  </span>
+                </button>
+              </figure>
+
+              <figure class="gallery-card" data-category="elevation">
+                <button type="button" class="gallery-trigger" data-src="assets/images/maison-parpaings-facade.jpg" data-caption-fr="Élévation de façade en parpaings avec traitement d'étanchéité en pied de mur.">
+                  <img src="assets/images/maison-parpaings-facade.jpg" alt="Façade latérale en parpaings sous toiture tuiles" width="1200" height="1600" loading="lazy">
+                  <span class="gallery-meta">
+                    <strong data-i18n="gal5Title">Façade &amp; arase étanche</strong>
+                    <span data-i18n="gal5Sub">Construction résidentielle</span>
+                  </span>
+                </button>
+              </figure>
+
+              <figure class="gallery-card" data-category="cloisons">
+                <button type="button" class="gallery-trigger" data-src="assets/images/chantier-equipe-mur.jpg" data-caption-fr="Pose au cordeau en équipe sur échafaudage — précision d'alignement sur grande longueur.">
+                  <img src="assets/images/chantier-equipe-mur.jpg" alt="Équipe de maçons montant un mur en parpaings sur échafaudage" width="900" height="1600" loading="lazy">
+                  <span class="gallery-meta">
+                    <strong data-i18n="gal6Title">Montage en équipe</strong>
+                    <span data-i18n="gal6Sub">Alignement sur grande longueur</span>
+                  </span>
+                </button>
+              </figure>
+
+              <figure class="gallery-card" data-category="fondations">
+                <button type="button" class="gallery-trigger" data-src="assets/images/tranchee-chainage.jpg" data-caption-fr="Implantation au cordeau, béton de propreté et aciers de chaînage en fond de fouille.">
+                  <img src="assets/images/tranchee-chainage.jpg" alt="Tranchée de fondation avec béton et aciers de chaînage" width="1200" height="1600" loading="lazy">
+                  <span class="gallery-meta">
+                    <strong data-i18n="gal7Title">Implantation &amp; aciers</strong>
+                    <span data-i18n="gal7Sub">Préparation des fondations</span>
+                  </span>
+                </button>
+              </figure>
+
+              <figure class="gallery-card" data-category="elevation">
+                <button type="button" class="gallery-trigger" data-src="assets/images/maison-parpaings-angle.jpg" data-caption-fr="Angle de bâtiment maçonné en parpaings avec chaînages verticaux et linteaux.">
+                  <img src="assets/images/maison-parpaings-angle.jpg" alt="Angle de construction neuve en parpaings" width="1200" height="1600" loading="lazy">
+                  <span class="gallery-meta">
+                    <strong data-i18n="gal8Title">Angle &amp; ouvertures</strong>
+                    <span data-i18n="gal8Sub">Gros œuvre maison neuve</span>
+                  </span>
+                </button>
+              </figure>
+
+              <figure class="gallery-card" data-category="cloisons">
+                <button type="button" class="gallery-trigger" data-src="assets/images/detail-joints-parpaings.jpg" data-caption-fr="Détail de finition : régularité des joints mortier sur blocs béton.">
+                  <img src="assets/images/detail-joints-parpaings.jpg" alt="Gros plan sur les joints de mortier réguliers d'un mur en parpaings" width="900" height="1600" loading="lazy">
+                  <span class="gallery-meta">
+                    <strong data-i18n="gal9Title">Finition des joints</strong>
+                    <span data-i18n="gal9Sub">Soin d'exécution au mortier</span>
+                  </span>
+                </button>
+              </figure>
+            </div>
+
+            <div class="strip-nav" id="strip-nav">
+              <div class="strip-dots" id="strip-dots" role="tablist" aria-label="Navigation carrousel réalisations"></div>
+              <div class="strip-arrows">
+                <button type="button" class="icon-btn icon-btn-light" id="strip-prev" aria-label="Image précédente">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M15 18l-6-6 6-6"/></svg>
+                </button>
+                <button type="button" class="icon-btn icon-btn-light" id="strip-next" aria-label="Image suivante">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M9 18l6-6-6-6"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Rönesans-Style Sustainability, HSE & Quality Pillars -->
+      <section class="section section-platinum" id="engagements">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title" data-i18n="qualTitle">Qualité, Sécurité &amp; Construction Durable</h2>
+            <p class="section-desc" data-i18n="qualDesc">
+              Nos chantiers répondent à des exigences strictes de conformité structurelle, de prévention sur site et de pérennité des ouvrages.
+            </p>
+          </div>
+
+          <div class="pillars-grid" data-reveal>
+            <article class="pillar-card">
+              <span class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M12 2l8 4v6c0 5.5-3.4 9.7-8 11-4.6-1.3-8-5.5-8-11V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg>
+              </span>
+              <h3 data-i18n="pil1Title">Conformité &amp; Matériaux NF / CE</h3>
+              <p data-i18n="pil1Desc">Sélection rigoureuse de blocs béton, parpaings, briques terre cuite et aciers certifiés, garantissant résistance mécanique et isolation durable.</p>
+            </article>
+
+            <article class="pillar-card">
+              <span class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg>
+              </span>
+              <h3 data-i18n="pil2Title">Sécurité &amp; Tenue de Chantier</h3>
+              <p data-i18n="pil2Desc">Montage sécurisé sur échafaudages normés, organisation méthodique des approvisionnements et nettoyage systématique en fin d'intervention.</p>
+            </article>
+
+            <article class="pillar-card">
+              <span class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+              </span>
+              <h3 data-i18n="pil3Title">Engagement Délais &amp; Précision</h3>
+              <p data-i18n="pil3Desc">Contrôle continu de l'aplomb, des niveaux et des arases étanches afin de livrer un support irréprochable aux corps d'état suivants.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Nationwide France Presence & Interactive Map -->
+      <section class="section" id="france-map-section">
+        <div class="container company-layout">
+          <div class="company-story" data-reveal>
+            <h2 class="section-title" data-i18n="companyTitle">Siège central à Blois, mobilité sur toute la France.</h2>
+            <p class="company-lead" data-i18n="companyLead">
+              AFYA Maçonnerie est une Société à Responsabilité Limitée (SARL) établie au 20 rue Mirabeau à Blois (41000). Grâce à notre position centrale en France et à nos équipes mobiles, nous déployons notre savoir-faire sur l'ensemble du territoire national.
+            </p>
+
+            <div class="governance-grid">
+              <div class="gov-card">
+                <span class="gov-role" data-i18n="govCard1Role">Pilotage &amp; Qualité</span>
+                <strong data-i18n="govCard1Val">Suivi technique direct et contrôle d'aplomb sur chaque chantier</strong>
+              </div>
+              <div class="gov-card">
+                <span class="gov-role" data-i18n="govCard2Role">Mobilité Nationale</span>
+                <strong data-i18n="govCard2Val">Équipes qualifiées déployées pour particuliers et professionnels</strong>
+              </div>
+              <div class="gov-card gov-card-wide">
+                <span class="gov-role" data-i18n="legalFormLabel">Identité juridique</span>
+                <strong data-i18n="govLegalSummary">AFYA MAÇONNERIE — SARL au capital de 1 000 € · Siège : 20 rue Mirabeau, 41000 BLOIS · Intervention France entière</strong>
+              </div>
+            </div>
+          </div>
+
+          <aside class="territory-card" id="france-map-card" data-reveal>
+            <div class="territory-head">
+              <div class="territory-title-row">
+                <h3 data-i18n="mapTitle">Zone d'intervention — Toute la France</h3>
+                <span class="live-status">
+                  <span class="pulse-dot" aria-hidden="true"></span>
+                  <span data-i18n="mapLiveTag">France entière</span>
+                </span>
+              </div>
+              <p data-i18n="mapDesc">Équipes mobiles déployées depuis Blois sur l'ensemble du territoire français. Cliquez sur un pôle régional.</p>
+            </div>
+
+            <div class="territory-map">
+              <svg viewBox="0 0 500 470" fill="none" role="img" aria-label="Carte interactive des interventions d'AFYA Maçonnerie dans toute la France">
+                <g stroke="rgba(244,247,251,0.06)" stroke-width="1">
+                  <path d="M0 78H500M0 156H500M0 234H500M0 312H500M0 390H500"/>
+                  <path d="M100 0V470M200 0V470M300 0V470M400 0V470"/>
                 </g>
-                <g class="map-node" data-city="paris" data-arc="M232 202 Q240 166 258 136" tabindex="0" role="button">
-                  <circle cx="258" cy="136" r="6.5" fill="#F4F7FB"/><text x="270" y="140">Paris · Île-de-France</text>
+                <path
+                  d="M256 32 L296 54 L344 70 L424 116 L408 182 L434 256 L448 344 L388 392 L322 398 L292 436 L152 418 L156 324 L132 232 L44 170 L108 136 L142 100 L198 92 L224 54 Z"
+                  fill="rgba(26, 120, 230, 0.08)"
+                  stroke="rgba(244, 247, 251, 0.28)"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M456 392 L470 404 L466 444 L450 434 Z"
+                  fill="rgba(26, 120, 230, 0.08)"
+                  stroke="rgba(244, 247, 251, 0.24)"
+                  stroke-width="1.5"
+                />
+                <g class="france-network" stroke="rgba(26, 120, 230, 0.44)" stroke-width="1.5" stroke-dasharray="5 6">
+                  <path d="M232 202 Q240 166 258 136"/>
+                  <path d="M232 202 Q238 124 266 58"/>
+                  <path d="M232 202 Q324 148 412 134"/>
+                  <path d="M232 202 Q296 232 346 276"/>
+                  <path d="M232 202 Q308 298 368 380"/>
+                  <path d="M232 202 Q186 260 166 326"/>
+                  <path d="M232 202 Q180 196 134 212"/>
                 </g>
-                <g class="map-node" data-city="strasbourg" data-arc="M232 202 Q324 148 412 134" tabindex="0" role="button">
-                  <circle cx="412" cy="134" r="6" fill="#F4F7FB"/><text x="326" y="122">Strasbourg · Est</text>
+                <path id="map-active-arc" class="map-active-arc" d="M232 202 Q240 166 258 136" stroke="#1A78E6" stroke-width="3" stroke-linecap="round"/>
+
+                <g class="map-nodes">
+                  <g class="map-node" data-city="lille" data-arc="M232 202 Q238 124 266 58" tabindex="0" role="button">
+                    <circle cx="266" cy="58" r="6" fill="#F4F7FB"/><text x="278" y="62">Lille · Nord</text>
+                  </g>
+                  <g class="map-node" data-city="paris" data-arc="M232 202 Q240 166 258 136" tabindex="0" role="button">
+                    <circle cx="258" cy="136" r="6.5" fill="#F4F7FB"/><text x="270" y="140">Paris · Île-de-France</text>
+                  </g>
+                  <g class="map-node" data-city="strasbourg" data-arc="M232 202 Q324 148 412 134" tabindex="0" role="button">
+                    <circle cx="412" cy="134" r="6" fill="#F4F7FB"/><text x="326" y="122">Strasbourg · Est</text>
+                  </g>
+                  <g class="map-node" data-city="nantes" data-arc="M232 202 Q180 196 134 212" tabindex="0" role="button">
+                    <circle cx="134" cy="212" r="6" fill="#F4F7FB"/><text x="58" y="232">Nantes · Ouest</text>
+                  </g>
+                  <g class="map-node" data-city="lyon" data-arc="M232 202 Q296 232 346 276" tabindex="0" role="button">
+                    <circle cx="346" cy="276" r="6.5" fill="#F4F7FB"/><text x="358" y="280">Lyon · Rhône-Alpes</text>
+                  </g>
+                  <g class="map-node" data-city="bordeaux" data-arc="M232 202 Q186 260 166 326" tabindex="0" role="button">
+                    <circle cx="166" cy="326" r="6" fill="#F4F7FB"/><text x="72" y="346">Bordeaux · Sud-Ouest</text>
+                  </g>
+                  <g class="map-node" data-city="marseille" data-arc="M232 202 Q308 298 368 380" tabindex="0" role="button">
+                    <circle cx="368" cy="380" r="6" fill="#F4F7FB"/><text x="274" y="406">Marseille &amp; Sud</text>
+                  </g>
+                  <g class="map-node is-selected" data-city="blois" data-arc="M232 202 L232 202" tabindex="0" role="button">
+                    <circle class="radar-ring" cx="232" cy="202" r="14" stroke="#1A78E6" stroke-width="2" fill="none"/>
+                    <circle class="radar-ring radar-ring-delay" cx="232" cy="202" r="14" stroke="#1A78E6" stroke-width="1.5" fill="none"/>
+                    <circle cx="232" cy="202" r="10" fill="#0057B8"/>
+                    <circle cx="232" cy="202" r="4" fill="#FFFFFF"/>
+                    <rect x="172" y="164" width="120" height="24" rx="4" fill="#0057B8"/>
+                    <text x="232" y="180" text-anchor="middle" class="blois-label">BLOIS · SIÈGE CENTRAL</text>
+                  </g>
                 </g>
-                <g class="map-node" data-city="nantes" data-arc="M232 202 Q180 196 134 212" tabindex="0" role="button">
-                  <circle cx="134" cy="212" r="6" fill="#F4F7FB"/><text x="58" y="232">Nantes · Ouest</text>
-                </g>
-                <g class="map-node" data-city="lyon" data-arc="M232 202 Q296 232 346 276" tabindex="0" role="button">
-                  <circle cx="346" cy="276" r="6.5" fill="#F4F7FB"/><text x="358" y="280">Lyon · Rhône-Alpes</text>
-                </g>
-                <g class="map-node" data-city="bordeaux" data-arc="M232 202 Q186 260 166 326" tabindex="0" role="button">
-                  <circle cx="166" cy="326" r="6" fill="#F4F7FB"/><text x="72" y="346">Bordeaux · Sud-Ouest</text>
-                </g>
-                <g class="map-node" data-city="marseille" data-arc="M232 202 Q308 298 368 380" tabindex="0" role="button">
-                  <circle cx="368" cy="380" r="6" fill="#F4F7FB"/><text x="274" y="406">Marseille &amp; Sud</text>
-                </g>
-                <g class="map-node is-selected" data-city="blois" data-arc="M232 202 L232 202" tabindex="0" role="button">
-                  <circle class="radar-ring" cx="232" cy="202" r="14" stroke="#1A78E6" stroke-width="2" fill="none"/>
-                  <circle class="radar-ring radar-ring-delay" cx="232" cy="202" r="14" stroke="#1A78E6" stroke-width="1.5" fill="none"/>
-                  <circle cx="232" cy="202" r="10" fill="#0057B8"/>
-                  <circle cx="232" cy="202" r="4" fill="#FFFFFF"/>
-                  <rect x="172" y="164" width="120" height="24" rx="4" fill="#0057B8"/>
-                  <text x="232" y="180" text-anchor="middle" class="blois-label">BLOIS · SIÈGE CENTRAL</text>
-                </g>
-              </g>
+              </svg>
+            </div>
+
+            <div class="region-pills" id="region-pills">
+              <button type="button" class="region-pill is-active" data-city="blois">Centre-Val de Loire</button>
+              <button type="button" class="region-pill" data-city="paris">Île-de-France</button>
+              <button type="button" class="region-pill" data-city="nantes">Grand Ouest</button>
+              <button type="button" class="region-pill" data-city="lille">Hauts-de-France</button>
+              <button type="button" class="region-pill" data-city="strasbourg">Grand Est</button>
+              <button type="button" class="region-pill" data-city="lyon">Rhône-Alpes</button>
+              <button type="button" class="region-pill" data-city="bordeaux">Sud-Ouest</button>
+              <button type="button" class="region-pill" data-city="marseille">Grand Sud</button>
+            </div>
+
+            <div class="map-readout" id="map-readout">
+              <strong id="map-city-name">Blois &amp; Centre-Val de Loire — Siège central</strong>
+              <span id="map-city-info">20 rue Mirabeau, 41000 Blois · Point de départ central de nos équipes pour toute la France.</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- 8. Standalone FAQ Section -->
+      <section class="section section-platinum" id="faq">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title" data-i18n="faqTitle">Questions fréquentes</h2>
+            <p class="section-desc" data-i18n="faqDesc">
+              Tout ce qu'il faut savoir sur nos prestations de maçonnerie, nos matériaux et nos interventions partout en France.
+            </p>
+          </div>
+
+          <div class="faq-grid" data-reveal>
+            <details class="faq-card" open>
+              <summary data-i18n="faq1Q">Dans quelles régions de France intervenez-vous ?</summary>
+              <p data-i18n="faq1A">Nous intervenons sur l'ensemble du territoire français (Île-de-France, Centre-Val de Loire, Grand Ouest, Hauts-de-France, Grand Est, Auvergne-Rhône-Alpes, Nouvelle-Aquitaine, Occitanie et PACA) depuis notre siège central de Blois.</p>
+            </details>
+            <details class="faq-card" open>
+              <summary data-i18n="faq2Q">Intervenez-vous pour les professionnels du bâtiment ?</summary>
+              <p data-i18n="faq2A">Oui, nous mobilisons nos équipes partout en France pour les constructeurs, promoteurs, architectes et entreprises (cloisons de halls, gros œuvre), ainsi que pour les particuliers.</p>
+            </details>
+            <details class="faq-card">
+              <summary data-i18n="faq3Q">Comment se déroule l'établissement du devis ?</summary>
+              <p data-i18n="faq3A">Après réception de votre demande et de vos plans ou métrés, notre équipe technique vous recontacte rapidement pour établir un chiffrage précis et organiser l'intervention.</p>
+            </details>
+            <details class="faq-card">
+              <summary data-i18n="faq4Q">Quels matériaux de maçonnerie mettez-vous en œuvre ?</summary>
+              <p data-i18n="faq4A">Nous travaillons exclusivement avec des matériaux certifiés NF et CE : parpaings creux ou pleins, blocs béton, briques terre cuite et pierre naturelle, adaptés aux exigences structurelles de chaque ouvrage.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. Unified Single-Form Quote Assistant & Contact -->
+      <section class="section" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-info" data-reveal>
+            <h2 class="section-title" data-i18n="contactTitle">Configurez votre demande de devis</h2>
+            <p class="section-desc" data-i18n="contactDesc">
+              Remplissez ce formulaire unique pour nous transmettre les éléments de votre chantier, où qu'il se situe en France. Notre équipe vous répond rapidement.
+            </p>
+
+            <div class="contact-blocks">
+              <div class="contact-block">
+                <h3 data-i18n="contactAddrHeading">Siège social &amp; mobilité</h3>
+                <p data-i18n="contactAddrText">AFYA Maçonnerie SARL — 20 rue Mirabeau, 41000 Blois · Intervention dans toute la France.</p>
+              </div>
+              <div class="contact-block">
+                <h3 data-i18n="contactHoursHeading">Disponibilité</h3>
+                <p data-i18n="contactHoursText">Du lundi au samedi, de 8h00 à 18h00 — Étude et devis gratuits partout en France.</p>
+              </div>
+            </div>
+          </div>
+
+          <form class="quote-wizard" id="quote-form" novalidate data-reveal>
+            <div class="wizard-head">
+              <h3 data-i18n="formHeading">Assistant de devis</h3>
+            </div>
+
+            <div class="field">
+              <span class="field-label" data-i18n="wizProfileLabel">Vous êtes</span>
+              <div class="segmented-group" role="group">
+                <button type="button" class="seg-btn is-active" data-profile="Particulier" data-i18n="profPrivate">Particulier</button>
+                <button type="button" class="seg-btn" data-profile="Professionnel / Constructeur" data-i18n="profPro">Professionnel / Constructeur</button>
+              </div>
+              <input type="hidden" name="profile" id="client-profile" value="Particulier">
+            </div>
+
+            <div class="field">
+              <span class="field-label" data-i18n="fieldType">Type d'ouvrage</span>
+              <div class="project-tiles">
+                <button type="button" class="tile-btn is-active" data-chip="Murs porteurs / Gros œuvre" data-i18n="chip1">Murs porteurs &amp; Gros œuvre</button>
+                <button type="button" class="tile-btn" data-chip="Cloisons intérieures" data-i18n="chip2">Cloisons &amp; Halls pro</button>
+                <button type="button" class="tile-btn" data-chip="Mur de clôture" data-i18n="chip3">Mur de clôture &amp; Fondations</button>
+                <button type="button" class="tile-btn" data-chip="Maçonnerie pierre / brique" data-i18n="chip4">Briques, Pierre &amp; Pignon</button>
+              </div>
+              <input type="hidden" name="projectType" id="project-type" value="Murs porteurs / Gros œuvre">
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="client-name" data-i18n="fieldName">Nom et prénom</label>
+                <input id="client-name" name="name" type="text" autocomplete="name" required placeholder="Jean Dupont">
+              </div>
+              <div class="field">
+                <label for="client-phone" data-i18n="fieldPhone">Téléphone</label>
+                <input id="client-phone" name="phone" type="tel" autocomplete="tel" required placeholder="06 00 00 00 00">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="client-email" data-i18n="fieldEmail">Adresse e-mail</label>
+                <input id="client-email" name="email" type="email" autocomplete="email" required placeholder="nom@exemple.fr">
+              </div>
+              <div class="field">
+                <label for="client-city" data-i18n="fieldCity">Ville &amp; département du chantier</label>
+                <input id="client-city" name="city" type="text" autocomplete="address-level2" required placeholder="Paris, Lyon, Blois...">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="project-surface" data-i18n="fieldSurface">Surface ou longueur estimée</label>
+              <input id="project-surface" name="surface" type="text" placeholder="Ex. 45 m² ou 20 ml">
+            </div>
+
+            <div class="field">
+              <label for="project-details" data-i18n="fieldDetails">Détails du projet</label>
+              <textarea id="project-details" name="details" rows="3" required placeholder="Matériaux souhaités, accès chantier, délai envisagé..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" data-i18n="formSubmit">Envoyer la demande de devis</button>
+
+            <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden>
+              <p id="form-feedback-text"></p>
+              <button type="button" class="btn btn-outline btn-sm" id="copy-summary-btn" hidden data-i18n="copySummary">Copier le récapitulatif</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Rönesans-Style 4-Column Corporate Sitemap Footer -->
+    <footer class="site-footer">
+      <div class="container footer-sitemap">
+        <div class="footer-about">
+          <a href="index.html" class="brand brand-light">
+            <svg class="brand-mark" viewBox="0 0 68 58" fill="none" aria-hidden="true">
+              <path d="M35 11L59 3V51H46L39 34L35 11Z" stroke="var(--blue-bright)" stroke-width="2.6" stroke-linejoin="miter"/>
+              <path d="M37 21L59 14M39 32L59 26M43 42L59 38M47 7V17M52 16V28M47 29V40M53 39V51" stroke="var(--blue-bright)" stroke-width="2.2"/>
+              <path d="M40 37L47 51H55L47 34L40 37Z" fill="var(--blue-bright)"/>
+              <path d="M12 24L25 19M8 32L22 27M4 42L19 37" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+              <path d="M15 52L29 12H37L41 25L34 27.5L32 21L24.5 41L45 33.5L43 38.5L22.5 46L20 52H15Z" fill="currentColor"/>
+              <path d="M11 45L47 31.5L45 36.2L13 48.5L11 45Z" fill="currentColor"/>
             </svg>
-          </div>
-
-          <div class="region-pills" id="region-pills">
-            <button type="button" class="region-pill is-active" data-city="blois">Centre-Val de Loire</button>
-            <button type="button" class="region-pill" data-city="paris">Île-de-France</button>
-            <button type="button" class="region-pill" data-city="nantes">Grand Ouest</button>
-            <button type="button" class="region-pill" data-city="lille">Hauts-de-France</button>
-            <button type="button" class="region-pill" data-city="strasbourg">Grand Est</button>
-            <button type="button" class="region-pill" data-city="lyon">Rhône-Alpes</button>
-            <button type="button" class="region-pill" data-city="bordeaux">Sud-Ouest</button>
-            <button type="button" class="region-pill" data-city="marseille">Grand Sud</button>
-          </div>
-
-          <div class="map-readout" id="map-readout">
-            <strong id="map-city-name">Blois &amp; Centre-Val de Loire — Siège central</strong>
-            <span id="map-city-info">20 rue Mirabeau, 41000 Blois · Point de départ central de nos équipes pour toute la France.</span>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <!-- 8. Standalone FAQ Section -->
-    <section class="section section-platinum" id="faq">
-      <div class="container">
-        <div class="section-head">
-          <h2 class="section-title" data-i18n="faqTitle">Questions fréquentes</h2>
-          <p class="section-desc" data-i18n="faqDesc">
-            Tout ce qu'il faut savoir sur nos prestations de maçonnerie, nos matériaux et nos interventions partout en France.
-          </p>
+            <span class="brand-text">
+              <span class="brand-name">AFYA MAÇONNERIE</span>
+              <span class="brand-sub" data-i18n="brandSub">Maçonnerie &amp; Gros Œuvre</span>
+            </span>
+          </a>
+          <p data-i18n="footerSub">SARL au capital de 1 000 € — Siège : 20 rue Mirabeau, 41000 Blois · Intervention dans toute la France.</p>
         </div>
 
-        <div class="faq-grid" data-reveal>
-          <details class="faq-card" open>
-            <summary data-i18n="faq1Q">Dans quelles régions de France intervenez-vous ?</summary>
-            <p data-i18n="faq1A">Nous intervenons sur l'ensemble du territoire français (Île-de-France, Centre-Val de Loire, Grand Ouest, Hauts-de-France, Grand Est, Auvergne-Rhône-Alpes, Nouvelle-Aquitaine, Occitanie et PACA) depuis notre siège central de Blois.</p>
-          </details>
-          <details class="faq-card" open>
-            <summary data-i18n="faq2Q">Intervenez-vous pour les professionnels du bâtiment ?</summary>
-            <p data-i18n="faq2A">Oui, nous mobilisons nos équipes partout en France pour les constructeurs, promoteurs, architectes et entreprises (cloisons de halls, gros œuvre), ainsi que pour les particuliers.</p>
-          </details>
-          <details class="faq-card">
-            <summary data-i18n="faq3Q">Comment se déroule l'établissement du devis ?</summary>
-            <p data-i18n="faq3A">Après réception de votre demande et de vos plans ou métrés, notre équipe technique vous recontacte rapidement pour établir un chiffrage précis et organiser l'intervention.</p>
-          </details>
-          <details class="faq-card">
-            <summary data-i18n="faq4Q">Quels matériaux de maçonnerie mettez-vous en œuvre ?</summary>
-            <p data-i18n="faq4A">Nous travaillons exclusivement avec des matériaux certifiés NF et CE : parpaings creux ou pleins, blocs béton, briques terre cuite et pierre naturelle, adaptés aux exigences structurelles de chaque ouvrage.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <!-- 9. Unified Single-Form Quote Assistant & Contact -->
-    <section class="section" id="contact">
-      <div class="container contact-grid">
-        <div class="contact-info" data-reveal>
-          <h2 class="section-title" data-i18n="contactTitle">Configurez votre demande de devis</h2>
-          <p class="section-desc" data-i18n="contactDesc">
-            Remplissez ce formulaire unique pour nous transmettre les éléments de votre chantier, où qu'il se situe en France. Notre équipe vous répond rapidement.
-          </p>
-
-          <div class="contact-blocks">
-            <div class="contact-block">
-              <h3 data-i18n="contactAddrHeading">Siège social &amp; mobilité</h3>
-              <p data-i18n="contactAddrText">AFYA Maçonnerie SARL — 20 rue Mirabeau, 41000 Blois · Intervention dans toute la France.</p>
-            </div>
-            <div class="contact-block">
-              <h3 data-i18n="contactHoursHeading">Disponibilité</h3>
-              <p data-i18n="contactHoursText">Du lundi au samedi, de 8h00 à 18h00 — Étude et devis gratuits partout en France.</p>
-            </div>
-          </div>
+        <div class="footer-col">
+          <h3>À propos</h3>
+          <ul>
+            <li><a href="#apropos">Profil &amp; Déploiement National</a></li>
+            <li><a href="#engagements">Qualité &amp; Sécurité</a></li>
+            <li><a href="#france-map-section">Carte d'intervention</a></li>
+          </ul>
         </div>
 
-        <form class="quote-wizard" id="quote-form" novalidate data-reveal>
-          <div class="wizard-head">
-            <h3 data-i18n="formHeading">Assistant de devis</h3>
-          </div>
+        <div class="footer-col">
+          <h3>Domaines d'activité</h3>
+          <ul>
+            <li><a href="#expertises">Murs porteurs &amp; Briques</a></li>
+            <li><a href="#expertises">Cloisons pro &amp; Clôtures</a></li>
+            <li><a href="#comparateur">Fondations ↔ Élévation</a></li>
+          </ul>
+        </div>
 
-          <div class="field">
-            <span class="field-label" data-i18n="wizProfileLabel">Vous êtes</span>
-            <div class="segmented-group" role="group">
-              <button type="button" class="seg-btn is-active" data-profile="Particulier" data-i18n="profPrivate">Particulier</button>
-              <button type="button" class="seg-btn" data-profile="Professionnel / Constructeur" data-i18n="profPro">Professionnel / Constructeur</button>
-            </div>
-            <input type="hidden" name="profile" id="client-profile" value="Particulier">
-          </div>
-
-          <div class="field">
-            <span class="field-label" data-i18n="fieldType">Type d'ouvrage</span>
-            <div class="project-tiles">
-              <button type="button" class="tile-btn is-active" data-chip="Murs porteurs / Gros œuvre" data-i18n="chip1">Murs porteurs &amp; Gros œuvre</button>
-              <button type="button" class="tile-btn" data-chip="Cloisons intérieures" data-i18n="chip2">Cloisons &amp; Halls pro</button>
-              <button type="button" class="tile-btn" data-chip="Mur de clôture" data-i18n="chip3">Mur de clôture &amp; Fondations</button>
-              <button type="button" class="tile-btn" data-chip="Maçonnerie pierre / brique" data-i18n="chip4">Briques, Pierre &amp; Pignon</button>
-            </div>
-            <input type="hidden" name="projectType" id="project-type" value="Murs porteurs / Gros œuvre">
-          </div>
-
-          <div class="form-row">
-            <div class="field">
-              <label for="client-name" data-i18n="fieldName">Nom et prénom</label>
-              <input id="client-name" name="name" type="text" autocomplete="name" required placeholder="Jean Dupont">
-            </div>
-            <div class="field">
-              <label for="client-phone" data-i18n="fieldPhone">Téléphone</label>
-              <input id="client-phone" name="phone" type="tel" autocomplete="tel" required placeholder="06 00 00 00 00">
-            </div>
-          </div>
-
-          <div class="form-row">
-            <div class="field">
-              <label for="client-email" data-i18n="fieldEmail">Adresse e-mail</label>
-              <input id="client-email" name="email" type="email" autocomplete="email" required placeholder="nom@exemple.fr">
-            </div>
-            <div class="field">
-              <label for="client-city" data-i18n="fieldCity">Ville &amp; département du chantier</label>
-              <input id="client-city" name="city" type="text" autocomplete="address-level2" required placeholder="Paris, Lyon, Blois...">
-            </div>
-          </div>
-
-          <div class="field">
-            <label for="project-surface" data-i18n="fieldSurface">Surface ou longueur estimée</label>
-            <input id="project-surface" name="surface" type="text" placeholder="Ex. 45 m² ou 20 ml">
-          </div>
-
-          <div class="field">
-            <label for="project-details" data-i18n="fieldDetails">Détails du projet</label>
-            <textarea id="project-details" name="details" rows="3" required placeholder="Matériaux souhaités, accès chantier, délai envisagé..."></textarea>
-          </div>
-
-          <button type="submit" class="btn btn-primary" data-i18n="formSubmit">Envoyer la demande de devis</button>
-
-          <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden>
-            <p id="form-feedback-text"></p>
-            <button type="button" class="btn btn-outline btn-sm" id="copy-summary-btn" hidden data-i18n="copySummary">Copier le récapitulatif</button>
-          </div>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <!-- Rönesans-Style 4-Column Corporate Sitemap Footer -->
-  <footer class="site-footer">
-    <div class="container footer-sitemap">
-      <div class="footer-about">
-        <a href="index.html" class="brand brand-light">
-          <svg class="brand-mark" viewBox="0 0 68 58" fill="none" aria-hidden="true">
-            <path d="M35 11L59 3V51H46L39 34L35 11Z" stroke="var(--blue-bright)" stroke-width="2.6" stroke-linejoin="miter"/>
-            <path d="M37 21L59 14M39 32L59 26M43 42L59 38M47 7V17M52 16V28M47 29V40M53 39V51" stroke="var(--blue-bright)" stroke-width="2.2"/>
-            <path d="M40 37L47 51H55L47 34L40 37Z" fill="var(--blue-bright)"/>
-            <path d="M12 24L25 19M8 32L22 27M4 42L19 37" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-            <path d="M15 52L29 12H37L41 25L34 27.5L32 21L24.5 41L45 33.5L43 38.5L22.5 46L20 52H15Z" fill="currentColor"/>
-            <path d="M11 45L47 31.5L45 36.2L13 48.5L11 45Z" fill="currentColor"/>
-          </svg>
-          <span class="brand-text">
-            <span class="brand-name">AFYA MAÇONNERIE</span>
-            <span class="brand-sub" data-i18n="brandSub">Maçonnerie &amp; Gros Œuvre</span>
-          </span>
-        </a>
-        <p data-i18n="footerSub">SARL au capital de 1 000 € — Siège : 20 rue Mirabeau, 41000 Blois · Intervention dans toute la France.</p>
+        <div class="footer-col">
+          <h3>Projets &amp; Contact</h3>
+          <ul>
+            <li><a href="projets.html">Médiathèque — Pellicule</a></li>
+            <li><a href="projets.html#videos">Chantiers en direct (Vidéo)</a></li>
+            <li><a href="#faq">Questions fréquentes</a></li>
+            <li><a href="#contact">Assistant de devis</a></li>
+          </ul>
+        </div>
       </div>
 
-      <div class="footer-col">
-        <h3>À propos</h3>
-        <ul>
-          <li><a href="#apropos">Profil &amp; Déploiement National</a></li>
-          <li><a href="#engagements">Qualité &amp; Sécurité</a></li>
-          <li><a href="#france-map-section">Carte d'intervention</a></li>
-        </ul>
+      <div class="container footer-bottom">
+        <p data-i18n="copyright">© 2026 AFYA Maçonnerie SARL. Intervention dans toute la France.</p>
+        <button type="button" class="link-btn" id="open-legal" data-i18n="legalBtn">Mentions légales</button>
+        <div class="ye-footer-badge" aria-label="Site conçu et développé par YE CREATION — Digital & AI Solutions">
+          <img class="ye-footer-logo ye-footer-logo-dark" src="assets/images/ye-logo-dark.png" alt="YE CREATION — Digital &amp; AI Solutions" width="507" height="106" loading="lazy">
+          <img class="ye-footer-logo ye-footer-logo-light" src="assets/images/ye-logo-light.png" alt="YE CREATION — Digital &amp; AI Solutions" width="507" height="106" loading="lazy">
+        </div>
       </div>
-
-      <div class="footer-col">
-        <h3>Domaines d'activité</h3>
-        <ul>
-          <li><a href="#expertises">Murs porteurs &amp; Briques</a></li>
-          <li><a href="#expertises">Cloisons pro &amp; Clôtures</a></li>
-          <li><a href="#comparateur">Fondations ↔ Élévation</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col">
-        <h3>Projets &amp; Contact</h3>
-        <ul>
-          <li><a href="projets.html">Médiathèque — Pellicule</a></li>
-          <li><a href="projets.html#videos">Chantiers en direct (Vidéo)</a></li>
-          <li><a href="#faq">Questions fréquentes</a></li>
-          <li><a href="#contact">Assistant de devis</a></li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="container footer-bottom">
-      <p data-i18n="copyright">© 2026 AFYA Maçonnerie SARL. Intervention dans toute la France.</p>
-      <button type="button" class="link-btn" id="open-legal" data-i18n="legalBtn">Mentions légales</button>
-      <div class="ye-footer-badge" aria-label="Site conçu et développé par YE CREATION — Digital & AI Solutions">
-        <img class="ye-footer-logo ye-footer-logo-dark" src="assets/images/ye-logo-dark.png" alt="YE CREATION — Digital &amp; AI Solutions" width="507" height="106" loading="lazy">
-        <img class="ye-footer-logo ye-footer-logo-light" src="assets/images/ye-logo-light.png" alt="YE CREATION — Digital &amp; AI Solutions" width="507" height="106" loading="lazy">
-      </div>
-    </div>
-  </footer>
+    </footer>
+  </div>
 
   <!-- Lightbox Dialog -->
   <dialog class="lightbox-dialog" id="lightbox-dialog" aria-label="Aperçu de la réalisation">
@@ -885,7 +888,7 @@
     </div>
   </dialog>
 
-  <script src="script.js?v=4"></script>
-  <script src="enhancements.js?v=11"></script>
+  <script src="script.js?v=5"></script>
+  <script src="enhancements.js?v=12"></script>
 </body>
 </html>

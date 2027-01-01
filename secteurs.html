@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="enhancements.css?v=30">
+  <link rel="stylesheet" href="enhancements.css?v=31">
   <script>(function(){try{var t=localStorage.getItem("afya-theme")||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
 </head>
 <body>
@@ -102,173 +102,176 @@
     </div>
   </dialog>
 
-  <main id="main-content">
-    <section class="page-hero">
-      <div class="page-hero-bg" aria-hidden="true">
-        <img src="assets/images/elevation-mur-nf.jpg" alt="" width="1200" height="1600">
-      </div>
-      <div class="container page-hero-inner">
-        <nav class="breadcrumb" aria-label="Fil d'Ariane">
-          <a href="index.html" data-i18n="breadHome">Accueil</a>
-          <span aria-hidden="true">/</span>
-          <span data-i18n="navServices">Domaines d'activité</span>
-        </nav>
-        <h1 data-i18n="secHeroTitle">Quatre pôles d'expertise au service du gros œuvre.</h1>
-        <p data-i18n="secHeroLead">
-          Des fondations en tranchée jusqu'aux pointes de pignon, nos équipes exécutent vos ouvrages avec des matériaux certifiés NF et CE partout en France.
-        </p>
-      </div>
-    </section>
-
-    <section class="section section-platinum">
-      <div class="container sector-detail-list">
-        <article class="sector-row" id="porteurs" data-reveal>
-          <div class="sector-copy">
-            <h3 data-i18n="blade1Head">Murs porteurs &amp; élévation en blocs béton</h3>
-            <p data-i18n="blade1Copy">Construction d'ouvrages structurels en parpaings creux ou pleins certifiés NF/CE : soubassements, arases étanches, linteaux et chaînages verticaux et horizontaux.</p>
-            <ul class="sector-bullets">
-              <li data-i18n="blade1Spec1">Maisons individuelles, extensions &amp; garages</li>
-              <li data-i18n="blade1Spec2">Aplomb contrôlé et joints mortier réguliers</li>
-            </ul>
-            <a href="index.html#contact" class="btn btn-primary btn-sm" data-i18n="specCta">Demander un devis</a>
-          </div>
-          <div class="sector-media">
-            <img src="assets/images/maison-parpaings-porche.jpg" alt="Maison individuelle en parpaings" width="1200" height="1600" loading="lazy">
-          </div>
-        </article>
-
-        <article class="sector-row" id="briques" data-reveal>
-          <div class="sector-copy">
-            <h3 data-i18n="blade2Head">Briques terre cuite &amp; pointes de pignon</h3>
-            <p data-i18n="blade2Copy">Montage de façades et pignons en briques terre cuite avec alignement précis des rampants, coffrage des arases béton armé et préparation avant charpente.</p>
-            <ul class="sector-bullets">
-              <li data-i18n="blade2Spec1">Pignons, façades et constructions traditionnelles</li>
-              <li data-i18n="blade2Spec2">Découpes propres et chaînages de rampants</li>
-            </ul>
-            <a href="index.html#contact" class="btn btn-primary btn-sm" data-i18n="specCta">Demander un devis</a>
-          </div>
-          <div class="sector-media">
-            <img src="assets/images/pignon-briques-grue.jpg" alt="Pignon en briques terre cuite" width="1200" height="1600" loading="lazy">
-          </div>
-        </article>
-
-        <article class="sector-row" id="cloisons" data-reveal>
-          <div class="sector-copy">
-            <h3 data-i18n="blade3Head">Cloisons maçonnées &amp; locaux professionnels</h3>
-            <p data-i18n="blade3Copy">Érection de murs séparatifs durables pour halls industriels, ateliers, locaux commerciaux et habitations. Travail sécurisé sur échafaudage avec cadence maîtrisée.</p>
-            <ul class="sector-bullets">
-              <li data-i18n="blade3Spec1">Halls, entrepôts, commerces &amp; séparations</li>
-              <li data-i18n="blade3Spec2">Alignement au cordeau sur grande longueur</li>
-            </ul>
-            <a href="index.html#contact" class="btn btn-primary btn-sm" data-i18n="specCta">Demander un devis</a>
-          </div>
-          <div class="sector-media">
-            <img src="assets/images/cloison-industrielle.jpg" alt="Cloison bâtiment professionnel" width="1200" height="1600" loading="lazy">
-          </div>
-        </article>
-
-        <article class="sector-row" id="clotures" data-reveal>
-          <div class="sector-copy">
-            <h3 data-i18n="blade4Head">Murs de clôture, fondations &amp; pierre</h3>
-            <p data-i18n="blade4Copy">Fondations hors gel, semelles filantes, raidisseurs verticaux et montage de murs de clôture en parpaings, blocs béton ou pierre pour sécuriser durablement votre terrain.</p>
-            <ul class="sector-bullets">
-              <li data-i18n="blade4Spec1">Délimitation de parcelles, piliers &amp; entrées</li>
-              <li data-i18n="blade4Spec2">Fondations armées et finitions prêtes à enduire</li>
-            </ul>
-            <a href="index.html#contact" class="btn btn-primary btn-sm" data-i18n="specCta">Demander un devis</a>
-          </div>
-          <div class="sector-media">
-            <img src="assets/images/fondations-parpaings.jpg" alt="Fondations et soubassement en parpaings" width="1200" height="1600" loading="lazy">
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- Interactive Before / After Construction Slider -->
-    <section class="section" id="comparateur">
-      <div class="container compare-layout">
-        <div class="compare-copy" data-reveal>
-          <h2 class="section-title" data-i18n="compareTitle">Des fondations jusqu'à l'élévation finie</h2>
-          <p class="section-desc" data-i18n="compareDesc">
-            Faites glisser le curseur pour comparer l'étape des fondations armées en soubassement et le résultat final d'une élévation de maison individuelle en parpaings avec arase étanche et linteaux.
+  <!-- App-style viewport scroll container -->
+  <div class="page-scroll" id="page-scroll">
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="page-hero-bg" aria-hidden="true">
+          <img src="assets/images/elevation-mur-nf.jpg" alt="" width="1200" height="1600">
+        </div>
+        <div class="container page-hero-inner">
+          <nav class="breadcrumb" aria-label="Fil d'Ariane">
+            <a href="index.html" data-i18n="breadHome">Accueil</a>
+            <span aria-hidden="true">/</span>
+            <span data-i18n="navServices">Domaines d'activité</span>
+          </nav>
+          <h1 data-i18n="secHeroTitle">Quatre pôles d'expertise au service du gros œuvre.</h1>
+          <p data-i18n="secHeroLead">
+            Des fondations en tranchée jusqu'aux pointes de pignon, nos équipes exécutent vos ouvrages avec des matériaux certifiés NF et CE partout en France.
           </p>
-          <dl class="compare-facts">
-            <div>
-              <dt data-i18n="cmpFact1Label">Phase soubassement</dt>
-              <dd data-i18n="cmpFact1Val">Semelles filantes, attentes de chaînage vertical et parpaings pleins en fond de fouille.</dd>
-            </div>
-            <div>
-              <dt data-i18n="cmpFact2Label">Phase élévation</dt>
-              <dd data-i18n="cmpFact2Val">Murs porteurs montés au cordeau, linteaux béton armé et enduit hydrofuge de pied de mur.</dd>
-            </div>
-          </dl>
         </div>
+      </section>
 
-        <div class="curtain-box" id="curtain-box" data-reveal>
-          <div class="curtain-stage" style="--split: 50%;">
-            <img class="curtain-img curtain-after" src="assets/images/maison-parpaings-porche.jpg" alt="Maison individuelle élevée en parpaings" width="1200" height="1600" loading="lazy">
-            <div class="curtain-before-wrap">
-              <img class="curtain-img curtain-before" src="assets/images/fondations-parpaings.jpg" alt="Soubassement et fondations en parpaings" width="1200" height="1600" loading="lazy">
+      <section class="section section-platinum">
+        <div class="container sector-detail-list">
+          <article class="sector-row" id="porteurs" data-reveal>
+            <div class="sector-copy">
+              <h3 data-i18n="blade1Head">Murs porteurs &amp; élévation en blocs béton</h3>
+              <p data-i18n="blade1Copy">Construction d'ouvrages structurels en parpaings creux ou pleins certifiés NF/CE : soubassements, arases étanches, linteaux et chaînages verticaux et horizontaux.</p>
+              <ul class="sector-bullets">
+                <li data-i18n="blade1Spec1">Maisons individuelles, extensions &amp; garages</li>
+                <li data-i18n="blade1Spec2">Aplomb contrôlé et joints mortier réguliers</li>
+              </ul>
+              <a href="index.html#contact" class="btn btn-primary btn-sm" data-i18n="specCta">Demander un devis</a>
             </div>
-            <span class="curtain-pill curtain-pill-start" data-i18n="cmpBefore">Fondations</span>
-            <span class="curtain-pill curtain-pill-end" data-i18n="cmpAfter">Élévation</span>
-            <div class="curtain-divider" aria-hidden="true">
-              <span class="curtain-knob">
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"><path d="M9 18l-6-6 6-6M15 6l6 6-6 6"/></svg>
-              </span>
+            <div class="sector-media">
+              <img src="assets/images/maison-parpaings-porche.jpg" alt="Maison individuelle en parpaings" width="1200" height="1600" loading="lazy">
             </div>
-            <input type="range" class="curtain-range" id="curtain-range" min="8" max="92" value="50" aria-label="Comparer les fondations et l'élévation terminée">
+          </article>
+
+          <article class="sector-row" id="briques" data-reveal>
+            <div class="sector-copy">
+              <h3 data-i18n="blade2Head">Briques terre cuite &amp; pointes de pignon</h3>
+              <p data-i18n="blade2Copy">Montage de façades et pignons en briques terre cuite avec alignement précis des rampants, coffrage des arases béton armé et préparation avant charpente.</p>
+              <ul class="sector-bullets">
+                <li data-i18n="blade2Spec1">Pignons, façades et constructions traditionnelles</li>
+                <li data-i18n="blade2Spec2">Découpes propres et chaînages de rampants</li>
+              </ul>
+              <a href="index.html#contact" class="btn btn-primary btn-sm" data-i18n="specCta">Demander un devis</a>
+            </div>
+            <div class="sector-media">
+              <img src="assets/images/pignon-briques-grue.jpg" alt="Pignon en briques terre cuite" width="1200" height="1600" loading="lazy">
+            </div>
+          </article>
+
+          <article class="sector-row" id="cloisons" data-reveal>
+            <div class="sector-copy">
+              <h3 data-i18n="blade3Head">Cloisons maçonnées &amp; locaux professionnels</h3>
+              <p data-i18n="blade3Copy">Érection de murs séparatifs durables pour halls industriels, ateliers, locaux commerciaux et habitations. Travail sécurisé sur échafaudage avec cadence maîtrisée.</p>
+              <ul class="sector-bullets">
+                <li data-i18n="blade3Spec1">Halls, entrepôts, commerces &amp; séparations</li>
+                <li data-i18n="blade3Spec2">Alignement au cordeau sur grande longueur</li>
+              </ul>
+              <a href="index.html#contact" class="btn btn-primary btn-sm" data-i18n="specCta">Demander un devis</a>
+            </div>
+            <div class="sector-media">
+              <img src="assets/images/cloison-industrielle.jpg" alt="Cloison bâtiment professionnel" width="1200" height="1600" loading="lazy">
+            </div>
+          </article>
+
+          <article class="sector-row" id="clotures" data-reveal>
+            <div class="sector-copy">
+              <h3 data-i18n="blade4Head">Murs de clôture, fondations &amp; pierre</h3>
+              <p data-i18n="blade4Copy">Fondations hors gel, semelles filantes, raidisseurs verticaux et montage de murs de clôture en parpaings, blocs béton ou pierre pour sécuriser durablement votre terrain.</p>
+              <ul class="sector-bullets">
+                <li data-i18n="blade4Spec1">Délimitation de parcelles, piliers &amp; entrées</li>
+                <li data-i18n="blade4Spec2">Fondations armées et finitions prêtes à enduire</li>
+              </ul>
+              <a href="index.html#contact" class="btn btn-primary btn-sm" data-i18n="specCta">Demander un devis</a>
+            </div>
+            <div class="sector-media">
+              <img src="assets/images/fondations-parpaings.jpg" alt="Fondations et soubassement en parpaings" width="1200" height="1600" loading="lazy">
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Interactive Before / After Construction Slider -->
+      <section class="section" id="comparateur">
+        <div class="container compare-layout">
+          <div class="compare-copy" data-reveal>
+            <h2 class="section-title" data-i18n="compareTitle">Des fondations jusqu'à l'élévation finie</h2>
+            <p class="section-desc" data-i18n="compareDesc">
+              Faites glisser le curseur pour comparer l'étape des fondations armées en soubassement et le résultat final d'une élévation de maison individuelle en parpaings avec arase étanche et linteaux.
+            </p>
+            <dl class="compare-facts">
+              <div>
+                <dt data-i18n="cmpFact1Label">Phase soubassement</dt>
+                <dd data-i18n="cmpFact1Val">Semelles filantes, attentes de chaînage vertical et parpaings pleins en fond de fouille.</dd>
+              </div>
+              <div>
+                <dt data-i18n="cmpFact2Label">Phase élévation</dt>
+                <dd data-i18n="cmpFact2Val">Murs porteurs montés au cordeau, linteaux béton armé et enduit hydrofuge de pied de mur.</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="curtain-box" id="curtain-box" data-reveal>
+            <div class="curtain-stage" style="--split: 50%;">
+              <img class="curtain-img curtain-after" src="assets/images/maison-parpaings-porche.jpg" alt="Maison individuelle élevée en parpaings" width="1200" height="1600" loading="lazy">
+              <div class="curtain-before-wrap">
+                <img class="curtain-img curtain-before" src="assets/images/fondations-parpaings.jpg" alt="Soubassement et fondations en parpaings" width="1200" height="1600" loading="lazy">
+              </div>
+              <span class="curtain-pill curtain-pill-start" data-i18n="cmpBefore">Fondations</span>
+              <span class="curtain-pill curtain-pill-end" data-i18n="cmpAfter">Élévation</span>
+              <div class="curtain-divider" aria-hidden="true">
+                <span class="curtain-knob">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"><path d="M9 18l-6-6 6-6M15 6l6 6-6 6"/></svg>
+                </span>
+              </div>
+              <input type="range" class="curtain-range" id="curtain-range" min="8" max="92" value="50" aria-label="Comparer les fondations et l'élévation terminée">
+            </div>
           </div>
         </div>
-      </div>
-    </section>
-  </main>
+      </section>
+    </main>
 
-  <footer class="site-footer">
-    <div class="container footer-sitemap">
-      <div class="footer-about">
-        <a href="index.html" class="brand brand-light">
-          <span class="brand-text">
-            <span class="brand-name">AFYA MAÇONNERIE</span>
-            <span class="brand-sub" data-i18n="brandSub">Maçonnerie &amp; Gros Œuvre</span>
-          </span>
-        </a>
-        <p data-i18n="footerSub">SARL au capital de 1 000 € — Siège : 20 rue Mirabeau, 41000 Blois · Intervention dans toute la France.</p>
+    <footer class="site-footer">
+      <div class="container footer-sitemap">
+        <div class="footer-about">
+          <a href="index.html" class="brand brand-light">
+            <span class="brand-text">
+              <span class="brand-name">AFYA MAÇONNERIE</span>
+              <span class="brand-sub" data-i18n="brandSub">Maçonnerie &amp; Gros Œuvre</span>
+            </span>
+          </a>
+          <p data-i18n="footerSub">SARL au capital de 1 000 € — Siège : 20 rue Mirabeau, 41000 Blois · Intervention dans toute la France.</p>
+        </div>
+        <div class="footer-col">
+          <h3 data-i18n="navAbout">À propos</h3>
+          <ul>
+            <li><a href="entreprise.html" data-i18n="megaAboutL1">Profil &amp; Vision</a></li>
+            <li><a href="entreprise.html#deploiement" data-i18n="megaAboutL2">Déploiement National</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 data-i18n="navServices">Domaines d'activité</h3>
+          <ul>
+            <li><a href="secteurs.html#porteurs" data-i18n="tabParpaingTitle">Murs porteurs en parpaings</a></li>
+            <li><a href="secteurs.html#briques" data-i18n="tabBriqueTitle">Briques terre cuite &amp; pignons</a></li>
+            <li><a href="secteurs.html#cloisons" data-i18n="tabCloisonTitle">Cloisons &amp; bâtiments pro</a></li>
+            <li><a href="secteurs.html#clotures" data-i18n="tabClotureTitle">Murs de clôture &amp; pierre</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 data-i18n="navProjects">Projets &amp; Contact</h3>
+          <ul>
+            <li><a href="projets.html" data-i18n="megaProjL1">Cahier photo — Pellicule</a></li>
+            <li><a href="projets.html#videos" data-i18n="megaProjL2">Chantiers en direct (Vidéo)</a></li>
+            <li><a href="index.html#contact" data-i18n="formHeading">Assistant de devis</a></li>
+          </ul>
+        </div>
       </div>
-      <div class="footer-col">
-        <h3 data-i18n="navAbout">À propos</h3>
-        <ul>
-          <li><a href="entreprise.html" data-i18n="megaAboutL1">Profil &amp; Vision</a></li>
-          <li><a href="entreprise.html#deploiement" data-i18n="megaAboutL2">Déploiement National</a></li>
-        </ul>
+      <div class="container footer-bottom">
+        <p data-i18n="copyright">© 2026 AFYA Maçonnerie SARL. Intervention dans toute la France.</p>
+        <button type="button" class="link-btn" id="open-legal" data-i18n="legalBtn">Mentions légales</button>
+        <div class="ye-footer-badge" aria-label="Site conçu et développé par YE CREATION — Digital & AI Solutions">
+          <img class="ye-footer-logo ye-footer-logo-dark" src="assets/images/ye-logo-dark.png" alt="YE CREATION — Digital &amp; AI Solutions" width="507" height="106" loading="lazy">
+          <img class="ye-footer-logo ye-footer-logo-light" src="assets/images/ye-logo-light.png" alt="YE CREATION — Digital &amp; AI Solutions" width="507" height="106" loading="lazy">
+        </div>
       </div>
-      <div class="footer-col">
-        <h3 data-i18n="navServices">Domaines d'activité</h3>
-        <ul>
-          <li><a href="secteurs.html#porteurs" data-i18n="tabParpaingTitle">Murs porteurs en parpaings</a></li>
-          <li><a href="secteurs.html#briques" data-i18n="tabBriqueTitle">Briques terre cuite &amp; pignons</a></li>
-          <li><a href="secteurs.html#cloisons" data-i18n="tabCloisonTitle">Cloisons &amp; bâtiments pro</a></li>
-          <li><a href="secteurs.html#clotures" data-i18n="tabClotureTitle">Murs de clôture &amp; pierre</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h3 data-i18n="navProjects">Projets &amp; Contact</h3>
-        <ul>
-          <li><a href="projets.html" data-i18n="megaProjL1">Cahier photo — Pellicule</a></li>
-          <li><a href="projets.html#videos" data-i18n="megaProjL2">Chantiers en direct (Vidéo)</a></li>
-          <li><a href="index.html#contact" data-i18n="formHeading">Assistant de devis</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="container footer-bottom">
-      <p data-i18n="copyright">© 2026 AFYA Maçonnerie SARL. Intervention dans toute la France.</p>
-      <button type="button" class="link-btn" id="open-legal" data-i18n="legalBtn">Mentions légales</button>
-      <div class="ye-footer-badge" aria-label="Site conçu et développé par YE CREATION — Digital & AI Solutions">
-        <img class="ye-footer-logo ye-footer-logo-dark" src="assets/images/ye-logo-dark.png" alt="YE CREATION — Digital &amp; AI Solutions" width="507" height="106" loading="lazy">
-        <img class="ye-footer-logo ye-footer-logo-light" src="assets/images/ye-logo-light.png" alt="YE CREATION — Digital &amp; AI Solutions" width="507" height="106" loading="lazy">
-      </div>
-    </div>
-  </footer>
+    </footer>
+  </div>
 
   <dialog class="legal-dialog" id="legal-dialog" aria-labelledby="legal-dialog-title">
     <div class="legal-shell">
@@ -287,7 +290,7 @@
     </div>
   </dialog>
 
-  <script src="script.js"></script>
-  <script src="enhancements.js?v=11"></script>
+  <script src="script.js?v=5"></script>
+  <script src="enhancements.js?v=12"></script>
 </body>
 </html>

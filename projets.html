@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=7">
-  <link rel="stylesheet" href="enhancements.css?v=30">
+  <link rel="stylesheet" href="enhancements.css?v=31">
   <script>(function(){try{var t=localStorage.getItem("afya-theme")||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
 </head>
 <body>
@@ -100,215 +100,218 @@
     </div>
   </dialog>
 
-  <main id="main-content">
-    <section class="page-hero">
-      <div class="page-hero-bg" aria-hidden="true">
-        <img src="assets/images/maison-parpaings-porche.jpg" alt="" width="1200" height="1600">
-      </div>
-      <div class="container page-hero-inner">
-        <nav class="breadcrumb" aria-label="Fil d'Ariane">
-          <a href="index.html" data-i18n="breadHome">Accueil</a>
-          <span aria-hidden="true">/</span>
-          <span data-i18n="navProjects">Projets</span>
-        </nav>
-        <h1 data-i18n="projHeroTitle">Nos chantiers en images et en vidéo.</h1>
-        <p data-i18n="projHeroLead">
-          Reportages photographiques et séquences filmées en conditions réelles : fondations, élévation de maisons individuelles, pignons en briques et cloisons de halls professionnels.
-        </p>
-      </div>
-    </section>
+  <!-- App-style viewport scroll container -->
+  <div class="page-scroll" id="page-scroll">
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="page-hero-bg" aria-hidden="true">
+          <img src="assets/images/maison-parpaings-porche.jpg" alt="" width="1200" height="1600">
+        </div>
+        <div class="container page-hero-inner">
+          <nav class="breadcrumb" aria-label="Fil d'Ariane">
+            <a href="index.html" data-i18n="breadHome">Accueil</a>
+            <span aria-hidden="true">/</span>
+            <span data-i18n="navProjects">Projets</span>
+          </nav>
+          <h1 data-i18n="projHeroTitle">Nos chantiers en images et en vidéo.</h1>
+          <p data-i18n="projHeroLead">
+            Reportages photographiques et séquences filmées en conditions réelles : fondations, élévation de maisons individuelles, pignons en briques et cloisons de halls professionnels.
+          </p>
+        </div>
+      </section>
 
-    <!-- Pellicule Carousel & Optional Grid -->
-    <section class="section" id="pellicule">
-      <div class="container">
-        <div class="section-head section-head-split">
-          <div>
-            <h2 class="section-title" data-i18n="projectsTitle">Cahier de réalisations</h2>
-            <p class="section-desc" data-i18n="projectsDesc">
-              Parcourez nos chantiers en carrousel panoramique (Pellicule) ou basculez en vue grille complète.
+      <!-- Pellicule Carousel & Optional Grid -->
+      <section class="section" id="pellicule">
+        <div class="container">
+          <div class="section-head section-head-split">
+            <div>
+              <h2 class="section-title" data-i18n="projectsTitle">Cahier de réalisations</h2>
+              <p class="section-desc" data-i18n="projectsDesc">
+                Parcourez nos chantiers en carrousel panoramique (Pellicule) ou basculez en vue grille complète.
+              </p>
+            </div>
+
+            <div class="portfolio-controls">
+              <div class="filter-bar" role="tablist" aria-label="Filtrer les réalisations">
+                <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true" data-i18n="filterAll">Tout voir</button>
+                <button type="button" class="filter-btn" data-filter="elevation" role="tab" aria-selected="false" data-i18n="filterElevation">Murs &amp; Élévation</button>
+                <button type="button" class="filter-btn" data-filter="fondations" role="tab" aria-selected="false" data-i18n="filterFoundations">Fondations</button>
+                <button type="button" class="filter-btn" data-filter="cloisons" role="tab" aria-selected="false" data-i18n="filterPartitions">Cloisons &amp; Bâtiments</button>
+              </div>
+
+              <div class="view-switch" role="group" aria-label="Mode d'affichage du portfolio">
+                <button type="button" class="view-btn is-active" data-view="strip" aria-pressed="true">
+                  <span data-i18n="viewStrip">Pellicule</span>
+                </button>
+                <button type="button" class="view-btn" data-view="bento" aria-pressed="false">
+                  <span data-i18n="viewGrid">Grille</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-wrap" id="gallery-wrap">
+            <div class="masonry-grid" id="gallery-grid" data-view="strip" data-reveal>
+              <figure class="gallery-card is-featured" data-category="elevation">
+                <button type="button" class="gallery-trigger" data-src="assets/images/maison-parpaings-porche.jpg" data-caption-fr="Maison individuelle en parpaings — ouvertures, linteaux béton et enduit hydrofuge de soubassement.">
+                  <img src="assets/images/maison-parpaings-porche.jpg" alt="Façade et porche de maison individuelle en parpaings" width="1200" height="1600" loading="lazy">
+                  <span class="gallery-meta"><strong data-i18n="gal1Title">Maison individuelle — Gros œuvre</strong><span data-i18n="gal1Sub">Parpaings, linteaux &amp; soubassement</span></span>
+                </button>
+              </figure>
+              <figure class="gallery-card" data-category="elevation">
+                <button type="button" class="gallery-trigger" data-src="assets/images/pignon-briques-grue.jpg" data-caption-fr="Pignon en briques terre cuite avec arase béton prêt pour la couverture.">
+                  <img src="assets/images/pignon-briques-grue.jpg" alt="Pignon en briques terre cuite" width="1200" height="1600" loading="lazy">
+                  <span class="gallery-meta"><strong data-i18n="gal2Title">Pignon en briques</strong><span data-i18n="gal2Sub">Briques terre cuite &amp; arase béton</span></span>
+                </button>
+              </figure>
+              <figure class="gallery-card" data-category="fondations">
+                <button type="button" class="gallery-trigger" data-src="assets/images/fondations-parpaings.jpg" data-caption-fr="Soubassement en parpaings sur semelles filantes avec attentes de chaînage vertical.">
+                  <img src="assets/images/fondations-parpaings.jpg" alt="Mur de fondation en parpaings" width="1200" height="1600" loading="lazy">
+                  <span class="gallery-meta"><strong data-i18n="gal3Title">Soubassement &amp; fondations</strong><span data-i18n="gal3Sub">Parpaings pleins &amp; armatures</span></span>
+                </button>
+              </figure>
+              <figure class="gallery-card" data-category="cloisons">
+                <button type="button" class="gallery-trigger" data-src="assets/images/cloison-industrielle.jpg" data-caption-fr="Montage d'une cloison en blocs béton sur échafaudage dans un bâtiment professionnel.">
+                  <img src="assets/images/cloison-industrielle.jpg" alt="Cloison maçonnée dans un hall industriel" width="1200" height="1600" loading="lazy">
+                  <span class="gallery-meta"><strong data-i18n="gal4Title">Cloison de hall professionnel</strong><span data-i18n="gal4Sub">Élévation sur échafaudage</span></span>
+                </button>
+              </figure>
+              <figure class="gallery-card" data-category="elevation">
+                <button type="button" class="gallery-trigger" data-src="assets/images/maison-parpaings-facade.jpg" data-caption-fr="Élévation de façade en parpaings avec traitement d'étanchéité en pied de mur.">
+                  <img src="assets/images/maison-parpaings-facade.jpg" alt="Façade latérale en parpaings" width="1200" height="1600" loading="lazy">
+                  <span class="gallery-meta"><strong data-i18n="gal5Title">Façade &amp; arase étanche</strong><span data-i18n="gal5Sub">Construction résidentielle</span></span>
+                </button>
+              </figure>
+              <figure class="gallery-card" data-category="cloisons">
+                <button type="button" class="gallery-trigger" data-src="assets/images/chantier-equipe-mur.jpg" data-caption-fr="Pose au cordeau en équipe sur échafaudage — précision d'alignement sur grande longueur.">
+                  <img src="assets/images/chantier-equipe-mur.jpg" alt="Équipe montant un mur en parpaings" width="900" height="1600" loading="lazy">
+                  <span class="gallery-meta"><strong data-i18n="gal6Title">Montage en équipe</strong><span data-i18n="gal6Sub">Alignement sur grande longueur</span></span>
+                </button>
+              </figure>
+              <figure class="gallery-card" data-category="fondations">
+                <button type="button" class="gallery-trigger" data-src="assets/images/tranchee-chainage.jpg" data-caption-fr="Implantation au cordeau, béton de propreté et aciers de chaînage en fond de fouille.">
+                  <img src="assets/images/tranchee-chainage.jpg" alt="Tranchée de fondation avec aciers" width="1200" height="1600" loading="lazy">
+                  <span class="gallery-meta"><strong data-i18n="gal7Title">Implantation &amp; aciers</strong><span data-i18n="gal7Sub">Préparation des fondations</span></span>
+                </button>
+              </figure>
+              <figure class="gallery-card" data-category="elevation">
+                <button type="button" class="gallery-trigger" data-src="assets/images/maison-parpaings-angle.jpg" data-caption-fr="Angle de bâtiment maçonné en parpaings avec chaînages verticaux et linteaux.">
+                  <img src="assets/images/maison-parpaings-angle.jpg" alt="Angle de construction neuve" width="1200" height="1600" loading="lazy">
+                  <span class="gallery-meta"><strong data-i18n="gal8Title">Angle &amp; ouvertures</strong><span data-i18n="gal8Sub">Gros œuvre maison neuve</span></span>
+                </button>
+              </figure>
+              <figure class="gallery-card" data-category="cloisons">
+                <button type="button" class="gallery-trigger" data-src="assets/images/detail-joints-parpaings.jpg" data-caption-fr="Détail de finition : régularité des joints mortier sur blocs béton.">
+                  <img src="assets/images/detail-joints-parpaings.jpg" alt="Gros plan sur les joints de mortier" width="900" height="1600" loading="lazy">
+                  <span class="gallery-meta"><strong data-i18n="gal9Title">Finition des joints</strong><span data-i18n="gal9Sub">Soin d'exécution au mortier</span></span>
+                </button>
+              </figure>
+            </div>
+
+            <div class="strip-nav" id="strip-nav">
+              <div class="strip-dots" id="strip-dots" role="tablist" aria-label="Navigation carrousel réalisations"></div>
+              <div class="strip-arrows">
+                <button type="button" class="icon-btn icon-btn-light" id="strip-prev" aria-label="Image précédente">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M15 18l-6-6 6-6"/></svg>
+                </button>
+                <button type="button" class="icon-btn icon-btn-light" id="strip-next" aria-label="Image suivante">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M9 18l6-6-6-6"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cinema Video Playlist -->
+      <section class="section section-navy" id="videos">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title" data-i18n="videosTitle">Chantiers en direct — Séquences vidéo</h2>
+            <p class="section-desc" data-i18n="videosDesc">
+              Sélectionnez un chapitre pour visionner nos équipes en action : fondations, élévation sur échafaudage, pose au cordeau et finition de pignon.
             </p>
           </div>
 
-          <div class="portfolio-controls">
-            <div class="filter-bar" role="tablist" aria-label="Filtrer les réalisations">
-              <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true" data-i18n="filterAll">Tout voir</button>
-              <button type="button" class="filter-btn" data-filter="elevation" role="tab" aria-selected="false" data-i18n="filterElevation">Murs &amp; Élévation</button>
-              <button type="button" class="filter-btn" data-filter="fondations" role="tab" aria-selected="false" data-i18n="filterFoundations">Fondations</button>
-              <button type="button" class="filter-btn" data-filter="cloisons" role="tab" aria-selected="false" data-i18n="filterPartitions">Cloisons &amp; Bâtiments</button>
+          <div class="cinema-stage" data-reveal>
+            <div class="cinema-player">
+              <video id="cinema-video" controls preload="metadata" playsinline poster="assets/images/fondations-parpaings.jpg">
+                <source src="assets/videos/chantier-fondations.mp4" type="video/mp4">
+              </video>
+              <div class="cinema-now">
+                <strong id="cinema-title">Soubassement et élévation des fondations</strong>
+                <span id="cinema-desc">Montage des rangées de fondation en parpaings dans les tranchées avec attentes de chaînage.</span>
+              </div>
             </div>
 
-            <div class="view-switch" role="group" aria-label="Mode d'affichage du portfolio">
-              <button type="button" class="view-btn is-active" data-view="strip" aria-pressed="true">
-                <span data-i18n="viewStrip">Pellicule</span>
+            <div class="cinema-playlist" role="tablist" aria-label="Liste des vidéos de chantier">
+              <button type="button" class="playlist-item is-active" role="tab" aria-selected="true" data-video="0">
+                <img src="assets/images/fondations-parpaings.jpg" alt="" width="160" height="120" loading="lazy">
+                <span><strong data-i18n="vid1Caption">Soubassement et élévation des fondations</strong><small data-i18n="vid1Tag">Fondations · Parpaings</small></span>
               </button>
-              <button type="button" class="view-btn" data-view="bento" aria-pressed="false">
-                <span data-i18n="viewGrid">Grille</span>
+              <button type="button" class="playlist-item" role="tab" aria-selected="false" data-video="1">
+                <img src="assets/images/cloison-industrielle.jpg" alt="" width="160" height="120" loading="lazy">
+                <span><strong data-i18n="vid2Caption">Montage de murs en parpaings sur échafaudage</strong><small data-i18n="vid2Tag">Cloison · Hall pro</small></span>
               </button>
-            </div>
-          </div>
-        </div>
-
-        <div class="gallery-wrap" id="gallery-wrap">
-          <div class="masonry-grid" id="gallery-grid" data-view="strip" data-reveal>
-            <figure class="gallery-card is-featured" data-category="elevation">
-              <button type="button" class="gallery-trigger" data-src="assets/images/maison-parpaings-porche.jpg" data-caption-fr="Maison individuelle en parpaings — ouvertures, linteaux béton et enduit hydrofuge de soubassement.">
-                <img src="assets/images/maison-parpaings-porche.jpg" alt="Façade et porche de maison individuelle en parpaings" width="1200" height="1600" loading="lazy">
-                <span class="gallery-meta"><strong data-i18n="gal1Title">Maison individuelle — Gros œuvre</strong><span data-i18n="gal1Sub">Parpaings, linteaux &amp; soubassement</span></span>
+              <button type="button" class="playlist-item" role="tab" aria-selected="false" data-video="2">
+                <img src="assets/images/chantier-equipe-mur.jpg" alt="" width="160" height="120" loading="lazy">
+                <span><strong data-i18n="vid4Caption">Pose au cordeau et finition des joints</strong><small data-i18n="vid4Tag">Équipe · Précision</small></span>
               </button>
-            </figure>
-            <figure class="gallery-card" data-category="elevation">
-              <button type="button" class="gallery-trigger" data-src="assets/images/pignon-briques-grue.jpg" data-caption-fr="Pignon en briques terre cuite avec arase béton prêt pour la couverture.">
-                <img src="assets/images/pignon-briques-grue.jpg" alt="Pignon en briques terre cuite" width="1200" height="1600" loading="lazy">
-                <span class="gallery-meta"><strong data-i18n="gal2Title">Pignon en briques</strong><span data-i18n="gal2Sub">Briques terre cuite &amp; arase béton</span></span>
-              </button>
-            </figure>
-            <figure class="gallery-card" data-category="fondations">
-              <button type="button" class="gallery-trigger" data-src="assets/images/fondations-parpaings.jpg" data-caption-fr="Soubassement en parpaings sur semelles filantes avec attentes de chaînage vertical.">
-                <img src="assets/images/fondations-parpaings.jpg" alt="Mur de fondation en parpaings" width="1200" height="1600" loading="lazy">
-                <span class="gallery-meta"><strong data-i18n="gal3Title">Soubassement &amp; fondations</strong><span data-i18n="gal3Sub">Parpaings pleins &amp; armatures</span></span>
-              </button>
-            </figure>
-            <figure class="gallery-card" data-category="cloisons">
-              <button type="button" class="gallery-trigger" data-src="assets/images/cloison-industrielle.jpg" data-caption-fr="Montage d'une cloison en blocs béton sur échafaudage dans un bâtiment professionnel.">
-                <img src="assets/images/cloison-industrielle.jpg" alt="Cloison maçonnée dans un hall industriel" width="1200" height="1600" loading="lazy">
-                <span class="gallery-meta"><strong data-i18n="gal4Title">Cloison de hall professionnel</strong><span data-i18n="gal4Sub">Élévation sur échafaudage</span></span>
-              </button>
-            </figure>
-            <figure class="gallery-card" data-category="elevation">
-              <button type="button" class="gallery-trigger" data-src="assets/images/maison-parpaings-facade.jpg" data-caption-fr="Élévation de façade en parpaings avec traitement d'étanchéité en pied de mur.">
-                <img src="assets/images/maison-parpaings-facade.jpg" alt="Façade latérale en parpaings" width="1200" height="1600" loading="lazy">
-                <span class="gallery-meta"><strong data-i18n="gal5Title">Façade &amp; arase étanche</strong><span data-i18n="gal5Sub">Construction résidentielle</span></span>
-              </button>
-            </figure>
-            <figure class="gallery-card" data-category="cloisons">
-              <button type="button" class="gallery-trigger" data-src="assets/images/chantier-equipe-mur.jpg" data-caption-fr="Pose au cordeau en équipe sur échafaudage — précision d'alignement sur grande longueur.">
-                <img src="assets/images/chantier-equipe-mur.jpg" alt="Équipe montant un mur en parpaings" width="900" height="1600" loading="lazy">
-                <span class="gallery-meta"><strong data-i18n="gal6Title">Montage en équipe</strong><span data-i18n="gal6Sub">Alignement sur grande longueur</span></span>
-              </button>
-            </figure>
-            <figure class="gallery-card" data-category="fondations">
-              <button type="button" class="gallery-trigger" data-src="assets/images/tranchee-chainage.jpg" data-caption-fr="Implantation au cordeau, béton de propreté et aciers de chaînage en fond de fouille.">
-                <img src="assets/images/tranchee-chainage.jpg" alt="Tranchée de fondation avec aciers" width="1200" height="1600" loading="lazy">
-                <span class="gallery-meta"><strong data-i18n="gal7Title">Implantation &amp; aciers</strong><span data-i18n="gal7Sub">Préparation des fondations</span></span>
-              </button>
-            </figure>
-            <figure class="gallery-card" data-category="elevation">
-              <button type="button" class="gallery-trigger" data-src="assets/images/maison-parpaings-angle.jpg" data-caption-fr="Angle de bâtiment maçonné en parpaings avec chaînages verticaux et linteaux.">
-                <img src="assets/images/maison-parpaings-angle.jpg" alt="Angle de construction neuve" width="1200" height="1600" loading="lazy">
-                <span class="gallery-meta"><strong data-i18n="gal8Title">Angle &amp; ouvertures</strong><span data-i18n="gal8Sub">Gros œuvre maison neuve</span></span>
-              </button>
-            </figure>
-            <figure class="gallery-card" data-category="cloisons">
-              <button type="button" class="gallery-trigger" data-src="assets/images/detail-joints-parpaings.jpg" data-caption-fr="Détail de finition : régularité des joints mortier sur blocs béton.">
-                <img src="assets/images/detail-joints-parpaings.jpg" alt="Gros plan sur les joints de mortier" width="900" height="1600" loading="lazy">
-                <span class="gallery-meta"><strong data-i18n="gal9Title">Finition des joints</strong><span data-i18n="gal9Sub">Soin d'exécution au mortier</span></span>
-              </button>
-            </figure>
-          </div>
-
-          <div class="strip-nav" id="strip-nav">
-            <div class="strip-dots" id="strip-dots" role="tablist" aria-label="Navigation carrousel réalisations"></div>
-            <div class="strip-arrows">
-              <button type="button" class="icon-btn icon-btn-light" id="strip-prev" aria-label="Image précédente">
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M15 18l-6-6 6-6"/></svg>
-              </button>
-              <button type="button" class="icon-btn icon-btn-light" id="strip-next" aria-label="Image suivante">
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M9 18l6-6-6-6"/></svg>
+              <button type="button" class="playlist-item" role="tab" aria-selected="false" data-video="3">
+                <img src="assets/images/pignon-briques-grue.jpg" alt="" width="160" height="120" loading="lazy">
+                <span><strong data-i18n="vid3Caption">Gros œuvre et finition de pignon</strong><small data-i18n="vid3Tag">Structure · Briques</small></span>
               </button>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </main>
 
-    <!-- Cinema Video Playlist -->
-    <section class="section section-navy" id="videos">
-      <div class="container">
-        <div class="section-head">
-          <h2 class="section-title" data-i18n="videosTitle">Chantiers en direct — Séquences vidéo</h2>
-          <p class="section-desc" data-i18n="videosDesc">
-            Sélectionnez un chapitre pour visionner nos équipes en action : fondations, élévation sur échafaudage, pose au cordeau et finition de pignon.
-          </p>
+    <footer class="site-footer">
+      <div class="container footer-sitemap">
+        <div class="footer-about">
+          <a href="index.html" class="brand brand-light">
+            <span class="brand-text">
+              <span class="brand-name">AFYA MAÇONNERIE</span>
+              <span class="brand-sub" data-i18n="brandSub">Maçonnerie &amp; Gros Œuvre</span>
+            </span>
+          </a>
+          <p data-i18n="footerSub">SARL au capital de 1 000 € — Siège : 20 rue Mirabeau, 41000 Blois · Intervention dans toute la France.</p>
         </div>
-
-        <div class="cinema-stage" data-reveal>
-          <div class="cinema-player">
-            <video id="cinema-video" controls preload="metadata" playsinline poster="assets/images/fondations-parpaings.jpg">
-              <source src="assets/videos/chantier-fondations.mp4" type="video/mp4">
-            </video>
-            <div class="cinema-now">
-              <strong id="cinema-title">Soubassement et élévation des fondations</strong>
-              <span id="cinema-desc">Montage des rangées de fondation en parpaings dans les tranchées avec attentes de chaînage.</span>
-            </div>
-          </div>
-
-          <div class="cinema-playlist" role="tablist" aria-label="Liste des vidéos de chantier">
-            <button type="button" class="playlist-item is-active" role="tab" aria-selected="true" data-video="0">
-              <img src="assets/images/fondations-parpaings.jpg" alt="" width="160" height="120" loading="lazy">
-              <span><strong data-i18n="vid1Caption">Soubassement et élévation des fondations</strong><small data-i18n="vid1Tag">Fondations · Parpaings</small></span>
-            </button>
-            <button type="button" class="playlist-item" role="tab" aria-selected="false" data-video="1">
-              <img src="assets/images/cloison-industrielle.jpg" alt="" width="160" height="120" loading="lazy">
-              <span><strong data-i18n="vid2Caption">Montage de murs en parpaings sur échafaudage</strong><small data-i18n="vid2Tag">Cloison · Hall pro</small></span>
-            </button>
-            <button type="button" class="playlist-item" role="tab" aria-selected="false" data-video="2">
-              <img src="assets/images/chantier-equipe-mur.jpg" alt="" width="160" height="120" loading="lazy">
-              <span><strong data-i18n="vid4Caption">Pose au cordeau et finition des joints</strong><small data-i18n="vid4Tag">Équipe · Précision</small></span>
-            </button>
-            <button type="button" class="playlist-item" role="tab" aria-selected="false" data-video="3">
-              <img src="assets/images/pignon-briques-grue.jpg" alt="" width="160" height="120" loading="lazy">
-              <span><strong data-i18n="vid3Caption">Gros œuvre et finition de pignon</strong><small data-i18n="vid3Tag">Structure · Briques</small></span>
-            </button>
-          </div>
+        <div class="footer-col">
+          <h3>À propos</h3>
+          <ul>
+            <li><a href="index.html#apropos">Profil &amp; Déploiement National</a></li>
+            <li><a href="index.html#engagements">Qualité &amp; Sécurité</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Domaines d'activité</h3>
+          <ul>
+            <li><a href="index.html#expertises">Murs porteurs &amp; Briques</a></li>
+            <li><a href="index.html#expertises">Cloisons pro &amp; Clôtures</a></li>
+            <li><a href="index.html#comparateur">Fondations ↔ Élévation</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Projets &amp; Contact</h3>
+          <ul>
+            <li><a href="projets.html#pellicule">Cahier photo — Pellicule</a></li>
+            <li><a href="projets.html#videos">Chantiers en direct (Vidéo)</a></li>
+            <li><a href="index.html#contact">Assistant de devis</a></li>
+          </ul>
         </div>
       </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-sitemap">
-      <div class="footer-about">
-        <a href="index.html" class="brand brand-light">
-          <span class="brand-text">
-            <span class="brand-name">AFYA MAÇONNERIE</span>
-            <span class="brand-sub" data-i18n="brandSub">Maçonnerie &amp; Gros Œuvre</span>
-          </span>
-        </a>
-        <p data-i18n="footerSub">SARL au capital de 1 000 € — Siège : 20 rue Mirabeau, 41000 Blois · Intervention dans toute la France.</p>
+      <div class="container footer-bottom">
+        <p data-i18n="copyright">© 2026 AFYA Maçonnerie SARL. Intervention dans toute la France.</p>
+        <button type="button" class="link-btn" id="open-legal" data-i18n="legalBtn">Mentions légales</button>
+        <div class="ye-footer-badge" aria-label="Site conçu et développé par YE CREATION — Digital & AI Solutions">
+          <img class="ye-footer-logo ye-footer-logo-dark" src="assets/images/ye-logo-dark.png" alt="YE CREATION — Digital &amp; AI Solutions" width="507" height="106" loading="lazy">
+          <img class="ye-footer-logo ye-footer-logo-light" src="assets/images/ye-logo-light.png" alt="YE CREATION — Digital &amp; AI Solutions" width="507" height="106" loading="lazy">
+        </div>
       </div>
-      <div class="footer-col">
-        <h3>À propos</h3>
-        <ul>
-          <li><a href="index.html#apropos">Profil &amp; Déploiement National</a></li>
-          <li><a href="index.html#engagements">Qualité &amp; Sécurité</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h3>Domaines d'activité</h3>
-        <ul>
-          <li><a href="index.html#expertises">Murs porteurs &amp; Briques</a></li>
-          <li><a href="index.html#expertises">Cloisons pro &amp; Clôtures</a></li>
-          <li><a href="index.html#comparateur">Fondations ↔ Élévation</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h3>Projets &amp; Contact</h3>
-        <ul>
-          <li><a href="projets.html#pellicule">Cahier photo — Pellicule</a></li>
-          <li><a href="projets.html#videos">Chantiers en direct (Vidéo)</a></li>
-          <li><a href="index.html#contact">Assistant de devis</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="container footer-bottom">
-      <p data-i18n="copyright">© 2026 AFYA Maçonnerie SARL. Intervention dans toute la France.</p>
-      <button type="button" class="link-btn" id="open-legal" data-i18n="legalBtn">Mentions légales</button>
-      <div class="ye-footer-badge" aria-label="Site conçu et développé par YE CREATION — Digital & AI Solutions">
-        <img class="ye-footer-logo ye-footer-logo-dark" src="assets/images/ye-logo-dark.png" alt="YE CREATION — Digital &amp; AI Solutions" width="507" height="106" loading="lazy">
-        <img class="ye-footer-logo ye-footer-logo-light" src="assets/images/ye-logo-light.png" alt="YE CREATION — Digital &amp; AI Solutions" width="507" height="106" loading="lazy">
-      </div>
-    </div>
-  </footer>
+    </footer>
+  </div>
 
   <dialog class="lightbox-dialog" id="lightbox-dialog" aria-label="Aperçu de la réalisation">
     <div class="lightbox-shell">
@@ -350,7 +353,7 @@
     </div>
   </dialog>
 
-  <script src="script.js?v=3"></script>
-  <script src="enhancements.js?v=11"></script>
+  <script src="script.js?v=5"></script>
+  <script src="enhancements.js?v=12"></script>
 </body>
 </html>
