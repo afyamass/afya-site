@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Assistant de devis — AFYA Maçonnerie</title>
+  <meta name="description" content="Contactez AFYA Maçonnerie et configurez votre demande de devis gratuit : murs porteurs, cloisons, fondations et murs de clôture partout en France.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="enhancements.css?v=34">
+  <script>(function(){try{var t=localStorage.getItem("afya-theme")||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip">Aller au contenu principal</a>
+
+  <!-- Shared Corporate Header -->
+  <header class="site-header is-solid" id="site-header">
+    <div class="container header-inner">
+      <nav class="main-nav nav-left" aria-label="Navigation principale">
+        <div class="nav-item"><a href="entreprise.html" class="nav-link" data-i18n="navAbout">À propos</a></div>
+        <div class="nav-item"><a href="secteurs.html" class="nav-link" data-i18n="navServices">Domaines d'activité</a></div>
+        <div class="nav-item"><a href="projets.html" class="nav-link" data-i18n="navProjects">Projets</a></div>
+      </nav>
+
+      <a href="index.html" class="brand" aria-label="AFYA Maçonnerie — Accueil">
+        <svg class="brand-mark" viewBox="0 0 68 58" fill="none" aria-hidden="true">
+          <path d="M35 11L59 3V51H46L39 34L35 11Z" stroke="var(--blue-bright)" stroke-width="2.6" stroke-linejoin="miter"/>
+          <path d="M37 21L59 14M39 32L59 26M43 42L59 38M47 7V17M52 16V28M47 29V40M53 39V51" stroke="var(--blue-bright)" stroke-width="2.2"/>
+          <path d="M40 37L47 51H55L47 34L40 37Z" fill="var(--blue-bright)"/>
+          <path d="M12 24L25 19M8 32L22 27M4 42L19 37" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M15 52L29 12H37L41 25L34 27.5L32 21L24.5 41L45 33.5L43 38.5L22.5 46L20 52H15Z" fill="currentColor"/>
+          <path d="M11 45L47 31.5L45 36.2L13 48.5L11 45Z" fill="currentColor"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">AFYA</span>
+          <span class="brand-sub" data-i18n="brandSub">Maçonnerie &amp; Gros Œuvre</span>
+        </span>
+      </a>
+
+      <div class="header-right">
+        <nav class="main-nav nav-right" aria-label="Navigation secondaire">
+          <div class="nav-item"><a href="qualite.html" class="nav-link" data-i18n="navQuality">Qualité &amp; Sécurité</a></div>
+          <div class="nav-item"><a href="faq.html" class="nav-link" data-i18n="navFaq">FAQ</a></div>
+          <div class="nav-item"><a href="contact.html" class="nav-link is-current" data-i18n="navContact">Contact</a></div>
+        </nav>
+        <div class="header-actions">
+        <button type="button" class="drawer-toggle" id="open-drawer" aria-label="Ouvrir le plan du site">
+          <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M3 6h18M3 12h18M3 18h12"/></svg>
+        </button>
+      </div>
+      </div>
+    </div>
+  </header>
+
+  <dialog class="corp-drawer" id="corp-drawer" aria-label="Menu général du site">
+    <div class="drawer-shell">
+      <div class="container drawer-top">
+        <a href="index.html" class="brand brand-light">
+          <span class="brand-text">
+            <span class="brand-name">AFYA MAÇONNERIE</span>
+            <span class="brand-sub" data-i18n="brandSub">Maçonnerie &amp; Gros Œuvre</span>
+          </span>
+        </a>
+        <button type="button" class="icon-btn" id="close-drawer" aria-label="Fermer le menu">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="container drawer-grid">
+        <div class="drawer-col">
+          <h3 data-i18n="navAbout">À propos</h3>
+          <ul>
+            <li><a href="entreprise.html" data-i18n="megaAboutL1">Profil &amp; Vision</a></li>
+            <li><a href="entreprise.html#deploiement" data-i18n="megaAboutL2">Déploiement National</a></li>
+            <li><a href="index.html#france-map-section" data-i18n="megaAboutL3">Carte d'intervention</a></li>
+          </ul>
+        </div>
+        <div class="drawer-col">
+          <h3 data-i18n="navServices">Domaines d'activité</h3>
+          <ul>
+            <li><a href="secteurs.html#porteurs" data-i18n="tabParpaingTitle">Murs porteurs en parpaings</a></li>
+            <li><a href="secteurs.html#briques" data-i18n="tabBriqueTitle">Briques terre cuite &amp; pignons</a></li>
+            <li><a href="secteurs.html#cloisons" data-i18n="tabCloisonTitle">Cloisons &amp; bâtiments pro</a></li>
+            <li><a href="secteurs.html#clotures" data-i18n="tabClotureTitle">Murs de clôture &amp; pierre</a></li>
+          </ul>
+        </div>
+        <div class="drawer-col">
+          <h3 data-i18n="navProjects">Projets</h3>
+          <ul>
+            <li><a href="projets.html" data-i18n="megaProjL1">Cahier photo — Pellicule</a></li>
+            <li><a href="projets.html#videos" data-i18n="megaProjL2">Chantiers en direct (Vidéo)</a></li>
+          </ul>
+        </div>
+        <div class="drawer-col">
+          <h3 data-i18n="navContact">Contact</h3>
+          <ul>
+            <li><a href="faq.html" data-i18n="faqTitle">Questions fréquentes</a></li>
+            <li><a href="contact.html" data-i18n="formHeading">Assistant de devis</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- App-style viewport scroll container -->
+  <div class="page-scroll" id="page-scroll">
+    <main id="main-content">
+      <!-- Page Hero -->
+      <section class="page-hero" id="contact">
+        <div class="page-hero-bg" aria-hidden="true">
+          <img src="assets/images/pignon-briques-grue.jpg" alt="" width="1200" height="1600">
+        </div>
+        <div class="container page-hero-inner">
+          <nav class="breadcrumb" aria-label="Fil d'Ariane">
+            <a href="index.html">Accueil</a>
+            <span aria-hidden="true">/</span>
+            <span>Contact</span>
+          </nav>
+          <h1>Parlons de votre chantier.</h1>
+          <p>Remplissez ce formulaire unique pour nous transmettre les éléments de votre projet, où qu'il se situe en France. Notre équipe vous répond rapidement.</p>
+        </div>
+      </section>
+
+<section class="section" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-info" data-reveal>
+            <h2 class="section-title" data-i18n="contactTitle">Configurez votre demande de devis</h2>
+            <p class="section-desc" data-i18n="contactDesc">
+              Remplissez ce formulaire unique pour nous transmettre les éléments de votre chantier, où qu'il se situe en France. Notre équipe vous répond rapidement.
+            </p>
+
+            <div class="contact-blocks">
+              <div class="contact-block">
+                <h3 data-i18n="contactAddrHeading">Siège social &amp; mobilité</h3>
+                <p data-i18n="contactAddrText">AFYA Maçonnerie SARL — 20 rue Mirabeau, 41000 Blois · Intervention dans toute la France.</p>
+              </div>
+              <div class="contact-block">
+                <h3 data-i18n="contactHoursHeading">Disponibilité</h3>
+                <p data-i18n="contactHoursText">Du lundi au samedi, de 8h00 à 18h00 — Étude et devis gratuits partout en France.</p>
+              </div>
+            </div>
+          </div>
+
+          <form class="quote-wizard" id="quote-form" novalidate data-reveal>
+            <div class="wizard-head">
+              <h3 data-i18n="formHeading">Assistant de devis</h3>
+            </div>
+
+            <div class="field">
+              <span class="field-label" data-i18n="wizProfileLabel">Vous êtes</span>
+              <div class="segmented-group" role="group">
+                <button type="button" class="seg-btn is-active" data-profile="Particulier" data-i18n="profPrivate">Particulier</button>
+                <button type="button" class="seg-btn" data-profile="Professionnel / Constructeur" data-i18n="profPro">Professionnel / Constructeur</button>
+              </div>
+              <input type="hidden" name="profile" id="client-profile" value="Particulier">
+            </div>
+
+            <div class="field">
+              <span class="field-label" data-i18n="fieldType">Type d'ouvrage</span>
+              <div class="project-tiles">
+                <button type="button" class="tile-btn is-active" data-chip="Murs porteurs / Gros œuvre" data-i18n="chip1">Murs porteurs &amp; Gros œuvre</button>
+                <button type="button" class="tile-btn" data-chip="Cloisons intérieures" data-i18n="chip2">Cloisons &amp; Halls pro</button>
+                <button type="button" class="tile-btn" data-chip="Mur de clôture" data-i18n="chip3">Mur de clôture &amp; Fondations</button>
+                <button type="button" class="tile-btn" data-chip="Maçonnerie pierre / brique" data-i18n="chip4">Briques, Pierre &amp; Pignon</button>
+              </div>
+              <input type="hidden" name="projectType" id="project-type" value="Murs porteurs / Gros œuvre">
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="client-name" data-i18n="fieldName">Nom et prénom</label>
+                <input id="client-name" name="name" type="text" autocomplete="name" required placeholder="Jean Dupont">
+              </div>
+              <div class="field">
+                <label for="client-phone" data-i18n="fieldPhone">Téléphone</label>
+                <input id="client-phone" name="phone" type="tel" autocomplete="tel" required placeholder="06 00 00 00 00">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="client-email" data-i18n="fieldEmail">Adresse e-mail</label>
+                <input id="client-email" name="email" type="email" autocomplete="email" required placeholder="nom@exemple.fr">
+              </div>
+              <div class="field">
+                <label for="client-city" data-i18n="fieldCity">Ville &amp; département du chantier</label>
+                <input id="client-city" name="city" type="text" autocomplete="address-level2" required placeholder="Paris, Lyon, Blois...">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="project-surface" data-i18n="fieldSurface">Surface ou longueur estimée</label>
+              <input id="project-surface" name="surface" type="text" placeholder="Ex. 45 m² ou 20 ml">
+            </div>
+
+            <div class="field">
+              <label for="project-details" data-i18n="fieldDetails">Détails du projet</label>
+              <textarea id="project-details" name="details" rows="3" required placeholder="Matériaux souhaités, accès chantier, délai envisagé..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" data-i18n="formSubmit">Envoyer la demande de devis</button>
+
+            <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden>
+              <p id="form-feedback-text"></p>
+              <button type="button" class="btn btn-outline btn-sm" id="copy-summary-btn" hidden data-i18n="copySummary">Copier le récapitulatif</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    
+    </main>
+
+    <!-- Shared 4-Column Footer -->
+    <footer class="site-footer">
+      <div class="container footer-sitemap">
+        <div class="footer-about">
+          <a href="index.html" class="brand brand-light">
+            <span class="brand-text">
+              <span class="brand-name">AFYA MAÇONNERIE</span>
+              <span class="brand-sub" data-i18n="brandSub">Maçonnerie &amp; Gros Œuvre</span>
+            </span>
+          </a>
+          <p data-i18n="footerSub">SARL au capital de 1 000 € — Siège : 20 rue Mirabeau, 41000 Blois · Intervention dans toute la France.</p>
+        </div>
+        <div class="footer-col">
+          <h3 data-i18n="navAbout">À propos</h3>
+          <ul>
+            <li><a href="entreprise.html" data-i18n="megaAboutL1">Profil &amp; Vision</a></li>
+            <li><a href="entreprise.html#deploiement" data-i18n="megaAboutL2">Déploiement National</a></li>
+            <li><a href="index.html#france-map-section" data-i18n="megaAboutL3">Carte d'intervention</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 data-i18n="navServices">Domaines d'activité</h3>
+          <ul>
+            <li><a href="secteurs.html#porteurs" data-i18n="tabParpaingTitle">Murs porteurs en parpaings</a></li>
+            <li><a href="secteurs.html#briques" data-i18n="tabBriqueTitle">Briques terre cuite &amp; pignons</a></li>
+            <li><a href="secteurs.html#cloisons" data-i18n="tabCloisonTitle">Cloisons &amp; bâtiments pro</a></li>
+            <li><a href="secteurs.html#clotures" data-i18n="tabClotureTitle">Murs de clôture &amp; pierre</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 data-i18n="navProjects">Projets &amp; Contact</h3>
+          <ul>
+            <li><a href="projets.html" data-i18n="megaProjL1">Cahier photo — Pellicule</a></li>
+            <li><a href="projets.html#videos" data-i18n="megaProjL2">Chantiers en direct (Vidéo)</a></li>
+            <li><a href="contact.html" data-i18n="formHeading">Assistant de devis</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p data-i18n="copyright">© 2026 AFYA Maçonnerie SARL. Intervention dans toute la France.</p>
+        <button type="button" class="link-btn" id="open-legal" data-i18n="legalBtn">Mentions légales</button>
+        <div class="ye-footer-badge" aria-label="Site conçu et développé par YE CREATION — Digital & AI Solutions">
+          <img class="ye-footer-logo ye-footer-logo-dark" src="assets/images/ye-logo-dark.png" alt="YE CREATION — Digital &amp; AI Solutions" width="507" height="106" loading="lazy">
+          <img class="ye-footer-logo ye-footer-logo-light" src="assets/images/ye-logo-light.png" alt="YE CREATION — Digital &amp; AI Solutions" width="507" height="106" loading="lazy">
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <dialog class="legal-dialog" id="legal-dialog" aria-labelledby="legal-dialog-title">
+    <div class="legal-shell">
+      <div class="legal-head">
+        <h2 id="legal-dialog-title" data-i18n="legalBtn">Mentions légales</h2>
+        <button type="button" class="icon-btn" id="close-legal" aria-label="Fermer">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="legal-body">
+        <p><strong data-i18n="legalNameLabel">Dénomination :</strong> AFYA MAÇONNERIE</p>
+        <p><strong data-i18n="legalFormLabel">Forme juridique :</strong> <span data-i18n="legalFormFull">Société à Responsabilité Limitée (SARL) au capital social de 1 000 €</span></p>
+        <p><strong data-i18n="legalAddressLabel">Siège social :</strong> 20 rue Mirabeau, 41000 BLOIS, France</p>
+        <p><strong data-i18n="legalObjectLabel">Objet social :</strong> <span data-i18n="legalObjectVal">En France : tous travaux de maçonnerie de murs et cloisons — construction, montage et élévation de murs porteurs ou non porteurs en parpaings, briques, pierres et blocs béton, ainsi que la réalisation de murs de clôture.</span></p>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js?v=5"></script>
+  <script src="enhancements.js?v=13"></script>
+</body>
+</html>
